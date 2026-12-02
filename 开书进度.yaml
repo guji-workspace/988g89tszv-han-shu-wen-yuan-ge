@@ -16,3 +16,11 @@ waiting_on:
   - 册1 快审页用户点完后：收结果、confirm 事件（含五对码 7 格）、落库、从 glyph_match --force 重跑
   - 换钉 cv 0.10.2＋wenyuange@5 后 01/02/06/26 整册重跑（排在册1快审落库之后）
 approvals: 暂无记录          # 授权详情见 经验/迭代经验-2026-11-26至11-30.md
+
+dashboard:
+  as_of: 2026-12-02
+  steps: [done, doing, part, todo, todo, todo, todo, todo]
+  notes: ["01/02/06/26 已按 cv0.10.12+wy7 跑完（symb2；01 另有 symb4）", "只做 01、02；卷端标题列与小注混排切分错仍多，CV2 修法 A/B 中", "字形库已有实例但字形快审因切分问题暂停", "", "", "", "", ""]
+  now: "01、02 等 CV2 修卷端标题列切分；symb4（01）作新底，未标 main"
+  next: "CV2 修法 A/B 过后 01、02 一次升到新 cv（v0.10.17）+底库 b37；再重出字审页；02 p158 补跑等 Sheldon 点权限"
+  block: "切分错仍多（卷端标题列、小注混排）；06、26 暂停"
