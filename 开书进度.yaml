@@ -14,7 +14,7 @@ gates:
   B: {status: "未确认"}
 waiting_on:
   - CV3 文意缓存剔格名单（落字前必须）；2c 少见字、2d 形近字人审页（单字不问用户，拿不准挂网站待审）
-  - 下次整册重跑：升 cv0.10.33＋manager0.7.98+，同次删书层旧 knn／consensus／near_shape 值，视 CV0 定 wenyuange@8 删 crop_fix 等四项
+  - 下次整册重跑：升 cv0.10.33＋manager0.7.98+，同次删书层旧 knn／consensus／near_shape 值，升 wenyuange@8（cv≥0.10.12，含 crop_fix、vline_track:false）后删书层同值 crop_fix／vline_track；inner_frame_cross_stop、symbol_shape 书层保留
 approvals: 暂无记录          # 授权详情见 经验/迭代经验-2026-11-26至11-30.md
 
 dashboard:
