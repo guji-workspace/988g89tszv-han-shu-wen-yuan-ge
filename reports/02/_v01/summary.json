@@ -1,0 +1,21 @@
+{
+ "book": "02",
+ "n": 281,
+ "by_reason": {
+  "manual_cells_remapped": 80,
+  "hard_pair": 60,
+  "lib_sparse_dissent": 30,
+  "lib_missing": 29,
+  "variant_pair": 26,
+  "ref_lacuna": 17,
+  "group_demoted": 13,
+  "ref_gap": 10,
+  "group_abstain": 7,
+  "near_form_guard": 5,
+  "group_conflict": 3,
+  "occluded_with_ref": 1
+ },
+ "algo": 0,
+ "algo_pages": {},
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}
