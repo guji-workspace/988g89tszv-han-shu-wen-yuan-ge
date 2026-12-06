@@ -4,3 +4,9 @@ Traceback (most recent call last):
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: '/root/open-guji-cv/config/hanzi/core/edges.tsv'
 
+Traceback (most recent call last):
+  File "/home/user/ai-team/domain/CV/质检/按包统计人审率/../异体形近送审统计/scripts/2_classify.py", line 15, in <module>
+    for l in open(f"{a.cv}/config/hanzi/core/edges.tsv"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/open-guji-cv/config/hanzi/core/edges.tsv'
+
