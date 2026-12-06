@@ -1,0 +1,222 @@
+{
+ "book": "01",
+ "pack": "cv0.10.35-c8-g-e3b0c4-b38-pin4803-a2",
+ "main_req": "main",
+ "ledger_book": null,
+ "ledger_src": null,
+ "pages": "all",
+ "layer_config": {
+  "order": [
+   "seg",
+   "group",
+   "lib"
+  ],
+  "cov_min": 0.9,
+  "lib_min": 5,
+  "seg_defect": false
+ },
+ "layer_overrides": null,
+ "central_rev": 2190482,
+ "main": "cv0.10.35-c8-g-e3b0c4-job22617",
+ "pack_got": "cv0.10.35-c8-g-e3b0c4-b38-pin4803-a2",
+ "unchanged": null,
+ "gate": {
+  "blocked": false,
+  "n_regress": 0,
+  "n_geo_same": 0,
+  "n_bad_pages": 0,
+  "n_known": 49,
+  "n_fixed": 1,
+  "n_unregistered": 49,
+  "geometry": true
+ },
+ "diff": {
+  "review_main": 173,
+  "review_new": 172,
+  "flips": {
+   "切没了": 1,
+   "新切出": 1,
+   "切没了·原是送审": 1
+  }
+ },
+ "human_lost": 0,
+ "admit_changed": {
+  "n": 0,
+  "suspect": 0
+ },
+ "premain": {
+  "hits": 0,
+  "cols": 0,
+  "pass": true
+ },
+ "glyph_lib": {
+  "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
+  "rows": 3287,
+  "sha": "45b223e8dce4"
+ },
+ "glyph_selfcheck": {
+  "state": "none"
+ },
+ "pending": {
+  "cells": 28284,
+  "total": 172,
+  "by_layer": {
+   "1 切分": 45,
+   "2 库缺样本": 56,
+   "3 形近字组": 71,
+   "4 其余": 0
+  },
+  "by_reason": [
+   {
+    "码": "D01",
+    "pending_reason": "occluded_with_ref",
+    "格数": 1
+   },
+   {
+    "码": "D02",
+    "pending_reason": "occluded_no_ref",
+    "格数": 6
+   },
+   {
+    "码": "H01",
+    "pending_reason": "hard_pair",
+    "格数": 37
+   },
+   {
+    "码": "L01",
+    "pending_reason": "lib_missing",
+    "格数": 20
+   },
+   {
+    "码": "L02",
+    "pending_reason": "lib_sparse_dissent",
+    "格数": 30
+   },
+   {
+    "码": "L05",
+    "pending_reason": "garble_gate",
+    "格数": 1
+   },
+   {
+    "码": "N01",
+    "pending_reason": "near_form_guard",
+    "格数": 2
+   },
+   {
+    "码": "R01",
+    "pending_reason": "ref_lacuna",
+    "格数": 6
+   },
+   {
+    "码": "R02",
+    "pending_reason": "ref_gap",
+    "格数": 24
+   },
+   {
+    "码": "S02",
+    "pending_reason": "seg_col_unaligned",
+    "格数": 13
+   },
+   {
+    "码": "S04",
+    "pending_reason": "seg_defect",
+    "格数": 5
+   },
+   {
+    "码": "S05",
+    "pending_reason": "manual_cells_remapped",
+    "格数": 2
+   },
+   {
+    "码": "V01",
+    "pending_reason": "variant_pair",
+    "格数": 7
+   },
+   {
+    "码": "Z01",
+    "pending_reason": "group_abstain",
+    "格数": 5
+   },
+   {
+    "码": "Z03",
+    "pending_reason": "group_demoted",
+    "格数": 12
+   },
+   {
+    "码": "Z04",
+    "pending_reason": "group_ref_dissent",
+    "格数": 1
+   }
+  ]
+ },
+ "pending_body": {
+  "cells": 25778,
+  "total": 125,
+  "pass_rate": 0.995151,
+  "nonbody_cells": 2506,
+  "nonbody_pending": 47,
+  "nonbody_pages": [
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46",
+   "47",
+   "48",
+   "49",
+   "50",
+   "51",
+   "52",
+   "53",
+   "54",
+   "55",
+   "56",
+   "57",
+   "58",
+   "59",
+   "60",
+   "61",
+   "62",
+   "63",
+   "64",
+   "65",
+   "66",
+   "67",
+   "68",
+   "69",
+   "70",
+   "71",
+   "72",
+   "73",
+   "74",
+   "75",
+   "76",
+   "77",
+   "78",
+   "79",
+   "80",
+   "81",
+   "82",
+   "83",
+   "84",
+   "85",
+   "86",
+   "87",
+   "88",
+   "89",
+   "90",
+   "91",
+   "92",
+   "93",
+   "94",
+   "95",
+   "96"
+  ],
+  "page_kinds_src": "/root/.guji-data/main/988g89tszv/books/01.yaml"
+ },
+ "pass": true,
+ "secs": 818.4
+}

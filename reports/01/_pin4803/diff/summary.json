@@ -1,0 +1,37 @@
+{
+ "book": "01",
+ "pages": 201,
+ "columns": {
+  "same": 1600,
+  "cells": 1
+ },
+ "a": {
+  "cells": 28284,
+  "review": 173,
+  "admit": 28111,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00612
+ },
+ "b": {
+  "cells": 28284,
+  "review": 172,
+  "admit": 28112,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00608
+ },
+ "flips": {
+  "切没了": 1,
+  "新切出": 1,
+  "切没了·原是送审": 1
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_pin4803/_m",
+ "b_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_pin4803/_c"
+}
