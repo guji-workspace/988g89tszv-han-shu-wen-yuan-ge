@@ -1,0 +1,172 @@
+{
+ "bench": "cut-2d",
+ "schema": 1,
+ "book": "988g89tszv",
+ "vols": [
+  "02"
+ ],
+ "n": 115,
+ "primary": {
+  "name": "col_exact",
+  "value": 0.9826
+ },
+ "metrics": {
+  "col_exact": 0.9826,
+  "col_exact_strict": 0.9391,
+  "x_iou_mean": 0.9979,
+  "scoring": "v2",
+  "count_ok": 1.0,
+  "kinds_ok": 1.0,
+  "cell_F1": 0.9954,
+  "cell_P": 0.9954,
+  "cell_R": 0.9954,
+  "split": 17,
+  "lost_cols": 0,
+  "lost_list": [],
+  "coarse_col_ok": 1.0,
+  "edge_dy_px": {
+   "median": 0.4,
+   "p90": 2.6,
+   "p99": 13.8,
+   "mean": 1.1
+  },
+  "columns": 115,
+  "by_vol": {
+   "02": {
+    "n": 115,
+    "col_exact": 0.9826,
+    "lost_cols": 0,
+    "lost_list": [],
+    "pinned_columns": 0
+   }
+  },
+  "by_set": {
+   "random": {
+    "columns": 75,
+    "L1_count_ok": 75,
+    "L2_col_exact": 74
+   },
+   "hard": {
+    "columns": 40,
+    "L1_count_ok": 40,
+    "L2_col_exact": 39
+   }
+  },
+  "by_pinned": {
+   "free": {
+    "columns": 115,
+    "col_exact": 0.9826,
+    "count_ok": 1.0
+   },
+   "pinned": {
+    "columns": 0,
+    "col_exact": null,
+    "count_ok": null
+   }
+  },
+  "pinned_columns": 0,
+  "missing": 0,
+  "pages_missing": 0,
+  "pages_missing_list": [],
+  "missing_rate": 0.0
+ },
+ "guards": [
+  {
+   "metric": "flip_worse",
+   "dir": "max",
+   "limit": 0,
+   "value": null,
+   "status": "n/a"
+  },
+  {
+   "metric": "lost_cols",
+   "dir": "max",
+   "limit": 0,
+   "value": 0,
+   "status": "ok"
+  }
+ ],
+ "status": "ok",
+ "reason": "",
+ "against": null,
+ "env": {
+  "cv": "0.10.35",
+  "manager": "0.7.105",
+  "cv_git": "daa937200e378320e1b9b3d0c8bf6da4af370afc+dirty",
+  "book": "988g89tszv",
+  "prep_s": {
+   "dataset": 0.0,
+   "book_ws": 1.9,
+   "central": 9.4,
+   "raw": 0.0,
+   "products": 3.3,
+   "models": 0.4
+  },
+  "dataset": "de4f865ea24ee4ed8ef54ada72301b45ff7183c9",
+  "gold_tree": {
+   "char-segmentation/cut-bench/hanshu": "e167484f106b55467c76d3e75c233c4a477c50e1"
+  },
+  "book_repo": "f9f41781d3766a32c1eea8bf260489c301e64170+dirty",
+  "central_pull": {
+   "bench_copy": true,
+   "home_copy": "/root/.guji-data/main/988g89tszv",
+   "scan": "full",
+   "files": 16,
+   "reused": 14,
+   "fetched": 2,
+   "image_cache": {
+    "have": 7,
+    "fetched": 0
+   }
+  },
+  "central": "988g89tszv@main:2186637",
+  "pins": {
+   "02": {
+    "cv_version": [
+     "0.10.35",
+     "册 yaml"
+    ],
+    "code": [
+     null,
+     ""
+    ],
+    "glyph_pin": [
+     null,
+     ""
+    ],
+    "corpus": [
+     8,
+     "册 yaml"
+    ],
+    "model": [
+     null,
+     ""
+    ],
+    "_group": [
+     "wenyuange@8",
+     "组 wenyuange@8"
+    ]
+   }
+  },
+  "raw_pulled": 0,
+  "products": {
+   "02": "cv0.10.35-c8-g-e3b0c4-job22580"
+  },
+  "models": {
+   "registry": 121,
+   "missing": 0,
+   "placed": 0
+  },
+  "args": {
+   "frozen": "none"
+  },
+  "score_rev": 1
+ },
+ "seconds": 478.4,
+ "trust": {
+  "ok": true,
+  "missing_rate": 0.0,
+  "max_missing": 0.05,
+  "why": []
+ }
+}

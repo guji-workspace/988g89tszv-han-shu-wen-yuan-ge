@@ -1,0 +1,15 @@
+{
+ "res": {
+  "dataset": "/home/user/open-guji-dataset",
+  "gold": "/home/user/open-guji-dataset/char-segmentation/cut-bench/hanshu",
+  "ws": "/root/.guji-data/bench-cache/books/988g89tszv",
+  "data_home": "/root/.guji-data/bench-cache/datahome",
+  "data": "/root/.guji-data/bench-cache/datahome/main/988g89tszv",
+  "products": "/root/.guji-data/bench-cache/products/988g89tszv/_run-20261206-124747"
+ },
+ "args": {
+  "frozen": "none"
+ },
+ "params": null,
+ "work": "/root/.guji-data/bench-cache/work/cut-2d/988g89tszv/20261206-124747"
+}

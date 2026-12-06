@@ -1,0 +1,172 @@
+{
+ "bench": "cut-2d",
+ "schema": 1,
+ "book": "988g89tszv",
+ "vols": [
+  "01"
+ ],
+ "n": 50,
+ "primary": {
+  "name": "col_exact",
+  "value": 1.0
+ },
+ "metrics": {
+  "col_exact": 1.0,
+  "col_exact_strict": 1.0,
+  "x_iou_mean": 1.0,
+  "scoring": "v2",
+  "count_ok": 1.0,
+  "kinds_ok": 1.0,
+  "cell_F1": 1.0,
+  "cell_P": 1.0,
+  "cell_R": 1.0,
+  "split": 0,
+  "lost_cols": 0,
+  "lost_list": [],
+  "coarse_col_ok": 1.0,
+  "edge_dy_px": {
+   "median": 0.0,
+   "p90": 0.0,
+   "p99": 0.0,
+   "mean": 0.0
+  },
+  "columns": 50,
+  "by_vol": {
+   "01": {
+    "n": 50,
+    "col_exact": 1.0,
+    "lost_cols": 0,
+    "lost_list": [],
+    "pinned_columns": 9
+   }
+  },
+  "by_set": {
+   "random": {
+    "columns": 37,
+    "L1_count_ok": 37,
+    "L2_col_exact": 37
+   },
+   "hard": {
+    "columns": 13,
+    "L1_count_ok": 13,
+    "L2_col_exact": 13
+   }
+  },
+  "by_pinned": {
+   "free": {
+    "columns": 50,
+    "col_exact": 1.0,
+    "count_ok": 1.0
+   },
+   "pinned": {
+    "columns": 9,
+    "col_exact": 0.1111,
+    "count_ok": 0.2222
+   }
+  },
+  "pinned_columns": 9,
+  "missing": 0,
+  "pages_missing": 0,
+  "pages_missing_list": [],
+  "missing_rate": 0.0
+ },
+ "guards": [
+  {
+   "metric": "flip_worse",
+   "dir": "max",
+   "limit": 0,
+   "value": null,
+   "status": "n/a"
+  },
+  {
+   "metric": "lost_cols",
+   "dir": "max",
+   "limit": 0,
+   "value": 0,
+   "status": "ok"
+  }
+ ],
+ "status": "ok",
+ "reason": "",
+ "against": null,
+ "env": {
+  "cv": "0.10.35",
+  "manager": "0.7.105",
+  "cv_git": "daa937200e378320e1b9b3d0c8bf6da4af370afc+dirty",
+  "book": "988g89tszv",
+  "prep_s": {
+   "dataset": 0.0,
+   "book_ws": 1.0,
+   "central": 5.3,
+   "raw": 0.0,
+   "products": 2.1,
+   "models": 0.3
+  },
+  "dataset": "de4f865ea24ee4ed8ef54ada72301b45ff7183c9",
+  "gold_tree": {
+   "char-segmentation/cut-bench/hanshu": "e167484f106b55467c76d3e75c233c4a477c50e1"
+  },
+  "book_repo": "f9f41781d3766a32c1eea8bf260489c301e64170+dirty",
+  "central_pull": {
+   "bench_copy": true,
+   "home_copy": "/root/.guji-data/main/988g89tszv",
+   "scan": "full",
+   "files": 16,
+   "reused": 15,
+   "fetched": 1,
+   "image_cache": {
+    "have": 7,
+    "fetched": 0
+   }
+  },
+  "central": "988g89tszv@main:2186703",
+  "pins": {
+   "01": {
+    "cv_version": [
+     "0.10.35",
+     "册 yaml"
+    ],
+    "code": [
+     null,
+     ""
+    ],
+    "glyph_pin": [
+     null,
+     ""
+    ],
+    "corpus": [
+     8,
+     "册 yaml"
+    ],
+    "model": [
+     null,
+     ""
+    ],
+    "_group": [
+     "wenyuange@8",
+     "组 wenyuange@8"
+    ]
+   }
+  },
+  "raw_pulled": 0,
+  "products": {
+   "01": "cv0.10.35-c8-g-e3b0c4-job22586"
+  },
+  "models": {
+   "registry": 121,
+   "missing": 0,
+   "placed": 0
+  },
+  "args": {
+   "frozen": "none"
+  },
+  "score_rev": 1
+ },
+ "seconds": 249.4,
+ "trust": {
+  "ok": true,
+  "missing_rate": 0.0,
+  "max_missing": 0.05,
+  "why": []
+ }
+}
