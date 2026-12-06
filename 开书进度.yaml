@@ -14,7 +14,7 @@ gates:
   B: {status: "未确认"}
 waiting_on:
   - CV3 文意缓存剔格名单（落字前必须）；2c 少见字、2d 形近字人审页（单字不问用户，拿不准挂网站待审）
-  - 下次整册重跑：升 cv0.10.34＋manager≥0.7.98，guji corpus pin --global-ver 38 改钉底库 b38，先评估 #2683 glyph_near.universal／glyph_analyzer 对汉书是否有益（不要就写书层关），同次删书层旧 knn／consensus／near_shape 值，升 wenyuange@8（cv≥0.10.12，含 crop_fix、vline_track:false）后删书层同值 crop_fix／vline_track；inner_frame_cross_stop、symbol_shape 书层保留
+  - 下次整册重跑：升 cv0.10.34＋manager v0.7.100（发版后一次性升，不先单升 cv），guji corpus pin --vol <册> --global-ver 38 改钉底库 b38，先评估 #2683 glyph_near.universal／glyph_analyzer 对汉书是否有益（不要就写书层关），同次删书层旧 knn／consensus／near_shape 值，升 wenyuange@8（cv≥0.10.12，含 crop_fix、vline_track:false）后删书层同值 crop_fix／vline_track；inner_frame_cross_stop、symbol_shape 书层保留
 approvals: 暂无记录          # 授权详情见 经验/迭代经验-2026-11-26至11-30.md
 
 dashboard:
