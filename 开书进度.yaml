@@ -7,20 +7,20 @@ goal: v0.1                       # 日志里「关口 A、v0.1 都要核」；�
 pilot_vols: ["02", "06", "26"]   # 先行册；册 01（目录）另作册1 切分与快审
 vols: {registered: "01-53", total: 53}
 reference: {source: "殆知阁 daizhige 0249-0251.jsonl（不含班馬異同）", witness: hanshu_wyg_daizhige.txt}
-pins: {cv: "0.9.16（拟换 0.10.2）", groups: "wenyuange@1（拟换 @5）", code: k2}
+pins: {cv: "0.10.32", manager: "0.7.93", groups: "wenyuange@5（wy8 包名）", corpus: 7, base: b37}
 glyph_borrow: [glyphlib-wyg-v1]
 gates:
   A: {status: "未确认"}
   B: {status: "未确认"}
 waiting_on:
-  - 册1 快审页用户点完后：收结果、confirm 事件（含五对码 7 格）、落库、从 glyph_match --force 重跑
-  - 换钉 cv 0.10.2＋wenyuange@5 后 01/02/06/26 整册重跑（排在册1快审落库之后）
+  - CV3 文意缓存剔格名单（落字前必须）；2c 少见字、2d 形近字人审页（单字不问用户，拿不准挂网站待审）
+  - 下次整册重跑：升 cv0.10.34＋manager v0.7.100（发版后一次性升，不先单升 cv），guji corpus pin --vol <册> --global-ver 38 改钉底库 b38，先评估 #2683 glyph_near.universal／glyph_analyzer 对汉书是否有益（不要就写书层关），同次删书层旧 knn／consensus／near_shape 值，升 wenyuange@8（cv≥0.10.12，含 crop_fix、vline_track:false）后删书层同值 crop_fix／vline_track；inner_frame_cross_stop、symbol_shape 书层保留
 approvals: 暂无记录          # 授权详情见 经验/迭代经验-2026-11-26至11-30.md
 
 dashboard:
-  as_of: 2026-12-02
+  as_of: 2026-12-05
   steps: [done, doing, part, todo, todo, todo, todo, todo]
-  notes: ["01/02/06/26 已按 cv0.10.12+wy7 跑完（symb2；01 另有 symb4）", "只做 01、02；卷端标题列与小注混排切分错仍多，CV2 修法 A/B 中", "字形库已有实例但字形快审因切分问题暂停", "", "", "", "", ""]
-  now: "01、02 等 CV2 修卷端标题列切分；symb4（01）作新底，未标 main"
-  next: "CV2 修法 A/B 过后 01、02 一次升到新 cv（v0.10.17）+底库 b37；再重出字审页；02 p158 补跑等 Sheldon 点权限"
-  block: "切分错仍多（卷端标题列、小注混排）；06、26 暂停"
+  notes: ["01、02 已按 cv0.10.32+b37 整册重跑并标 main（01 pins1205 待审 178/28280；02 待审 205/38875），未上站未落字", "只做 01、02；06、26 暂停", "01 硬闸 cut-2d 50 列全对（银标）；54 未清列逐列看图，真错 2 列已钉", "2c 01 缺样本 57 格、02 84 格；2d 01 74 格、02 104 格（已巳己曰日 归文意）", "", "", "", ""]
+  now: "2c/2d 分析完成；人审页按保守办法，拿不准留网站待审"
+  next: "CV3 剔格名单到后落字；下次整册重跑升 cv0.10.33"
+  block: "落字等 CV3 文意缓存剔格名单"
