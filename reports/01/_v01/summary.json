@@ -1,12 +1,12 @@
 {
  "book": "01",
- "n": 214,
+ "n": 220,
  "by_reason": {
   "manual_cells_remapped": 49,
   "hard_pair": 37,
-  "lib_sparse_dissent": 29,
+  "lib_sparse_dissent": 30,
   "ref_gap": 24,
-  "lib_missing": 15,
+  "lib_missing": 20,
   "seg_col_unaligned": 13,
   "group_demoted": 12,
   "variant_pair": 7,
@@ -14,9 +14,9 @@
   "occluded_no_ref": 6,
   "seg_defect": 5,
   "group_abstain": 5,
-  "near_form_guard": 3,
+  "group_ref_dissent": 2,
+  "near_form_guard": 2,
   "occluded_with_ref": 1,
-  "group_ref_dissent": 1,
   "garble_gate": 1
  },
  "algo": 18,
