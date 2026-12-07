@@ -1,0 +1,1 @@
+{"decide_gate":{"checks":[{"key":"6","level":"flag","metrics":{"why":"格与整理本 3 字对不上（格数/类型/几何）"},"name":"col_coord_fallback","reason":"整列坐标对位退回：格与整理本 3 字对不上（格数/类型/几何）","unit":"col"}],"metrics":{"admit_rate":0.9394,"missing":[],"n_admit":62,"n_cells":66},"page":96,"passed":true}}

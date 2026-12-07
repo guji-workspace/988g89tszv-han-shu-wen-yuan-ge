@@ -1,0 +1,1 @@
+{"decide_gate":{"checks":[{"key":"01:16:1:7","level":"flag","metrics":{"channel":"match_solo","char":"𫝊","ref":"傳"},"name":"rare_codepoint","reason":"放行字「𫝊」是罕用码位（已放行字频 0），参校本作其常用异体「傳」（11317）","unit":"cell"}],"metrics":{"admit_rate":0.9864,"missing":[],"n_admit":145,"n_cells":147},"page":16,"passed":true}}

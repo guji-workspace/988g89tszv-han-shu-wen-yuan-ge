@@ -1,0 +1,1 @@
+{"decide_gate":{"checks":[{"key":"7","level":"flag","metrics":{"why":"有歧义（2 种配法，载体吻合 0 vs 0）"},"name":"col_coord_fallback","reason":"整列坐标对位退回：有歧义（2 种配法，载体吻合 0 vs 0）","unit":"col"}],"metrics":{"admit_rate":0.4762,"missing":[],"n_admit":10,"n_cells":21},"page":61,"passed":true}}
