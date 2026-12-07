@@ -7,20 +7,20 @@ goal: v0.1                       # 日志里「关口 A、v0.1 都要核」；�
 pilot_vols: ["02", "06", "26"]   # 先行册；册 01（目录）另作册1 切分与快审
 vols: {registered: "01-53", total: 53}
 reference: {source: "殆知阁 daizhige 0249-0251.jsonl（不含班馬異同）", witness: hanshu_wyg_daizhige.txt}
-pins: {cv: "0.10.32", manager: "0.7.93", groups: "wenyuange@5（wy8 包名）", corpus: 7, base: b37}
+pins: {cv: "0.10.35", manager: "0.7.105（可升 0.7.106）", groups: "wenyuange@9（12-07 升，只标过期不重跑）", corpus: 8, base: b38}
 glyph_borrow: [glyphlib-wyg-v1]
 gates:
   A: {status: "未确认"}
   B: {status: "未确认"}
 waiting_on:
-  - CV3 文意缓存剔格名单（落字前必须）；2c 少见字、2d 形近字人审页（单字不问用户，拿不准挂网站待审）
-  - 下次整册重跑：升 cv0.10.34＋manager v0.7.100（发版后一次性升，不先单升 cv），guji corpus pin --vol <册> --global-ver 38 改钉底库 b38，先评估 #2683 glyph_near.universal／glyph_analyzer 对汉书是否有益（不要就写书层关），同次删书层旧 knn／consensus／near_shape 值，升 wenyuange@8（cv≥0.10.12，含 crop_fix、vline_track:false）后删书层同值 crop_fix／vline_track；inner_frame_cross_stop、symbol_shape 书层保留
-approvals: 暂无记录          # 授权详情见 经验/迭代经验-2026-11-26至11-30.md
+  - 网站待审人裁（01=188、02=211 格，12-07 线上）；54:3:2／74:3:2（傳／傅）以待审人裁为准，不按机器首选重落
+  - 册26 复工时：挪 26:10/11 的 #@（须 guji corpus build 升语料版本）、p37/p38 切分钉、p53/p61 列线复核
+approvals: {g0: "Sheldon 12-07 新书自动推进契约（guji-agent 1-新书启动/新书自动推进契约.md）：一揽子授权（db push/sync、包上传、标main、COS书影、PR自审自合、≤30美元）；汉书上站 G2 已获 12-06 批准"}
 
 dashboard:
-  as_of: 2026-12-05
+  as_of: 2026-12-07
   steps: [done, doing, part, todo, todo, todo, todo, todo]
-  notes: ["01、02 已按 cv0.10.32+b37 整册重跑并标 main（01 pins1205 待审 178/28280；02 待审 205/38875），未上站未落字", "只做 01、02；06、26 暂停", "01 硬闸 cut-2d 50 列全对（银标）；54 未清列逐列看图，真错 2 列已钉", "2c 01 缺样本 57 格、02 84 格；2d 01 74 格、02 104 格（已巳己曰日 归文意）", "", "", "", ""]
-  now: "2c/2d 分析完成；人审页按保守办法，拿不准留网站待审"
-  next: "CV3 剔格名单到后落字；下次整册重跑升 cv0.10.33"
-  block: "落字等 CV3 文意缓存剔格名单"
+  notes: ["01 main=job22773（cv0.10.35+b38+wenyuange@8 包；含 p48 u5549 钉、GM4 放行 2 格）、02 main=job22774（GM4 放行 3 格）；01、02 book-text 0.1.x 已在 main，章号 01/02", "12-06 上站：COS 书影 1600 宽 1-bit 无损 WebP，cos-check 过；线上待审 01=188、02=211", "码位表 config/codepoints.yaml（别→別 晩→晚 屛→屏）", "只做 01、02；06、26 暂停", "","","",""]
+  now: "01、02 已上站；等待审人裁，p53/p61 列线复核"
+  next: "待审人裁落字；册26 复工时处理页钉与语料版本"
+  block: ""
