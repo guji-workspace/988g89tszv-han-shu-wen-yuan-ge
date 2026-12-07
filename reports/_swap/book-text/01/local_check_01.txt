@@ -1,0 +1,16 @@
+改动条目 1 个: 988g89tszv
+通过  V2 格式校验 Book/s/z/v/988g89tszv
+通过  V1 整理本校验
+通过  V3 授权串
+锚点漂移检查：查 1 个改动的 char 文件，断点／标题漂移 0 处，其他标点 0 处
+通过  锚点漂移（断点／标题随改字挪位）
+u 连续性：查 1 个改动的 char 文件，问题 3 处
+  失败 Book/s/z/v/988g89tszv/default/01.char.json: u_retired 里 u=6041 旧版是 6040，新版改成 None（作废记录只增不改）
+  失败 Book/s/z/v/988g89tszv/default/01.char.json: u_retired 里 u=6071 旧版是 6070，新版改成 None（作废记录只增不改）
+  失败 Book/s/z/v/988g89tszv/default/01.char.json: u_retired 里 u=30924 旧版是 6040，新版改成 None（作废记录只增不改）
+失败  u 连续性（旧 u 还在或已登记作废）  见上；补字删字用 scripts/book-text/char_edits.py uid 发号、记作废
+跳过  索引 index/texts（dev 上不提交，每日合并时重建）
+通过  dev 上没有改 index/texts
+格变动出处：全部有出处
+
+有不通过项
