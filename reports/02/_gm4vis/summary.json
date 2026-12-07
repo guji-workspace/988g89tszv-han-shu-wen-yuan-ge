@@ -1,0 +1,141 @@
+{
+ "book": "02",
+ "pack": "cv0.10.35-c8-g-e3b0c4-job22774",
+ "main_req": "main",
+ "ledger_book": null,
+ "ledger_src": null,
+ "pages": "all",
+ "layer_config": {
+  "order": [
+   "seg",
+   "group",
+   "lib"
+  ],
+  "cov_min": 0.9,
+  "lib_min": 5,
+  "seg_defect": false
+ },
+ "layer_overrides": null,
+ "central_rev": 2190763,
+ "main": "cv0.10.35-c8-g-e3b0c4-job22588",
+ "pack_got": "cv0.10.35-c8-g-e3b0c4-job22774",
+ "unchanged": null,
+ "gate": {
+  "blocked": false,
+  "n_regress": 0,
+  "n_geo_same": 0,
+  "n_bad_pages": 0,
+  "n_known": 22,
+  "n_fixed": 0,
+  "n_unregistered": 22,
+  "geometry": true
+ },
+ "diff": {
+  "review_main": 214,
+  "review_new": 211,
+  "flips": {
+   "review→admit": 3
+  }
+ },
+ "human_lost": 0,
+ "admit_changed": {
+  "n": 0,
+  "suspect": 0
+ },
+ "premain": {
+  "hits": 0,
+  "cols": 0,
+  "pass": true
+ },
+ "glyph_lib": {
+  "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
+  "rows": 3287,
+  "sha": "45b223e8dce4"
+ },
+ "glyph_selfcheck": {
+  "state": "none"
+ },
+ "pending": {
+  "cells": 38875,
+  "total": 211,
+  "by_layer": {
+   "1 切分": 17,
+   "2 库缺样本": 84,
+   "3 形近字组": 110,
+   "4 其余": 0
+  },
+  "by_reason": [
+   {
+    "码": "D01",
+    "pending_reason": "occluded_with_ref",
+    "格数": 1
+   },
+   {
+    "码": "H01",
+    "pending_reason": "hard_pair",
+    "格数": 60
+   },
+   {
+    "码": "L01",
+    "pending_reason": "lib_missing",
+    "格数": 29
+   },
+   {
+    "码": "L02",
+    "pending_reason": "lib_sparse_dissent",
+    "格数": 30
+   },
+   {
+    "码": "N01",
+    "pending_reason": "near_form_guard",
+    "格数": 5
+   },
+   {
+    "码": "R01",
+    "pending_reason": "ref_lacuna",
+    "格数": 17
+   },
+   {
+    "码": "R02",
+    "pending_reason": "ref_gap",
+    "格数": 10
+   },
+   {
+    "码": "S05",
+    "pending_reason": "manual_cells_remapped",
+    "格数": 13
+   },
+   {
+    "码": "V01",
+    "pending_reason": "variant_pair",
+    "格数": 26
+   },
+   {
+    "码": "Z01",
+    "pending_reason": "group_abstain",
+    "格数": 7
+   },
+   {
+    "码": "Z02",
+    "pending_reason": "group_conflict",
+    "格数": 3
+   },
+   {
+    "码": "Z03",
+    "pending_reason": "group_demoted",
+    "格数": 10
+   }
+  ]
+ },
+ "pending_body": {
+  "cells": 38875,
+  "total": 211,
+  "pass_rate": 0.994572,
+  "nonbody_cells": 0,
+  "nonbody_pending": 0,
+  "nonbody_pages": [],
+  "page_kinds_src": "/root/.guji-data/main/988g89tszv/books/02.yaml"
+ },
+ "pass": true,
+ "secs": 807.1
+}
