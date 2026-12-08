@@ -7,7 +7,7 @@ goal: v0.1                       # 日志里「关口 A、v0.1 都要核」；�
 pilot_vols: ["02", "06", "26"]   # 先行册；册 01（目录）另作册1 切分与快审
 vols: {registered: "01-53", total: 53}
 reference: {source: "殆知阁 daizhige 0249-0251.jsonl（不含班馬異同）", witness: hanshu_wyg_daizhige.txt}
-pins: {cv: "0.10.35", manager: "0.7.105（可升 0.7.106）", groups: "wenyuange@9（12-07 升，只标过期不重跑）", corpus: 8, base: b38}
+pins: {cv: "0.10.36", manager: "0.7.107", groups: "wenyuange@9（12-07 升，只标过期不重跑）", corpus: 8, base: b38}
 glyph_borrow: [glyphlib-wyg-v1]
 gates:
   A: {status: "未确认"}
@@ -18,9 +18,9 @@ waiting_on:
 approvals: {g0: "Sheldon 12-07 新书自动推进契约（guji-agent 1-新书启动/新书自动推进契约.md）：一揽子授权（db push/sync、包上传、标main、COS书影、PR自审自合、≤30美元）；汉书上站 G2 已获 12-06 批准"}
 
 dashboard:
-  as_of: 2026-12-07
+  as_of: 2026-12-08
   steps: [done, doing, part, todo, todo, todo, todo, todo]
-  notes: ["01 main=job22773（cv0.10.35+b38+wenyuange@8 包；含 p48 u5549 钉、GM4 放行 2 格）、02 main=job22774（GM4 放行 3 格）；01、02 book-text 0.1.x 已在 main，章号 01/02", "12-06 上站：COS 书影 1600 宽 1-bit 无损 WebP，cos-check 过；线上待审 01=188、02=211", "码位表 config/codepoints.yaml（别→別 晩→晚 屛→屏）", "只做 01、02；06、26 暂停", "","","",""]
-  now: "01、02 已上站；等待审人裁，p53/p61 列线复核"
+  notes: ["01 main=job22982（cv0.10.36+b38+wenyuange@9；p53 列线已修）、02 main=job22774（cv0.10.35 包，只标过期不重跑）；自动接力：正式跑→推包→标main→出快审页，不等点头（12-07 契约）；01、02 book-text 0.1.x 已在 main，章号 01/02", "12-06 上站：COS 书影 1600 宽 1-bit 无损 WebP，cos-check 过；线上待审 01=188、02=211", "码位表 config/codepoints.yaml（别→別 晩→晚 屛→屏）", "只做 01、02；06、26 暂停", "","","",""]
+  now: "01、02 已上站；01 落字后文本重发排队中（data.yml）；p61 列线待复核（5 条整列钉按旧列号）"
   next: "待审人裁落字；册26 复工时处理页钉与语料版本"
   block: ""
