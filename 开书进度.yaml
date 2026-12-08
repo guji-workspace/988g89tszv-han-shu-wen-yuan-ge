@@ -7,7 +7,7 @@ goal: v0.1                       # 日志里「关口 A、v0.1 都要核」；�
 pilot_vols: ["02", "06", "26"]   # 先行册；册 01（目录）另作册1 切分与快审
 vols: {registered: "01-53", total: 53}
 reference: {source: "殆知阁 daizhige 0249-0251.jsonl（不含班馬異同）", witness: hanshu_wyg_daizhige.txt}
-pins: {cv: "0.10.36", manager: "0.7.107", groups: "wenyuange@9（12-07 升，只标过期不重跑）", corpus: 8, base: b38}
+pins: {cv: "0.10.38", manager: "0.7.108", groups: "wenyuange@9（12-07 升，只标过期不重跑）", corpus: 8, base: b38}
 glyph_borrow: [glyphlib-wyg-v1]
 gates:
   A: {status: "未确认"}
@@ -20,7 +20,7 @@ approvals: {g0: "Sheldon 12-07 新书自动推进契约（guji-agent 1-新书启
 dashboard:
   as_of: 2026-12-08
   steps: [done, doing, part, todo, todo, todo, todo, todo]
-  notes: ["01 main=job22982（cv0.10.36+b38+wenyuange@9；p53 列线已修）、02 main=job22774（cv0.10.35 包，只标过期不重跑）；自动接力：正式跑→推包→标main→出快审页，不等点头（12-07 契约）；01、02 book-text 0.1.x 已在 main，章号 01/02", "12-06 上站：COS 书影 1600 宽 1-bit 无损 WebP，cos-check 过；线上待审 01=188、02=211", "码位表 config/codepoints.yaml（别→別 晩→晚 屛→屏）", "只做 01、02；06、26 暂停", "","","",""]
-  now: "01、02 已上站；01 落字后文本重发排队中（data.yml）；p61 列线待复核（5 条整列钉按旧列号）"
+  notes: ["01 main=job23069（cv0.10.38+b38+wenyuange@9；p53、p61 去题头条线，p61 对上参校本格位表；送审 144→105）、02 main=job22774（cv0.10.35 包，只标过期不重跑）；自动接力：正式跑→推包→标main→出快审页，不等点头（12-07 契约）；01、02 book-text 0.1.x 已在 main，章号 01/02", "12-06 上站：COS 书影 1600 宽 1-bit 无损 WebP，cos-check 过；线上待审 01=188、02=211", "码位表 config/codepoints.yaml（别→別 晩→晚 屛→屏）", "只做 01、02；06、26 暂停", "","","",""]
+  now: "01、02 已上站；01 落字后文本重发排队中（data.yml）；参校本格位表对不上的列：body 页 1000 列一致、14 列不一致（p10:5、20:3、33:2、37:8、38 题名页、106、108、123:5、181:3），逐列修中"
   next: "待审人裁落字；册26 复工时处理页钉与语料版本"
   block: ""
