@@ -1,0 +1,6 @@
+name: ying
+chars: [穎, 頴]
+min_train: 8
+cand_score: 0.93
+outsiders: {chars: [潁, 穗, 頌, 頃], per_char: 12, exclude_family: true}
+sim_model_path: models/glyph_sim_wyg/model.pt
