@@ -29,7 +29,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "eed6df14dd3f393ee497fb66f069f918dd1504339f0888669371e8bc33613efb", "row_segment": "735751e06da96277075a744d568151e6078465f6993b574fd5bc49d26d17d357", "cell_shrink": "fef41090a5eff2a1936c05c8149e90ac0d583762a1a065e99a08690dce38830a", "seed_admit": "6d5ab6478f3dfc9bc85a6f494c58c825ea5446b243c66fb20080793773d17819"},
+          "products_sha": {"border_detect": "eed6df14dd3f393ee497fb66f069f918dd1504339f0888669371e8bc33613efb", "row_segment": "735751e06da96277075a744d568151e6078465f6993b574fd5bc49d26d17d357", "cell_shrink": "fef41090a5eff2a1936c05c8149e90ac0d583762a1a065e99a08690dce38830a", "seed_admit": "232253da3897b9bb18fd7a00312051fcce80507e4a325e0cb111e9394232d899"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -5187,7 +5187,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "012fe6b039c54613bf1f1a96d139bf72789f6fa4119baeeb3af5f3b95c2b52fc", "row_segment": "32fd4a175b1d3373d1ab275b0f7e398870d6c3e70b079fc12837eed30674cf28", "cell_shrink": "ffd26086d12713ea83ce70d04152bb329919d20c5ef92968e3a78878f99f4d56", "seed_admit": "3169dbc9d62e4ff66141a457dd5ccdb27a651d492e9b14deeb50d7584b273e75"},
+          "products_sha": {"border_detect": "012fe6b039c54613bf1f1a96d139bf72789f6fa4119baeeb3af5f3b95c2b52fc", "row_segment": "32fd4a175b1d3373d1ab275b0f7e398870d6c3e70b079fc12837eed30674cf28", "cell_shrink": "ffd26086d12713ea83ce70d04152bb329919d20c5ef92968e3a78878f99f4d56", "seed_admit": "a97576756a892d16ba570db03a75bba423652fed1494ba8a007707568d20b05f"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -7031,7 +7031,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "e9d813c9c58489b0e344ecd5713ce5284df7477cc0bfae456fc13ecc99f7a487", "row_segment": "c7a2ecea833b98f390350443612e4437997928948c081e3a854efe97eb05f20c", "cell_shrink": "e207df26db373a400627ec7077362631c94328de0157a751107d0ce107f96ac0", "seed_admit": "acc44acd4aabb853108798e182a6a836d2d78ce08f705810fc453a541902ced0"},
+          "products_sha": {"border_detect": "e9d813c9c58489b0e344ecd5713ce5284df7477cc0bfae456fc13ecc99f7a487", "row_segment": "c7a2ecea833b98f390350443612e4437997928948c081e3a854efe97eb05f20c", "cell_shrink": "e207df26db373a400627ec7077362631c94328de0157a751107d0ce107f96ac0", "seed_admit": "f4befaeb993786fcd5d03616d936e3efd61ebdd04d13adce137a8855d8cf1a8d"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -8142,7 +8142,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "552bfd6943a0002d32cb962590cba4e1139b52ba1186fef347d87b6300108e36", "row_segment": "5188fe66fb1c4ec0da86faf7181dfe047127daf9b8f45d594f0b0b4bd8bb121d", "cell_shrink": "d956a56f9e0a9b5384ca8bd1dde4754c2e001f51d4276a00bae9557a50d496e5", "seed_admit": "e5229b942395b46cf57558de613819283bb431ef57726453ca86838548f883e4"},
+          "products_sha": {"border_detect": "552bfd6943a0002d32cb962590cba4e1139b52ba1186fef347d87b6300108e36", "row_segment": "5188fe66fb1c4ec0da86faf7181dfe047127daf9b8f45d594f0b0b4bd8bb121d", "cell_shrink": "d956a56f9e0a9b5384ca8bd1dde4754c2e001f51d4276a00bae9557a50d496e5", "seed_admit": "773f9f75b64b4ec6d6e44685bd900cea87263decd0af1e6f579e695e931df13f"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -10433,7 +10433,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "4e9aa50bd6c31cd6a6aee09808fb9edf322b526ee143c39d7116464f261d6f0b", "row_segment": "5743f82d9d84156985993cefc637eb426d88a3998018025d8fa404436bd6b74d", "cell_shrink": "a519bc598f68073e45cfad448b79b3a63641385d9e9bdbd8f0711970d7a2b6c3", "seed_admit": "46045afff42f7903463cde6f6fca8ed966fce952c98337e1d6c3ee64600ee856"},
+          "products_sha": {"border_detect": "4e9aa50bd6c31cd6a6aee09808fb9edf322b526ee143c39d7116464f261d6f0b", "row_segment": "5743f82d9d84156985993cefc637eb426d88a3998018025d8fa404436bd6b74d", "cell_shrink": "a519bc598f68073e45cfad448b79b3a63641385d9e9bdbd8f0711970d7a2b6c3", "seed_admit": "ec7cb2b7678715216a44c765a6c086dac126e1a6ef57cad1b445102d35ad621d"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -13870,7 +13870,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "2d6b25e87b713cdf45ed40caa5434315fe6ad6828adce32686fee3eb612e0232", "row_segment": "dd1cc4480be7af446ffaec8d05842122481b453bf73e90ebf27e2df93b207216", "cell_shrink": "831799e7b72760947f6ba599c5f3a0502d8d4bdc1bbf6bce6d5f832b8b34ee0d", "seed_admit": "074d618a1ce1a99916b697fff513a304269dcbf1bf272c1eaca2915d34fb4646"},
+          "products_sha": {"border_detect": "2d6b25e87b713cdf45ed40caa5434315fe6ad6828adce32686fee3eb612e0232", "row_segment": "dd1cc4480be7af446ffaec8d05842122481b453bf73e90ebf27e2df93b207216", "cell_shrink": "831799e7b72760947f6ba599c5f3a0502d8d4bdc1bbf6bce6d5f832b8b34ee0d", "seed_admit": "9f72f85e3fd76542a23e2d8370421366d781c2e3688bfce700c8dde45365edf1"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -25911,7 +25911,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "98ae64141bb7d3d4c775f6933c2a40a0d9696d59fecb0dd0f0c90c99b7c56902", "row_segment": "304a3302042310f2a6c2b869ec316d86c9660d568cb6a8b99708e4f3f55beb0e", "cell_shrink": "b6db7e9c9cc44e534db502bff9bbe81c6753b3465f5e0ea854e260f5329e62eb", "seed_admit": "3df0f6cbad25735ae4923fc6b96a521960a60d74bf96a1a4f3b9aa87fc5aa37e"},
+          "products_sha": {"border_detect": "98ae64141bb7d3d4c775f6933c2a40a0d9696d59fecb0dd0f0c90c99b7c56902", "row_segment": "304a3302042310f2a6c2b869ec316d86c9660d568cb6a8b99708e4f3f55beb0e", "cell_shrink": "b6db7e9c9cc44e534db502bff9bbe81c6753b3465f5e0ea854e260f5329e62eb", "seed_admit": "6187f7f27c7280ebb25fbd4c12c27b70cd21b1b1227445571f2c0c285ee85ad4"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -28783,7 +28783,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "527d05b2af378281d0786d119176f2f71d8e14cde92fe1898d35399a7070f165", "row_segment": "4fc82a29f4cdec1555580620ed26c2c3571dcc998a555fcbcf81af9f15f1e20b", "cell_shrink": "840c40d4e6aa288d36d5de9fa18e3d076f62744700adb3b1f78d4e468a397089", "seed_admit": "28ca59d989024320c665c4ee6f0f7918af913b2a78f886ea901849e78d93a6d5"},
+          "products_sha": {"border_detect": "527d05b2af378281d0786d119176f2f71d8e14cde92fe1898d35399a7070f165", "row_segment": "4fc82a29f4cdec1555580620ed26c2c3571dcc998a555fcbcf81af9f15f1e20b", "cell_shrink": "840c40d4e6aa288d36d5de9fa18e3d076f62744700adb3b1f78d4e468a397089", "seed_admit": "aa2526d8399f29e715af41b5387f19699cf9866e1ec5b345158c7464657608bd"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -39267,7 +39267,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "991596df22e51cc08d9a4499e134f5f99680f8d27800249e917730884d877ed5", "row_segment": "7048952baef7276f9b5903064b1bf141581f16c8d64388c04ce69c23ff9bb848", "cell_shrink": "1244de778b9845202010c9597e293e8139feaa8b00588e57ef1baab03ecafacd", "seed_admit": "fd22999189ef4c9dc59a4dbc675118463227731cfed6cc94580f55a74df426d2"},
+          "products_sha": {"border_detect": "991596df22e51cc08d9a4499e134f5f99680f8d27800249e917730884d877ed5", "row_segment": "7048952baef7276f9b5903064b1bf141581f16c8d64388c04ce69c23ff9bb848", "cell_shrink": "1244de778b9845202010c9597e293e8139feaa8b00588e57ef1baab03ecafacd", "seed_admit": "a1eb244a2bcb655e8018d860ad8f6a46109422e7e885294885f7e24d55243c0b"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
@@ -43841,7 +43841,7 @@
           "rev": "bf193fbb",
           "pipeline": "keben_body_v2",
           "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "5b2629de55c6492dccad510c667ea2a0ee4e614575b6e64231544f1b6955d828", "row_segment": "eb8ee3a5d20c1eaf90f894632a00b505a16e28332a1a448c227862e784104149", "cell_shrink": "7f42530b21f6d8a32cb0fdbe1c6e3916c21400bc0a3c719d5d41281819a9b42b", "seed_admit": "5b08cd6694310907cb019da0ad9dd90470bc31516403f26a4b780e1a721b203f"},
+          "products_sha": {"border_detect": "5b2629de55c6492dccad510c667ea2a0ee4e614575b6e64231544f1b6955d828", "row_segment": "eb8ee3a5d20c1eaf90f894632a00b505a16e28332a1a448c227862e784104149", "cell_shrink": "7f42530b21f6d8a32cb0fdbe1c6e3916c21400bc0a3c719d5d41281819a9b42b", "seed_admit": "04c0eeb840e7ac2585b7608fc75ede6bc5fa5becdcdfc3b9792e1ac03f2339a1"},
           "snapshot": "988g89tszv 本地产物（02）"
         }
       },
