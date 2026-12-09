@@ -1,0 +1,35 @@
+{
+ "book": "01",
+ "pages": 201,
+ "columns": {
+  "same": 1593,
+  "state": 6
+ },
+ "a": {
+  "cells": 28292,
+  "review": 99,
+  "admit": 28154,
+  "human": 37,
+  "excluded": 2,
+  "no_seed_admit": 0,
+  "review_rate": 0.0035
+ },
+ "b": {
+  "cells": 28292,
+  "review": 93,
+  "admit": 28160,
+  "human": 37,
+  "excluded": 2,
+  "no_seed_admit": 0,
+  "review_rate": 0.00329
+ },
+ "flips": {
+  "review→admit": 6
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_v41/_m",
+ "b_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_v41/_c"
+}
