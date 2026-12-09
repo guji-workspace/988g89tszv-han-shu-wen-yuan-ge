@@ -1,0 +1,44 @@
+{
+ "book": "02",
+ "pages": 195,
+ "columns": {
+  "cells": 3,
+  "geom": 14,
+  "same": 1506,
+  "text": 27,
+  "state": 2
+ },
+ "a": {
+  "cells": 38875,
+  "review": 211,
+  "admit": 38664,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00543
+ },
+ "b": {
+  "cells": 38876,
+  "review": 187,
+  "admit": 38682,
+  "human": 7,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00481
+ },
+ "flips": {
+  "admit→review": 3,
+  "切没了": 3,
+  "新切出": 4,
+  "切没了·原是送审": 1,
+  "新切出·送审": 1,
+  "review→admit": 20,
+  "review→human": 7
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_v38/_m",
+ "b_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_v38/_c"
+}

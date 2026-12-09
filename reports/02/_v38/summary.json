@@ -1,0 +1,162 @@
+{
+ "book": "02",
+ "pack": "cv0.10.38-c8-g-77b9a6-job23166",
+ "main_req": "main",
+ "ledger_book": null,
+ "ledger_src": null,
+ "pages": "all",
+ "layer_config": {
+  "order": [
+   "seg",
+   "group",
+   "lib"
+  ],
+  "cov_min": 0.9,
+  "lib_min": 5,
+  "seg_defect": false
+ },
+ "layer_overrides": null,
+ "central_rev": 2214377,
+ "preflight": [
+  {
+   "缺": "config/groups/pair_clf.json（形近字对分类器）",
+   "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only config/groups/pair_clf.json --no-rebuild"
+  },
+  {
+   "缺": "corpus/ 下没有语料文件（册钉的语料文件名见起跑报错）",
+   "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
+  }
+ ],
+ "main": "cv0.10.35-c8-g-e3b0c4-job22774",
+ "pack_got": "cv0.10.38-c8-g-77b9a6-job23166",
+ "unchanged": null,
+ "gate": {
+  "blocked": false,
+  "n_regress": 0,
+  "n_geo_same": 0,
+  "n_bad_pages": 0,
+  "n_known": 21,
+  "n_fixed": 1,
+  "n_unregistered": 21,
+  "geometry": true
+ },
+ "diff": {
+  "review_main": 211,
+  "review_new": 187,
+  "flips": {
+   "admit→review": 3,
+   "切没了": 3,
+   "新切出": 4,
+   "切没了·原是送审": 1,
+   "新切出·送审": 1,
+   "review→admit": 20,
+   "review→human": 7
+  }
+ },
+ "human_lost": 0,
+ "admit_changed": {
+  "n": 5,
+  "suspect": 0
+ },
+ "premain": {
+  "hits": 0,
+  "cols": 0,
+  "pass": true
+ },
+ "glyph_lib": {
+  "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
+  "rows": 3320,
+  "sha": "e6c64d18048a"
+ },
+ "glyph_selfcheck": {
+  "state": "none"
+ },
+ "dense_pages": {
+  "min": 5,
+  "pages": 4,
+  "cells": 37
+ },
+ "pending": {
+  "cells": 38876,
+  "total": 187,
+  "by_layer": {
+   "1 切分": 21,
+   "2 库缺样本": 79,
+   "3 形近字组": 87,
+   "4 其余": 0
+  },
+  "by_reason": [
+   {
+    "码": "D01",
+    "pending_reason": "occluded_with_ref",
+    "格数": 7
+   },
+   {
+    "码": "H01",
+    "pending_reason": "hard_pair",
+    "格数": 47
+   },
+   {
+    "码": "L01",
+    "pending_reason": "lib_missing",
+    "格数": 22
+   },
+   {
+    "码": "L02",
+    "pending_reason": "lib_sparse_dissent",
+    "格数": 26
+   },
+   {
+    "码": "N01",
+    "pending_reason": "near_form_guard",
+    "格数": 4
+   },
+   {
+    "码": "R01",
+    "pending_reason": "ref_lacuna",
+    "格数": 17
+   },
+   {
+    "码": "R02",
+    "pending_reason": "ref_gap",
+    "格数": 10
+   },
+   {
+    "码": "S05",
+    "pending_reason": "manual_cells_remapped",
+    "格数": 12
+   },
+   {
+    "码": "V01",
+    "pending_reason": "variant_pair",
+    "格数": 24
+   },
+   {
+    "码": "Z01",
+    "pending_reason": "group_abstain",
+    "格数": 7
+   },
+   {
+    "码": "Z02",
+    "pending_reason": "group_conflict",
+    "格数": 3
+   },
+   {
+    "码": "Z03",
+    "pending_reason": "group_demoted",
+    "格数": 8
+   }
+  ]
+ },
+ "pending_body": {
+  "cells": 38876,
+  "total": 187,
+  "pass_rate": 0.99519,
+  "nonbody_cells": 0,
+  "nonbody_pending": 0,
+  "nonbody_pages": [],
+  "page_kinds_src": "/root/.guji-data/main/988g89tszv/books/02.yaml"
+ },
+ "pass": true,
+ "secs": 1026.0
+}

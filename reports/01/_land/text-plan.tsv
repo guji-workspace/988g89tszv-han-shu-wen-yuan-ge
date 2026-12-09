@@ -1,21 +1,8 @@
 格	现行字	包字	落字	类别	book-text格
-38:4:7	蠻	祕	祕	machine_change	38:4:8
-38:5:2	帝	紀	紀	machine_change	38:5:1
-53:2:1	志	前	前	machine_change	53:3:1
-53:2:3	第	書	書	machine_change	53:3:2
-53:2:5	八	二	二	machine_change	53:3:3
-53:2:7	下	八	八	machine_change	53:3:4
-53:3:1	地	志	志	machine_change	53:4:1
-53:3:3	理	八	八	machine_change	53:4:2
-53:5:1	志	前	前	machine_change	53:6:1
-53:5:3	第	書	書	machine_change	53:6:2
-53:5:5		□	二	pending_first_choice	
-53:5:6	九	十	十	machine_change	53:6:3
-53:6:1	溝	志	志	machine_change	53:7:1
-53:6:2	洫	第	第	machine_change	53:7:2
-53:7:1	前	溝	溝	machine_change	53:8:1
-53:7:2	三	洫	洫	machine_change	53:8:5
-61:8:1		□	蒯	pending_first_choice	
-61:8:2		□	通	pending_first_choice	
-61:8:3		□	伍	pending_first_choice	
-61:8:4		□	被	pending_first_choice	
+2:4:21a	藏	蔵	蔵	machine_change	2:4:21a
+12:5:9		□	□	unk_keep	12:5:9
+16:2:1		□	□	unk_keep	16:2:1
+61:7:1	蒯	列	列	machine_change	61:8:1
+61:7:2	通	傳	傳	machine_change	61:8:2
+61:7:3	伍	第	第	machine_change	61:8:3
+61:7:5	被	五	五	machine_change	61:8:4

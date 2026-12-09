@@ -1,0 +1,5 @@
+vol	page	n	cols	seg	reasons	to
+01	38	7	1	0	occluded_no_ref 6、ref_ocr_diff 1	2b 遮挡（印章／污迹页，核 seal_detect 与钉 blank）
+01	37	6	1	6	seg_col_unaligned 5、seg_defect 1	2b 切分
+01	123	5	1	0	lib_sparse_dissent 3、ref_gap 2	2b 切分／1d 对位（先看图定成因）
+01	181	5	4	0	manual_cells_remapped 2、near_form_guard 1、hard_pair 1、group_demoted 1	2b 切分／1d 对位（先看图定成因）
