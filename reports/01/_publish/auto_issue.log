@@ -1460,3 +1460,498 @@ alt：100/102 格
   核线上 988g89tszv 册 1：还没读到，28 秒内每 20 秒再试
 ⚠ 线上格数与本地不符：01（CDN 缓存？几分钟后再核）
 01: land 退出码 0
+01: 条目上次对到 cv0.10.38-c8-g-77b9a6-job23300，main 是 cv0.10.50-c8-g-77b9a6-wyg01-wenyi-release，走 guji land 对账
+已取：products/988g89tszv/01/cv0.10.50-c8-g-77b9a6-wyg01-wenyi-release → /home/user/988g89tszv-han-shu-wen-yuan-ge/products/01（4446 个文件）
+ⓘ 01 不现算候选字 cands/1：缺向量模板索引 emb_9749abbd0c482b3c.npz：先 `guji cache pull-rare-index --charset unicode-cjk-ab`；条目里原有的 cands 保留（keep_old_alt），要强制跑加 --audit-cands
+  01 送审原因对账：cv 直写 71 格，与 manager 反推不同 1 格（/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_land/pending-reason-diff.tsv）
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/events/",
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "rev": 2353438,
+ "files": 6,
+ "written": 0,
+ "removed": 0,
+ "reused": 0,
+ "fetched": 0,
+ "blobs": 0
+}
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "local_changes": [
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "remote_changes": [],
+ "merged": [],
+ "pull": null,
+ "action": "push",
+ "push": {
+  "commit": "push-only:988g89tszv@2353438",
+  "import_id": 9185,
+  "rev_from": 2353616,
+  "rev_to": 2353620,
+  "per_table": {
+   "workspaces": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "books": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "events": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "consumed": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchors": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "verdicts": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "pending_items": {
+    "rows": 532,
+    "insert": 3,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "list_rows": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "ai_notes": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "file_chunks": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_sources": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_instances": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyphs": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_exemplars": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_admissions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_evictions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_labels": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_clears": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "source_files": {
+    "rows": 1,
+    "insert": 0,
+    "update": 1,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchor_patches_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "corpus_files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   }
+  },
+  "per_ws": {
+   "988g89tszv": {
+    "changes": 4
+   }
+  },
+  "problems": {
+   "988g89tszv": []
+  },
+  "skipped": {
+   "988g89tszv": {}
+  },
+  "invalid_events": [],
+  "dry_run": false,
+  "voids": null,
+  "pending_u": null,
+  "only": [
+   "feedback/lists/pending/988g89tszv/01.items.jsonl"
+  ],
+  "pushed": [
+   "feedback/lists/pending/988g89tszv/01.items.jsonl"
+  ],
+  "images": null,
+  "base_rev": 2353438
+ }
+}
+  01 清理释放 0.11 GB
+01	有变	关3，不动 99	明细 /home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_land/land-detail.tsv	已写 3 行
+{"changed": ["01"], "unchanged": []}
+发站：1 册（01）排队等发站空闲、发完还要核线上，可能要几十分钟，期间没有输出是正常的；每册发完会打结论
+发站 01：success
+  核线上 988g89tszv 册 1：还没读到，359 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，338 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，317 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，296 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，275 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，255 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，234 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，213 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，192 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，172 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，151 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，130 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，110 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，89 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，68 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，48 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，27 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，6 秒内每 20 秒再试
+⚠ 线上格数与本地不符：01（CDN 缓存？几分钟后再核）
+01: land 退出码 0
+01: 条目上次对到 cv0.10.50-c8-g-77b9a6-wyg01-wenyi-release，main 是 cv0.10.50-c8-g-77b9a6-wyg01-halfrelease，走 guji land 对账
+已取：products/988g89tszv/01/cv0.10.50-c8-g-77b9a6-wyg01-halfrelease → /home/user/988g89tszv-han-shu-wen-yuan-ge/products/01（4446 个文件）
+ⓘ 01 不现算候选字 cands/1：缺向量模板索引 emb_9749abbd0c482b3c.npz：先 `guji cache pull-rare-index --charset unicode-cjk-ab`；条目里原有的 cands 保留（keep_old_alt），要强制跑加 --audit-cands
+  01 送审原因对账：cv 直写 65 格，与 manager 反推不同 1 格（/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_land/pending-reason-diff.tsv）
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/events/",
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "rev": 2353637,
+ "files": 6,
+ "written": 0,
+ "removed": 0,
+ "reused": 0,
+ "fetched": 0,
+ "blobs": 0
+}
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "local_changes": [
+  "feedback/lists/pending/988g89tszv/01.items.jsonl"
+ ],
+ "remote_changes": [],
+ "merged": [],
+ "pull": null,
+ "action": "push",
+ "push": {
+  "commit": "push-only:988g89tszv@2353637",
+  "import_id": 9190,
+  "rev_from": 2353637,
+  "rev_to": 2353644,
+  "per_table": {
+   "workspaces": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "books": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "events": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "consumed": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchors": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "verdicts": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "pending_items": {
+    "rows": 538,
+    "insert": 6,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "list_rows": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "ai_notes": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "file_chunks": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_sources": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_instances": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyphs": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_exemplars": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_admissions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_evictions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_labels": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_clears": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "source_files": {
+    "rows": 1,
+    "insert": 0,
+    "update": 1,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchor_patches_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "corpus_files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   }
+  },
+  "per_ws": {
+   "988g89tszv": {
+    "changes": 7
+   }
+  },
+  "problems": {
+   "988g89tszv": []
+  },
+  "skipped": {
+   "988g89tszv": {}
+  },
+  "invalid_events": [],
+  "dry_run": false,
+  "voids": null,
+  "pending_u": null,
+  "only": [
+   "feedback/lists/pending/988g89tszv/01.items.jsonl"
+  ],
+  "pushed": [
+   "feedback/lists/pending/988g89tszv/01.items.jsonl"
+  ],
+  "images": null,
+  "base_rev": 2353637
+ }
+}
+  01 清理释放 0.03 GB
+01	有变	关6，不动 93	明细 /home/user/988g89tszv-han-shu-wen-yuan-ge/reports/01/_land/land-detail.tsv	已写 6 行
+{"changed": ["01"], "unchanged": []}
+发站：1 册（01）排队等发站空闲、发完还要核线上，可能要几十分钟，期间没有输出是正常的；每册发完会打结论
+发站 01：success
+  核线上 988g89tszv 册 1：还没读到，359 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，338 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，311 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，290 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，269 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，249 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，228 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，206 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，185 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，164 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，142 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，121 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，100 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，79 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，59 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，38 秒内每 20 秒再试
+  核线上 988g89tszv 册 1：还没读到，16 秒内每 20 秒再试
+⚠ 线上格数与本地不符：01（CDN 缓存？几分钟后再核）
+01: land 退出码 0

@@ -1,13 +1,7 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-53:5:5	close	pi_da7d4c14465e	open	closed	fbe188f8d3617c95d81a095bfcd5819d7ec7bd1d	fbe188f8d3617c95d81a095bfcd5819d7ec7bd1d	53:5:5	pipeline	
-67:4:5b	开	pi_217944dda77d		open		0ff606b5f1787618a2f78e81085063bc7ec7bb06		pipeline	alt,conf,ctx,form_src,lib,lib_top,margin,pending_reason,pending_reason_cause,review,why
-67:4:6	开	pi_7b06442bcee7		open		2572735ec6e89ff984cbebefd0c3ef92802a5c26		pipeline	alt,conf,ctx,form_src,lib,lib_top,margin,pending_reason,pending_reason_cause,review,why
-67:4:7	close	pi_f4f1dcde7a76	open	closed	d6495275ad9593e9c655f6430d84cbac1a02402a	d6495275ad9593e9c655f6430d84cbac1a02402a	67:4:7	pipeline	
-67:4:8a	close	pi_4e20a8525848	open	closed	7d00269c90ec5e6b4ec2ef282e098fcfc185e194	7d00269c90ec5e6b4ec2ef282e098fcfc185e194	67:4:8a	pipeline	
-67:4:10	close	pi_8de0b68b6d2c	open	closed	c1fdf11b188911fc52d321b25042665247a7279a	c1fdf11b188911fc52d321b25042665247a7279a	67:4:10	pipeline	
-67:4:11	close	pi_1b1a88a8253e	open	closed	ca2d65ce2dce30a0349c4a1b171e84f3de39e1c4	ca2d65ce2dce30a0349c4a1b171e84f3de39e1c4	67:4:11	pipeline	
-67:4:14a	machine:move+fp+doc	pi_0ac03d4fc7cf	open	open	4c6363fa37a5c1e4e7f58acdf885f84a148aaa0a	9179b64fd31a6491453aa1ad812e017ba12e4031	67:4:14	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason_cause,pending_reason_cause_detail,why
-67:4:15a	machine:move+fp+doc	pi_9df758beb5d7	open	open	e5530ebc94b422c40225db48df93f0cb69dd351e	b9093987baf0f1a6ad058b8954d3584d248f6512	67:4:15	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason_cause,pending_reason_cause_detail,why
-67:7:2	machine:fp	pi_782b7c3cd910	open	open		3200d1a20b6d1f524d38f83b73a44d7c67d55e2a	67:7:2	script:cut-quality-1208	
-96:6:1	close	pi_5d6a25a08d7d	open	closed	a7f0b64f09cc147280a414059421262589c22cbf	a7f0b64f09cc147280a414059421262589c22cbf	96:6:1	pipeline	
-96:6:3	machine:move+fp+doc	pi_386887631ace	open	open	aa9c7f03887605410e8d9a01d428488d2c55a5bc	2af68e6551a1f980acf0e37fa1d8ca41eb9e7472	96:6:4	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason_cause,pending_reason_cause_detail,why
+140:3:8a	close	pi_3c05dad389d6	open	closed	280319ca6ad5732c3a14094e5cba8760af5348f6	280319ca6ad5732c3a14094e5cba8760af5348f6	140:3:8a	pipeline	
+157:8:4a	close	pi_ff2cd298fe4f	open	closed	150d3cba6553d020b87294575bec4872c72e0653	150d3cba6553d020b87294575bec4872c72e0653	157:8:4a	pipeline	
+158:2:13b	close	pi_8d9015d02372	open	closed	92eac0688cac7e8d6270196efb843378fc2c447a	92eac0688cac7e8d6270196efb843378fc2c447a	158:2:13b	pipeline	
+168:4:1a	close	pi_020fe3b2f94a	open	closed	6b14f6ad0c7e5667230007ae2552bd8f6370c936	6b14f6ad0c7e5667230007ae2552bd8f6370c936	168:4:1a	pipeline	
+171:5:1a	close	pi_3bfc5ece3530	open	closed	87d422d440129d1d40a8bb3fb16a05bf79f9f1f9	87d422d440129d1d40a8bb3fb16a05bf79f9f1f9	171:5:1a	pipeline	
+179:8:6b	close	pi_3b698a374bd8	open	closed	9c65294807ecc164057d570bfc61bc063ca2bb6a	9c65294807ecc164057d570bfc61bc063ca2bb6a	179:8:6b	pipeline	
