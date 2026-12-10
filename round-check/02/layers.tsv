@@ -1,0 +1,135 @@
+cell	层	参校本	库首位	cov	5b前三	库例数	疑问
+02:2:1:1	1 切分	欽	證	0.901	鮢𨅔鮴	0	occluded
+02:2:1:2	1 切分	定	駰	0.914	𥎙𤡦𦕘	0	occluded
+02:2:1:3	1 切分	四	臚	0.891	瀳㶛瀎	0	occluded
+02:2:1:4	1 切分	庫	給	0.9	痊拴㻇	0	occluded
+02:2:1:5	1 切分	全	津	0.916	堻㡽埵	0	occluded
+02:2:1:6	1 切分	書	鬻	0.786	䚑䚐覵	0	occluded
+02:2:3:9	1 切分	臺	堂	0.952	室臺屋	2	occluded
+02:2:8:2a	1 切分		纇	0.881	撚䏉鮗	0	occluded
+02:2:8:3a	1 切分		嚮	0.906	譌撝噅	0	occluded
+02:2:8:4a	1 切分		圗	0.908	㵝㶄濿	0	occluded
+02:2:8:5a	1 切分		隰	0.88	齠䶥齸	0	occluded
+02:2:8:6a	1 切分		長	0.857	算䵟簋	2	occluded
+02:2:8:8a	1 切分		雞	0.893	䵯鞺螼	0	occluded
+02:2:8:9a	1 切分		慧	0.84	忐忑蕊	0	occluded
+02:2:8:9b	1 切分		鄉	0.893	籪齭㫁	0	occluded
+02:2:8:10b	1 切分		到	0.93	到坙全	2	occluded
+02:2:8:11a	1 切分		隰	0.836	㴌瀕𣻒	0	occluded
+02:2:8:13a	1 切分		灌	0.915	淮漼雂	2	occluded
+02:4:8:2a	3 形近字组	已	己	0.998	巳巴已	0	group_flow_abstain
+02:11:5:7	2 库缺样本	關	閼	0.977	闋關䦫	0	库 unsure(cov=0.977) 上下文 margin 不足(0.20) replace_align
+02:11:6:16a	3 形近字组	己	己	0.998	巳巴已	0	护栏:never_match 库 unsure(cov=0.998) 上下文 margin 不足(0.45) near_form iron_confusable
+02:12:5:6a	3 形近字组	已	己	0.999	巳巴已	0	group_flow_abstain
+02:13:2:19a	2 库缺样本	謂	謂	0.994	謂誚諝	2	库 unsure(cov=0.994) 上下文 margin 不足(0.31) coord_conflict ref_lib_coord_dissent
+02:16:3:4b	2 库缺样本	餽	槐	0.947	飢餽䭀	0	库 unsure(cov=0.947) 上下文 margin 不足(0.07) replace_align
+02:17:6:4	2 库缺样本	關	閼	0.975	闋䦬䦫	0	库 unsure(cov=0.975) 上下文 margin 不足(0.02) replace_align
+02:19:1:19	2 库缺样本	關	閼	0.976	闋䦫䦬	0	库 unsure(cov=0.976) 上下文 margin 不足(0.33) replace_align
+02:20:4:2a	2 库缺样本	關	閼	0.977	闋䦬焛	0	库 unsure(cov=0.977) 上下文 margin 不足(0.00) replace_align
+02:21:8:4a	3 形近字组	干	干	0.999	千干舌	2	护栏:conflict 库 unsure(cov=0.999) 上下文 margin 不足(0.00) group_flow_abstain
+02:23:7:16b	2 库缺样本	郯	郟	0.943	郊䢿郯	0	库 unsure(cov=0.943) 上下文 margin 不足(0.18) replace_align
+02:25:6:5	3 形近字组	王	王	0.999	王玉㠪	2	护栏:never_match 库 unsure(cov=0.999) 上下文 margin 不足(0.00)
+02:26:2:4b	3 形近字组	已	已	0.99	巳巴匕	0	group_flow_abstain
+02:26:2:18b	3 形近字组	已	己	0.993	巳巴已	0	group_flow_abstain
+02:28:6:2b	3 形近字组	于	于	0.999	于干千	2	group_flow_disagree
+02:28:6:18a	3 形近字组	巳	己	0.985	巳已巴	0	group_flow_abstain
+02:29:6:18a	2 库缺样本	彡	多	0.936	多夕分	3	库 unsure(cov=0.936) replace_align context_vs_ref
+02:29:6:20a	2 库缺样本	髮	髪	0.973	髮䯴䯷	0	库 unsure(cov=0.973) 上下文 margin 不足(0.67) replace_align
+02:29:6:21a	2 库缺样本	貎	貌	0.974	貌貎豟	0	库 unsure(cov=0.974) 上下文 margin 不足(0.03) replace_align
+02:36:3:7a	3 形近字组	己	己	0.996	巳已巴	0	库 unsure(cov=0.996) 上下文 margin 不足(0.00) near_form iron_confusable_ref group_flow
+02:39:1:1a	2 库缺样本	敬	敬	0.949	敞敝㲂	0	库 unsure(cov=0.949) 上下文 margin 不足(0.00)
+02:39:1:10b	3 形近字组	○	○	0.976	口巾勹	2	库 unsure(cov=0.976) 上下文 margin 不足(0.11) near_form symbol
+02:39:5:17	3 形近字组	太	太	0.998	大人天	2	护栏:never_match 库 unsure(cov=0.998) 上下文 margin 不足(0.31) near_form
+02:43:1:8a	2 库缺样本	鄘	鄘	0.953	䣜㔧勴	0	库 unsure(cov=0.953) 上下文 margin 不足(0.24)
+02:43:1:14a	2 库缺样本	鄜	鄜	0.966	䣜鄜鄺	0	库 unsure(cov=0.966) 上下文 margin 不足(0.06)
+02:43:2:20b	2 库缺样本	鄜	鄜	0.96	䣜鄜鄺	0	库 unsure(cov=0.960) 上下文 margin 不足(0.49)
+02:43:7:3a	2 库缺样本	國	國	0.966	㘡囸囤	0	库 unsure(cov=0.966) 上下文 margin 不足(0.00)
+02:46:7:3a	2 库缺样本	壅	壅	0.945	墾罋㻾	0	库 unsure(cov=0.945) 上下文 margin 不足(0.14)
+02:46:7:12b	2 库缺样本	壅	壅	0.945	㻾弈罋	0	库 unsure(cov=0.945) 上下文 margin 不足(0.16)
+02:46:8:1b	2 库缺样本	壅	壅	0.951	罋䗸㻾	0	库 unsure(cov=0.951) 上下文 margin 不足(0.04)
+02:47:8:5a	1 切分	乞	乞	0.733	勺匕七	0	库里没有这个字 ctx_garble_shape
+02:49:7:2	3 形近字组	己	己	0.998	巳已己	0	护栏:never_match 库 unsure(cov=0.998) 上下文 margin 不足(0.00) near_form iron_confusable
+02:50:6:14	2 库缺样本	冢	冢	0.976	冢家冡	0	库 unsure(cov=0.976) 上下文 margin 不足(0.29)
+02:50:7:21	2 库缺样本	冢	冢	0.981	冢家彖	0	库 unsure(cov=0.981) 上下文 margin 不足(0.22)
+02:52:3:3a	3 形近字组	遥	逼	0.96	遥遇遙	1	库 unsure(cov=0.960) 上下文 margin 不足(0.00) near_form replace_align
+02:54:4:3	2 库缺样本	醫	翳	0.949	醫瞖㬾	0	库 unsure(cov=0.949) 上下文 margin 不足(0.19) replace_align
+02:54:4:10b	2 库缺样本	醫	翳	0.946	醫瞖醟	0	库 unsure(cov=0.946) 上下文 margin 不足(0.08) replace_align
+02:54:5:9a	2 库缺样本	醫	翳	0.958	醫瞖㬾	0	库 unsure(cov=0.958) 上下文 margin 不足(0.29) replace_align
+02:56:6:5b	2 库缺样本	熒	滎	0.955	熒煢滎	0	库 unsure(cov=0.955) 上下文 margin 不足(0.38) replace_align
+02:56:7:8	3 形近字组	還	還	0.993	還㶎遌	2	group_flow_disagree
+02:57:5:7b	3 形近字组	還	還	0.992	還㶎澴	2	group_flow_disagree
+02:61:7:4	3 形近字组	己	己	0.996	巳已巴	0	护栏:never_match 库 unsure(cov=0.996) 上下文 margin 不足(0.00) near_form group_flow_abst
+02:63:8:7	1 切分	比	比	0.556	乚辶糹	0	库里没有这个字 context_blank_cell
+02:64:7:18	3 形近字组	曰	曰	0.996	日曰刁	2	护栏:never_match 库 unsure(cov=0.996) 上下文 margin 不足(0.05) near_form group_flow_abst
+02:64:8:13	2 库缺样本	關	閼	0.975	闋䦫焛	0	库 unsure(cov=0.975) 上下文 margin 不足(0.34) replace_align
+02:68:7:3	2 库缺样本	初	初	0.997	初朷杒	2	库 same 但准入被拦(cov=0.997, wmax=2.8) solo_coord_dissent
+02:71:8:7	2 库缺样本	考	考	0.986	考芳耇	2	库 unsure(cov=0.986) 上下文 margin 不足(0.68)
+02:74:1:1b	3 形近字组	而	而	0.986	而襾両	2	group_flow_disagree
+02:75:2:12a	2 库缺样本	謂	謂	0.993	謂誚諝	2	库 unsure(cov=0.993) coord_conflict ctx_guard_ref ref_lib_coord_dissent
+02:75:2:12b	3 形近字组	千	千	0.999	干千于	0	护栏:never_match 库 unsure(cov=0.999) 上下文 margin 不足(0.49)
+02:75:2:14a	2 库缺样本	書	書	0.996	書晝旾	2	库 same 但准入被拦(cov=0.996, wmax=3.7) coord_conflict ref_lib_coord_dissent
+02:75:2:17a	3 形近字组	干	干	0.997	干千下	0	护栏:never_match 库 unsure(cov=0.997) 上下文 margin 不足(0.03)
+02:77:1:6b	3 形近字组	曾	會	0.973	曾會酋	0	库 unsure(cov=0.973) 上下文 margin 不足(0.16) near_form replace_align group_flow_confl
+02:77:4:9a	3 形近字组	曾	會	0.97	曾會酋	0	库 unsure(cov=0.970) 上下文 margin 不足(0.22) near_form replace_align group_flow_confl
+02:77:5:1b	3 形近字组	已	巳	0.985	巳已巴	0	group_flow_abstain
+02:82:8:3b	1 切分	自	卽	0.862	旬即卽	0	库 unsure(cov=0.862) replace_align context_vs_ref
+02:85:8:1	2 库缺样本	前	前	0.989	前俞萷	2	库 unsure(cov=0.989) 上下文 margin 不足(0.01) group_flow_abstain
+02:85:8:2	2 库缺样本	漢	漢	0.988	漢渶漌	2	库 unsure(cov=0.988) 上下文 margin 不足(0.01)
+02:88:1:3	2 库缺样本	州	州	0.996	州洲忄	2	库 unsure(cov=0.996) 上下文 margin 不足(0.01)
+02:88:1:4	2 库缺样本	地	地	0.974	地扡也	2	库 unsure(cov=0.974) 上下文 margin 不足(0.01)
+02:88:1:5	3 形近字组	也	也	0.983	也收世	2	库 unsure(cov=0.983) 上下文 margin 不足(0.01) near_form
+02:89:8:2	3 形近字组	前	前	0.988	前削萷	2	库 unsure(cov=0.988) 上下文 margin 不足(0.02) near_form group_flow_abstain
+02:89:8:3	3 形近字组	漢	漢	0.972	漢漠渼	2	库 unsure(cov=0.972) 上下文 margin 不足(0.01) near_form
+02:89:8:8	2 库缺样本	證	證	0.989	證撜䛇	2	库 unsure(cov=0.989) 上下文 margin 不足(0.12)
+02:93:8:21b	2 库缺样本	食	食	0.941	食飡湌	2	库 unsure(cov=0.941) 上下文 margin 不足(0.14) coord_conflict ref_lib_coord_dissent
+02:94:7:12a	2 库缺样本	莢	筴	0.959	筴萊莢	0	库 unsure(cov=0.959) 上下文 margin 不足(0.22) replace_align
+02:94:7:16a	3 形近字组	閒	間	0.957	閒闚䦩	0	库 unsure(cov=0.957) 上下文 margin 不足(0.44) near_form replace_align group_flow_absta
+02:94:7:19a	2 库缺样本	莢	筴	0.953	苂莢炗	0	库 unsure(cov=0.953) 上下文 margin 不足(0.08) replace_align
+02:100:7:5b	2 库缺样本	熒	滎	0.958	熒塋煢	0	库 unsure(cov=0.958) 上下文 margin 不足(0.01) replace_align
+02:102:4:9	2 库缺样本	𡡓	類	0.946	䫂𡡓䫩	0	库 unsure(cov=0.946) 上下文 margin 不足(0.00) replace_align
+02:102:4:2a	2 库缺样本	銖	銖	0.948	妹姝妺	0	库 unsure(cov=0.948) 上下文 margin 不足(0.00)
+02:102:4:8a	2 库缺样本	𡡓	頽	0.95	䫂頦𡡓	0	库 unsure(cov=0.950) 上下文 margin 不足(0.00) replace_align
+02:103:4:4b	2 库缺样本	卲	仰	0.945	卻仰即	0	库 unsure(cov=0.945) 上下文 margin 不足(0.00) replace_align
+02:104:1:21a	3 形近字组	夲	今	0.947	本夲䘚	2	库 unsure(cov=0.947) 上下文 margin 不足(0.43) replace_align
+02:105:3:7b	3 形近字组	卲	卽	0.946	即卽卻	2	库 unsure(cov=0.946) 上下文 margin 不足(0.00) replace_align
+02:106:6:6	3 形近字组	已	己	0.982	己已乙	3	group_flow_abstain
+02:107:8:3	2 库缺样本	漢	漢	0.983	漢漌渶	2	库 unsure(cov=0.983) 上下文 margin 不足(0.01)
+02:111:8:2	2 库缺样本	前	前	0.992	前萷葥	2	库 unsure(cov=0.992) 上下文 margin 不足(0.01) group_flow_abstain
+02:111:8:3	2 库缺样本	漢	漢	0.99	漢渶漌	2	库 unsure(cov=0.990) 上下文 margin 不足(0.01)
+02:111:8:4	2 库缺样本	書	書	0.992	書晝軎	2	库 unsure(cov=0.992) 上下文 margin 不足(0.01)
+02:111:8:7	2 库缺样本	考	考	0.993	考芳耇	2	库 unsure(cov=0.993) 上下文 margin 不足(0.01)
+02:111:8:8	2 库缺样本	證	證	0.988	證䛇詥	2	库 unsure(cov=0.988) 上下文 margin 不足(0.01)
+02:112:6:20	2 库缺样本	高	髙	0.922	曼局㢴	0	库 unsure(cov=0.922) 上下文 margin 不足(0.06) replace_align ref_lib_variant
+02:121:2:17a	3 形近字组	間	間	0.985	問間閭	2	group_flow_disagree
+02:122:7:8a	2 库缺样本	南	南	0.979	南鬲圅	2	库 unsure(cov=0.979) 上下文 margin 不足(0.01)
+02:126:3:4a	3 形近字组	已	己	0.992	已己巳	5	group_flow_abstain
+02:126:6:1	2 库缺样本	孤	孤	0.982	孤狐㧓	0	库 unsure(cov=0.982) 上下文 margin 不足(0.01)
+02:129:3:18	3 形近字组	己	己	0.996	已己巳	5	库 unsure(cov=0.996) 上下文 margin 不足(0.00) near_form group_flow_abstain
+02:132:5:11b	3 形近字组	𢢀	澗	0.951	間澗問	2	库 unsure(cov=0.951) 上下文 margin 不足(0.05) near_form replace_align
+02:132:5:15a	2 库缺样本	𢢀	澗	0.958	憪㦦㦖	0	库 unsure(cov=0.958) 上下文 margin 不足(0.15) replace_align
+02:137:6:11b	3 形近字组	○	○	0.977	口囗勹	2	库 unsure(cov=0.977) 上下文 margin 不足(0.13) near_form symbol
+02:141:3:9b	2 库缺样本	罳	惠	0.927	愚單罳	0	库 unsure(cov=0.927) 上下文 margin 不足(0.06) replace_align
+02:141:5:3a	2 库缺样本	頴	穎	0.969	頴穎顈	0	库 unsure(cov=0.969) 上下文 margin 不足(0.20) replace_align
+02:145:7:15	2 库缺样本	孤	孤	0.987	孤弧㧓	0	库 unsure(cov=0.987) 上下文 margin 不足(0.01)
+02:148:8:1b	3 形近字组	干	干	0.999	千干于	2	护栏:conflict 库 unsure(cov=0.999) 上下文 margin 不足(0.00) group_flow_abstain
+02:151:8:2b	2 库缺样本	孤	孤	0.977	孤弧狐	0	库 unsure(cov=0.977) 上下文 margin 不足(0.01)
+02:155:1:3b	2 库缺样本	幢	幢	0.96	螼蝩㠉	0	库 unsure(cov=0.960) 上下文 margin 不足(0.01)
+02:155:1:9b	2 库缺样本	幢	幢	0.961	墥㠉䡴	0	库 unsure(cov=0.961) 上下文 margin 不足(0.01)
+02:157:3:6a	3 形近字组	供	俱	0.946	供㤨䧆	0	库 unsure(cov=0.946) 上下文 margin 不足(0.00) near_form replace_align
+02:163:8:3	2 库缺样本	漢	漢	0.982	漢漌渶	2	库 unsure(cov=0.982) 上下文 margin 不足(0.01)
+02:170:3:5	2 库缺样本	孤	孤	0.972	孤㧓抓	0	库 unsure(cov=0.972) 上下文 margin 不足(0.03)
+02:177:2:11a	3 形近字组	巳	已	0.99	巳匕已	0	group_flow_abstain
+02:179:7:11	3 形近字组	傅	傅	0.975	傅傳愽	2	group_flow_disagree
+02:181:1:13	3 形近字组	太	太	0.994	太大人	3	group_flow_disagree
+02:181:1:1a	2 库缺样本	鳳	鳳	0.979	鳳鳯凲	0	库 unsure(cov=0.979) 上下文 margin 不足(0.21)
+02:181:8:15	3 形近字组	傅	傅	0.987	傅傳僔	2	group_flow_disagree
+02:182:1:6a	2 库缺样本	頴	穎	0.976	頡頴頏	1	库 unsure(cov=0.976) 上下文 margin 不足(0.20) replace_align
+02:182:1:13a	3 形近字组	傅	傅	0.986	傅傳猼	2	group_flow_disagree
+02:185:7:19a	2 库缺样本	雙	䨇	0.948	雙㸈䉶	0	库 unsure(cov=0.948) 上下文 margin 不足(0.04) replace_align ref_lib_variant
+02:188:8:3b	3 形近字组	日	日	0.985	日曰臼	2	库 unsure(cov=0.985) 上下文 margin 不足(0.00) near_form
+02:189:3:20	2 库缺样本	蠧	蠧	0.936	蠶蠺蠚	0	库 unsure(cov=0.936) 上下文 margin 不足(0.12)
+02:189:5:10	2 库缺样本	孤	孤	0.974	孤狐弧	0	库 unsure(cov=0.974) 上下文 margin 不足(0.06)
+02:193:3:14a	3 形近字组	大	大	0.999	大人火	2	护栏:never_match 库 unsure(cov=0.999) 上下文 margin 不足(0.00) near_form coord_conflict 
+02:194:5:8	3 形近字组	西	西	0.953	兩丙两	2	库 unsure(cov=0.953) 上下文 margin 不足(0.23) near_form
+02:195:8:3	2 库缺样本	漢	漢	0.968	漢漠濮	2	库 unsure(cov=0.968) 上下文 margin 不足(0.01)
+02:195:8:8	2 库缺样本	證	證	0.969	證䛇䛩	2	库 unsure(cov=0.969) 上下文 margin 不足(0.01)

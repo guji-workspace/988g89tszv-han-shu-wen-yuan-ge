@@ -1,0 +1,35 @@
+{
+ "book": "02",
+ "pages": 5,
+ "columns": {
+  "same": 36,
+  "state": 4
+ },
+ "a": {
+  "cells": 1178,
+  "review": 10,
+  "admit": 1167,
+  "human": 1,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00849
+ },
+ "b": {
+  "cells": 1178,
+  "review": 6,
+  "admit": 1171,
+  "human": 1,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00509
+ },
+ "flips": {
+  "review→admit": 4
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/round-check/02/_m",
+ "b_root": "/home/user/988g89tszv-han-shu-wen-yuan-ge/round-check/02/_c"
+}

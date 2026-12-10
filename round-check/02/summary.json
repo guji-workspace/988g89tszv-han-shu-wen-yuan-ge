@@ -1,0 +1,152 @@
+{
+ "book": "02",
+ "pack": "cv0.10.38-c8-g-8582da-midwenyi",
+ "main_req": "main",
+ "ledger_book": null,
+ "ledger_src": null,
+ "pages": "36,87,126,132,157",
+ "layer_config": {
+  "order": [
+   "seg",
+   "group",
+   "lib"
+  ],
+  "cov_min": 0.9,
+  "lib_min": 5,
+  "seg_defect": false
+ },
+ "layer_overrides": null,
+ "central_rev": 2382272,
+ "preflight": [
+  {
+   "缺": "config/groups/pair_clf.json（形近字对分类器）",
+   "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only config/groups/pair_clf.json --no-rebuild"
+  },
+  {
+   "缺": "corpus/ 下没有语料文件（册钉的语料文件名见起跑报错）",
+   "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
+  }
+ ],
+ "main": "cv0.10.38-c8-g-77b9a6-famhuman",
+ "pack_got": "cv0.10.38-c8-g-8582da-midwenyi",
+ "unchanged": null,
+ "gate": {
+  "blocked": false,
+  "n_regress": 0,
+  "n_geo_same": 0,
+  "n_bad_pages": 0,
+  "n_known": 0,
+  "n_fixed": 0,
+  "n_unregistered": 0,
+  "geometry": true
+ },
+ "diff": {
+  "review_main": 10,
+  "review_new": 6,
+  "flips": {
+   "review→admit": 4
+  }
+ },
+ "human_lost": 0,
+ "admit_changed": {
+  "n": 0,
+  "suspect": 0
+ },
+ "premain": {
+  "hits": 0,
+  "cols": 0,
+  "pass": true
+ },
+ "glyph_lib": {
+  "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
+  "rows": 3320,
+  "sha": "e6c64d18048a"
+ },
+ "glyph_selfcheck": {
+  "state": "none"
+ },
+ "dense_pages": {
+  "min": 5,
+  "pages": 2,
+  "cells": 23
+ },
+ "pending": {
+  "cells": 38876,
+  "total": 134,
+  "by_layer": {
+   "1 切分": 21,
+   "2 库缺样本": 67,
+   "3 形近字组": 46,
+   "4 其余": 0
+  },
+  "by_reason": [
+   {
+    "码": "D01",
+    "pending_reason": "occluded_with_ref",
+    "格数": 7
+   },
+   {
+    "码": "H01",
+    "pending_reason": "hard_pair",
+    "格数": 16
+   },
+   {
+    "码": "L01",
+    "pending_reason": "lib_missing",
+    "格数": 19
+   },
+   {
+    "码": "L02",
+    "pending_reason": "lib_sparse_dissent",
+    "格数": 26
+   },
+   {
+    "码": "L06",
+    "pending_reason": "symbol_cell",
+    "格数": 2
+   },
+   {
+    "码": "N01",
+    "pending_reason": "near_form_guard",
+    "格数": 4
+   },
+   {
+    "码": "R01",
+    "pending_reason": "ref_lacuna",
+    "格数": 17
+   },
+   {
+    "码": "R02",
+    "pending_reason": "ref_gap",
+    "格数": 5
+   },
+   {
+    "码": "S05",
+    "pending_reason": "manual_cells_remapped",
+    "格数": 12
+   },
+   {
+    "码": "V01",
+    "pending_reason": "variant_pair",
+    "格数": 9
+   },
+   {
+    "码": "Z01",
+    "pending_reason": "group_abstain",
+    "格数": 6
+   },
+   {
+    "码": "Z02",
+    "pending_reason": "group_conflict",
+    "格数": 3
+   },
+   {
+    "码": "Z03",
+    "pending_reason": "group_demoted",
+    "格数": 8
+   }
+  ]
+ },
+ "pass": true,
+ "secs": 75.7
+}
