@@ -1,10 +1,10 @@
 {
  "book": "02",
- "pack": "cv0.10.38-c8-g-88b766-refdiffhuman",
+ "pack": "cv0.10.38-c8-g-938697-segpins1210-a2",
  "main_req": "main",
  "ledger_book": null,
  "ledger_src": null,
- "pages": "11,16,17,19,20,52,54,64,94,103,104,105,132,141,157,194",
+ "pages": "8,94,112,153,183",
  "layer_config": {
   "order": [
    "seg",
@@ -16,7 +16,7 @@
   "seg_defect": false
  },
  "layer_overrides": null,
- "central_rev": 2386197,
+ "central_rev": 2393838,
  "preflight": [
   {
    "缺": "config/groups/pair_clf.json（形近字对分类器）",
@@ -27,8 +27,8 @@
    "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
   }
  ],
- "main": "cv0.10.38-c8-g-8582da-midwenyi",
- "pack_got": "cv0.10.38-c8-g-88b766-refdiffhuman",
+ "main": "cv0.10.38-c8-g-88b766-refdiffhuman",
+ "pack_got": "cv0.10.38-c8-g-938697-segpins1210-a2",
  "unchanged": null,
  "gate": {
   "blocked": false,
@@ -36,15 +36,15 @@
   "n_geo_same": 0,
   "n_bad_pages": 0,
   "n_known": 0,
-  "n_fixed": 0,
+  "n_fixed": 5,
   "n_unregistered": 0,
   "geometry": true
  },
  "diff": {
-  "review_main": 24,
-  "review_new": 4,
+  "review_main": 2,
+  "review_new": 1,
   "flips": {
-   "review→human": 20
+   "review→admit": 1
   }
  },
  "human_lost": 0,
@@ -59,8 +59,8 @@
  },
  "glyph_lib": {
   "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
-  "rows": 3364,
-  "sha": "897ab64f4f78"
+  "rows": 3384,
+  "sha": "db00259aceaf"
  },
  "glyph_selfcheck": {
   "state": "none"
@@ -72,10 +72,10 @@
  },
  "pending": {
   "cells": 38876,
-  "total": 114,
+  "total": 113,
   "by_layer": {
    "1 切分": 21,
-   "2 库缺样本": 45,
+   "2 库缺样本": 44,
    "3 形近字组": 40,
    "4 其余": 8
   },
@@ -133,7 +133,7 @@
    {
     "码": "V01",
     "pending_reason": "variant_pair",
-    "格数": 9
+    "格数": 8
    },
    {
     "码": "Z01",
@@ -153,5 +153,5 @@
   ]
  },
  "pass": true,
- "secs": 111.2
+ "secs": 81.9
 }
