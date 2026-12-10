@@ -10825,10 +10825,10 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "c249ed21be6a9812deb6dc2ea7cb4565d2a1fe2ac44605a8b13bf0bda84cbbff", "row_segment": "ee115f251f2657488890d397142310facd67288a8900bb1521409edfdd53ff5c", "cell_shrink": "b2324cd0b17a70afa96ab8181da9c0e3043ebb8bdd8bb2ec97eabae58125f53a", "seed_admit": "7feaf947cb81065085cba671582bc39a8cd26d4edc3fc3e6c9b68789b8174612"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
+          "products_sha": {"border_detect": "c249ed21be6a9812deb6dc2ea7cb4565d2a1fe2ac44605a8b13bf0bda84cbbff", "row_segment": "ee115f251f2657488890d397142310facd67288a8900bb1521409edfdd53ff5c", "cell_shrink": "b2324cd0b17a70afa96ab8181da9c0e3043ebb8bdd8bb2ec97eabae58125f53a", "seed_admit": "7464b8c5457440ef8b1b14ddec682575bed229504d138ea75176fff428418a32"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
       },
@@ -15829,10 +15829,10 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "8cd9848d1f9885aaa7f9c9ca7da576dbeec778615b26958104d97f711e4868d3", "row_segment": "d75392c91d5b85b7c269048a0174524c6841b5f5fe26846ae671cd60954e6b63", "cell_shrink": "8fe7b3e36217c29cdf1f1f3de3bd8d9c32c92c12b944fa998c8f2549276d7b69", "seed_admit": "d3b1d4421a61d01bf5c327f7db5834fc9bd7fec02ac2bd078510902a4919c62f"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
+          "products_sha": {"border_detect": "8cd9848d1f9885aaa7f9c9ca7da576dbeec778615b26958104d97f711e4868d3", "row_segment": "d75392c91d5b85b7c269048a0174524c6841b5f5fe26846ae671cd60954e6b63", "cell_shrink": "8fe7b3e36217c29cdf1f1f3de3bd8d9c32c92c12b944fa998c8f2549276d7b69", "seed_admit": "d580a878b555508e8a4808bcad52c925d1ee4f68ed73171acb866e76c5f45f2b"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
       },
