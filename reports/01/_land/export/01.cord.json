@@ -2675,9 +2675,9 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
           "products_sha": {"border_detect": "53143fba9d1677dff1cc5a3e239d43a398d68f300cefdfaeaa03c6805cdfb632", "row_segment": "efa8c90d4e199fadc6efb1bb4b1ab169b4fdbd93a32d90c20f86ab7b0ff831b9", "cell_shrink": "1681f815a19cd2ff401a5e954e2e1d1f21dae235b6eae40a9a4c79e3b5b9ee9f", "seed_admit": "932f5fac90d65dae0a4c8ffb3694957714011cdec74af85721599f960d635f26"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
@@ -6522,10 +6522,10 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "c5497463b146f754ce3afd159256bd83f5e2104c396500afb6dcc4c8994077db", "row_segment": "ec52884480ac9b173fe9c0cc79c3b69a0a21d9efce15d521a9826ca5835e1a0b", "cell_shrink": "5228edd08788aad24fc54706491b4117aa259e648a2825cf9c8071743b5857c3", "seed_admit": "2693a90dcee98ccb6e08973369be49920b3ef4e6c4b1eaeb6a3e67c4d3fb4dba"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
+          "products_sha": {"border_detect": "c5497463b146f754ce3afd159256bd83f5e2104c396500afb6dcc4c8994077db", "row_segment": "ec52884480ac9b173fe9c0cc79c3b69a0a21d9efce15d521a9826ca5835e1a0b", "cell_shrink": "5228edd08788aad24fc54706491b4117aa259e648a2825cf9c8071743b5857c3", "seed_admit": "64cf07795c0484a53d2e63885e9c9f0a7cc16ea68b8cdb146c84cc8a1c00d752"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
       },
@@ -8621,9 +8621,9 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
           "products_sha": {"border_detect": "e20a6058f7a012020c5384ab58e9b6ba7f8718e3a5e0f8f17f09c796974b6c6c", "row_segment": "dcc060ec68819f4fdef52083fd801adbd990b2e03437a071ddc062282e6dfd74", "cell_shrink": "a456d37b31da179a08b3f4f5ae9dd5423da0d63765eaabf5bd8a70ffb17b3e3e", "seed_admit": "43f82d86081593d694215b66c75062995fc7401c3b38387ae6859761011298a4"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
@@ -12731,9 +12731,9 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
           "products_sha": {"border_detect": "bac81011de2d4bc8766fdef975d7118793cc29d1288013f3af915105bf0b8ad2", "row_segment": "505e9f4a4425831b7876f46a3d896fd6e0baad4c5605f7b5acf568734cfcf7ad", "cell_shrink": "720cd95508b64cd42690e7b5ff41aa71e604bb36ab49ca9c2261291850ea3545", "seed_admit": "ac42888ba034c1ff434253f3ee5c2ffaa064b7c6330599ef6677bb4e0837e346"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
@@ -14380,9 +14380,9 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
           "products_sha": {"border_detect": "914e84ff2ffa2b64747f88670d7295000240d07ca4bd7acf4143b6da00065d70", "row_segment": "6f11d6e87abb55725f072a1107f9dc0f820c5adb8d5dc33b3bfef60ab49847c5", "cell_shrink": "506c23da55542805aafda3793c5fc5cc5da1fdc10c027fe28ee6401bd34039b9", "seed_admit": "57345b2804fed1dc53967e6c5f0b8ab0a7051c9850d5b085763c3e04c60fb9ca"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
@@ -17396,10 +17396,10 @@
       "producers": {
         "cv": {
           "tool": "open-guji-cv",
-          "rev": "bf193fbb",
+          "rev": "6647fd4e",
           "pipeline": "keben_body_v2",
-          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "bf193fbb"},
-          "products_sha": {"border_detect": "399916d01fe74e482e6ce3ff2e25f52fa792756137eb56b2348b41764f85a247", "row_segment": "e7fc2c391c45d362469fec4a13e1e8d562243c9d4c7b1a4936e130aa90d26e47", "cell_shrink": "645cbe7cbb5a7522cc6b20634e78c870a3a543c38d1668ff91d35de071d692ce", "seed_admit": "358fff92096b3cd62187b8d785339494fc1951fad92a7ac46e741f56f012767f"},
+          "steps": {"border_detect": "bf193fbb", "row_segment": "bf193fbb", "cell_shrink": "bf193fbb", "seed_admit": "6647fd4e"},
+          "products_sha": {"border_detect": "399916d01fe74e482e6ce3ff2e25f52fa792756137eb56b2348b41764f85a247", "row_segment": "e7fc2c391c45d362469fec4a13e1e8d562243c9d4c7b1a4936e130aa90d26e47", "cell_shrink": "645cbe7cbb5a7522cc6b20634e78c870a3a543c38d1668ff91d35de071d692ce", "seed_admit": "b73bb42ab0617ae8cbaadbadc54fc90909d2c7e25f4b3a5a1d41ad5b2197df0f"},
           "snapshot": "988g89tszv 本地产物（01）"
         }
       },
