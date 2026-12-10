@@ -1,0 +1,10 @@
+# 己已巳 刻形字族（文渊阁，汉书 02 线 12-10）。文意组 jys 现走两路盲读放行；这里测人裁金标够不够训刻形分类器。
+name: jys
+chars: [己, 已, 巳]
+abstain: []
+min_train: 8
+outsiders: {chars: [已, 己, 巳, 乙, 巴], per_char: 12, exclude_family: true}
+cand_score: 0.93
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_wyg/model.pt
+pair_clf_context: [己已, 已巳, 己巳]
