@@ -1,4 +1,4 @@
-# 切分不回退闸：cv0.10.38-c8-g-8582da-midwenyi 对 cv0.10.38-c8-g-77b9a6-famhuman
+# 切分不回退闸：cv0.10.38-c8-g-88b766-refdiffhuman 对 cv0.10.38-c8-g-8582da-midwenyi
 
 - 结论：**可以标 main**（回退 0 列、新页级错 0 页）
 - 格几何没变、不算回退 0 列

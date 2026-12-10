@@ -1,10 +1,10 @@
 {
  "book": "02",
- "pack": "cv0.10.38-c8-g-8582da-midwenyi",
+ "pack": "cv0.10.38-c8-g-88b766-refdiffhuman",
  "main_req": "main",
  "ledger_book": null,
  "ledger_src": null,
- "pages": "36,87,126,132,157",
+ "pages": "11,16,17,19,20,52,54,64,94,103,104,105,132,141,157,194",
  "layer_config": {
   "order": [
    "seg",
@@ -16,7 +16,7 @@
   "seg_defect": false
  },
  "layer_overrides": null,
- "central_rev": 2382272,
+ "central_rev": 2386197,
  "preflight": [
   {
    "缺": "config/groups/pair_clf.json（形近字对分类器）",
@@ -27,8 +27,8 @@
    "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
   }
  ],
- "main": "cv0.10.38-c8-g-77b9a6-famhuman",
- "pack_got": "cv0.10.38-c8-g-8582da-midwenyi",
+ "main": "cv0.10.38-c8-g-8582da-midwenyi",
+ "pack_got": "cv0.10.38-c8-g-88b766-refdiffhuman",
  "unchanged": null,
  "gate": {
   "blocked": false,
@@ -41,10 +41,10 @@
   "geometry": true
  },
  "diff": {
-  "review_main": 10,
-  "review_new": 6,
+  "review_main": 24,
+  "review_new": 4,
   "flips": {
-   "review→admit": 4
+   "review→human": 20
   }
  },
  "human_lost": 0,
@@ -59,8 +59,8 @@
  },
  "glyph_lib": {
   "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
-  "rows": 3320,
-  "sha": "e6c64d18048a"
+  "rows": 3364,
+  "sha": "897ab64f4f78"
  },
  "glyph_selfcheck": {
   "state": "none"
@@ -72,12 +72,12 @@
  },
  "pending": {
   "cells": 38876,
-  "total": 134,
+  "total": 114,
   "by_layer": {
    "1 切分": 21,
-   "2 库缺样本": 67,
-   "3 形近字组": 46,
-   "4 其余": 0
+   "2 库缺样本": 45,
+   "3 形近字组": 40,
+   "4 其余": 8
   },
   "by_reason": [
    {
@@ -93,12 +93,17 @@
    {
     "码": "L01",
     "pending_reason": "lib_missing",
-    "格数": 19
+    "格数": 5
    },
    {
     "码": "L02",
     "pending_reason": "lib_sparse_dissent",
-    "格数": 26
+    "格数": 4
+   },
+   {
+    "码": "L04",
+    "pending_reason": "lib_unrecognized",
+    "格数": 16
    },
    {
     "码": "L06",
@@ -148,5 +153,5 @@
   ]
  },
  "pass": true,
- "secs": 75.7
+ "secs": 111.2
 }
