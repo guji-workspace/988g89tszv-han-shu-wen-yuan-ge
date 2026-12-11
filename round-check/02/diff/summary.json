@@ -1,31 +1,30 @@
 {
  "book": "02",
- "pages": 195,
+ "pages": 12,
  "columns": {
-  "same": 1537,
-  "state": 2,
-  "geom": 13
+  "same": 83,
+  "state": 13
  },
  "a": {
-  "cells": 38876,
-  "review": 95,
-  "admit": 38713,
-  "human": 68,
+  "cells": 2148,
+  "review": 21,
+  "admit": 2122,
+  "human": 5,
   "excluded": 0,
   "no_seed_admit": 0,
-  "review_rate": 0.00244
+  "review_rate": 0.00978
  },
  "b": {
-  "cells": 38876,
-  "review": 99,
-  "admit": 38709,
-  "human": 68,
+  "cells": 2148,
+  "review": 5,
+  "admit": 2122,
+  "human": 21,
   "excluded": 0,
   "no_seed_admit": 0,
-  "review_rate": 0.00255
+  "review_rate": 0.00233
  },
  "flips": {
-  "admit→review": 4
+  "review→human": 16
  },
  "missing": {
   "a": [],

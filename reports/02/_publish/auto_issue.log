@@ -2281,3 +2281,36 @@ guji_manager.datastore.workcopy.StaleBase: 范围内这些文件库里有人改�
   核线上 988g89tszv 册 2：还没读到，192 秒内每 20 秒再试
   核线上 988g89tszv 册 2：还没读到，171 秒内每 20 秒再试
   核线上 988g89tszv 册 2：还没读到，150 秒内每 20 秒再试
+02: 条目上次对到 cv0.10.38-c8-g-938697-jysctx1211b，main 是 cv0.10.38-c8-g-938697-lib3human1211-a2，走 guji land 对账
+Traceback (most recent call last):
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/bin/guji", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/open_guji_cv/cli_v2.py", line 1585, in main
+    handler(args)
+    ~~~~~~~^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/commands.py", line 90, in run_
+    return fn(args, *a, **kw)
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/cli_products.py", line 390, in cmd_products_entry
+    cmd_products(args)
+    ~~~~~~~~~~~~^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/cli_products.py", line 339, in cmd_products
+    cmd_pack(args)
+    ~~~~~~~~^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/cli_products.py", line 214, in cmd_pack
+    info = PK.fetch_products(args.book, _root(args.to or args.root), label=args.label, force=args.force,
+                             steps=[x.strip() for x in args.steps.split(",") if x.strip()] if args.steps else None)
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/datastore/packs.py", line 422, in fetch_products
+    shutil.rmtree(dest)
+    ~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 770, in rmtree
+    _rmtree_safe_fd(stack, onexc)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 705, in _rmtree_safe_fd
+    onexc(func, path, err, direntry=orig_entry, dir_fd=parent_fd)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 659, in _rmtree_safe_fd
+    os.rmdir(name, dir_fd=dirfd)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: PosixPath('/home/user/988g89tszv-han-shu-wen-yuan-ge/products/02')
+02: 取 main 包 cv0.10.38-c8-g-938697-lib3human1211-a2 失败（退出码 1）

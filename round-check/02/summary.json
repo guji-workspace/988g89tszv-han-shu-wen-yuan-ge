@@ -1,10 +1,10 @@
 {
  "book": "02",
- "pack": "cv0.10.60-c9-g-938697-ring1b39",
+ "pack": "cv0.10.38-c8-g-938697-lib3human1211-a2",
  "main_req": "main",
  "ledger_book": null,
  "ledger_src": null,
- "pages": "all",
+ "pages": "13,50,68,71,75,107,122,126,145,151,170,189",
  "layer_config": {
   "order": [
    "seg",
@@ -16,7 +16,7 @@
   "seg_defect": false
  },
  "layer_overrides": null,
- "central_rev": 2404916,
+ "central_rev": 2406480,
  "preflight": [
   {
    "缺": "config/groups/pair_clf.json（形近字对分类器）",
@@ -28,23 +28,23 @@
   }
  ],
  "main": "cv0.10.38-c8-g-938697-jysctx1211b",
- "pack_got": "cv0.10.60-c9-g-938697-ring1b39",
+ "pack_got": "cv0.10.38-c8-g-938697-lib3human1211-a2",
  "unchanged": null,
  "gate": {
   "blocked": false,
   "n_regress": 0,
   "n_geo_same": 0,
   "n_bad_pages": 0,
-  "n_known": 20,
+  "n_known": 2,
   "n_fixed": 0,
-  "n_unregistered": 20,
+  "n_unregistered": 2,
   "geometry": true
  },
  "diff": {
-  "review_main": 95,
-  "review_new": 99,
+  "review_main": 21,
+  "review_new": 5,
   "flips": {
-   "admit→review": 4
+   "review→human": 16
   }
  },
  "human_lost": 0,
@@ -53,9 +53,9 @@
   "suspect": 0
  },
  "premain": {
-  "hits": 3,
-  "cols": 3,
-  "pass": false
+  "hits": 0,
+  "cols": 0,
+  "pass": true
  },
  "glyph_lib": {
   "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
@@ -68,22 +68,22 @@
  "dense_pages": {
   "min": 5,
   "pages": 1,
-  "cells": 20
+  "cells": 18
  },
  "pending": {
   "cells": 38876,
-  "total": 99,
+  "total": 79,
   "by_layer": {
-   "1 切分": 22,
-   "2 库缺样本": 44,
-   "3 形近字组": 32,
-   "4 其余": 1
+   "1 切分": 21,
+   "2 库缺样本": 29,
+   "3 形近字组": 29,
+   "4 其余": 0
   },
   "by_reason": [
    {
     "码": "D01",
     "pending_reason": "occluded_with_ref",
-    "格数": 4
+    "格数": 7
    },
    {
     "码": "H01",
@@ -93,16 +93,11 @@
    {
     "码": "L01",
     "pending_reason": "lib_missing",
-    "格数": 5
+    "格数": 4
    },
    {
     "码": "L02",
     "pending_reason": "lib_sparse_dissent",
-    "格数": 5
-   },
-   {
-    "码": "L04",
-    "pending_reason": "lib_unrecognized",
     "格数": 2
    },
    {
@@ -118,17 +113,12 @@
    {
     "码": "R01",
     "pending_reason": "ref_lacuna",
-    "格数": 17
+    "格数": 10
    },
    {
     "码": "R02",
     "pending_reason": "ref_gap",
-    "格数": 5
-   },
-   {
-    "码": "S04",
-    "pending_reason": "seg_defect",
-    "格数": 8
+    "格数": 3
    },
    {
     "码": "S05",
@@ -157,6 +147,6 @@
    }
   ]
  },
- "pass": false,
- "secs": 851.3
+ "pass": true,
+ "secs": 105.3
 }
