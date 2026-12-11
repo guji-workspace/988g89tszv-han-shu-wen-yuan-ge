@@ -17,21 +17,15 @@ vol	cell	pending_reason	big	sub	key	owner	fix	conc	cause	kind	ref	top	tok	detail
 02	2:8:10b	manual_cells_remapped	U	U0		GM2	human	整页		body		到	occluded	
 02	2:8:11a	manual_cells_remapped	U	U0		GM2	human	整页		body		隰	occluded	
 02	2:8:13a	manual_cells_remapped	U	U0		GM2	human	整页		body		灌	occluded	
-02	4:8:2a	hard_pair	U	U0		GM2	human	零散		body	已	己	group_flow_abstain	己/已
-02	11:6:16a	hard_pair	U	U0		GM2	human	零散		body	己	己	group_flow_abstain,iron_confusable_ref,margin,near_form,unsure,上下文,不足,库,护栏	己/巳
-02	12:5:6a	hard_pair	U	U0		GM2	human	零散		body	已	己	group_flow_abstain	己/已
 02	13:2:19a	lib_sparse_dissent	U	U0		GM2	human	零散		body	謂	謂	coord_conflict,margin,ref_lib_coord_dissent,unsure,上下文,不足,库	謂>謂
 02	21:8:4a	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
 02	23:7:16b	lib_missing	U	U0		GM2	human	零散		body	郯	郟	margin,replace_align,unsure,上下文,不足,库	own_zero_borrow_has:郯
 02	25:6:5	near_form_guard	U	U0		GM2	human	零散		body	王	王	margin,unsure,上下文,不足,库,护栏	主/王
-02	26:2:4b	hard_pair	U	U0		GM2	human	零散		body	已	已	group_flow_abstain	已
 02	26:2:18b	hard_pair	U	U0		GM2	human	零散		body	已	己	group_flow_abstain	己/已
 02	28:6:2b	group_demoted	U	U0		GM2	human	零散		body	于	于	group_flow_disagree	zy:review
-02	28:6:18a	hard_pair	U	U0		GM2	human	零散		body	巳	己	group_flow_abstain	己/巳
 02	29:6:18a	lib_missing	U	U0		GM2	human	零散		body	彡	多	context_vs_ref,replace_align,unsure,库	all_zero:彡
 02	29:6:20a	variant_pair	U	U0		GM2	human	零散		body	髮	髪	margin,replace_align,unsure,上下文,不足,库	髪/髮
 02	29:6:21a	variant_pair	U	U0		GM2	human	零散		body	貎	貌	margin,replace_align,unsure,上下文,不足,库	貌/貎
-02	36:3:7a	hard_pair	U	U0		GM2	human	零散		body	己	己	group_flow_abstain,iron_confusable_ref,margin,near_form,unsure,上下文,不足,库	己/巳
 02	39:1:1a	ref_gap	U	U0		GM2	human	零散		body	敬	敬	margin,unsure,上下文,不足,库	
 02	39:1:10b	symbol_cell	U	U0		GM2	human	零散		body	○	○	margin,near_form,symbol,unsure,上下文,不足,库	○
 02	39:5:17	near_form_guard	U	U0		GM2	human	零散		body	太	太	margin,near_form,unsure,上下文,不足,库,护栏	大/太
@@ -43,19 +37,19 @@ vol	cell	pending_reason	big	sub	key	owner	fix	conc	cause	kind	ref	top	tok	detail
 02	46:7:12b	ref_lacuna	U	U0		GM2	human	零散		body	壅	壅	margin,unsure,上下文,不足,库	
 02	46:8:1b	ref_lacuna	U	U0		GM2	human	零散		body	壅	壅	margin,unsure,上下文,不足,库	
 02	47:8:5a	ref_gap	U	U0		GM2	human	零散		body	乞	乞	ctx_garble_shape,库里没有这个字	
-02	49:7:2	hard_pair	U	U0		GM2	human	零散		body	己	己	group_flow_abstain,iron_confusable_ref,margin,near_form,unsure,上下文,不足,库,护栏	己/已
 02	50:6:14	ref_lacuna	U	U0		GM2	human	零散		body	冢	冢	margin,unsure,上下文,不足,库	U+EA7B
 02	50:7:21	ref_lacuna	U	U0		GM2	human	零散		body	冢	冢	margin,unsure,上下文,不足,库	U+EA7B
 02	56:6:5b	variant_pair	U	U0		GM2	human	零散		body	熒	滎	margin,replace_align,unsure,上下文,不足,库	滎/熒
 02	56:7:8	group_conflict	U	U0		GM2	human	零散		body	還	還	group_flow_disagree	yh:review
 02	57:5:7b	group_demoted	U	U0		GM2	human	零散		body	還	還	group_flow_disagree	yh:review
-02	61:7:4	hard_pair	U	U0		GM2	human	零散		body	己	己	group_flow_abstain,margin,near_form,unsure,上下文,不足,库,护栏	己/已
+02	63:8:1	manual_cells_remapped	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	
 02	63:8:7	manual_cells_remapped	U	U0		GM2	human	零散		body	比	比	context_blank_cell,库里没有这个字	
-02	64:7:18	hard_pair	U	U0		GM2	human	零散		body	曰	曰	group_flow_abstain,margin,near_form,unsure,上下文,不足,库,护栏	日/曰
 02	68:7:3	lib_missing	U	U0		GM2	human	零散		body	初	初	same,solo_coord_dissent,wmax=2.8),但准入被拦,库	all_zero:𥘉
-02	71:8:7	lib_unrecognized	U	U0		GM2	human	零散		body	考	考	margin,unsure,上下文,不足,库	clear:考
+02	71:8:1	group_abstain	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	xjz:lift
+02	71:8:2	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
+02	71:8:6	lib_sparse_dissent	U	U0		GM2	human	零散		body	下	下	margin,unsure,上下文,不足,库	下>下
 02	74:1:1b	group_demoted	U	U0		GM2	human	零散		body	而	而	group_flow_disagree	em:review
-02	75:2:12a	lib_sparse_dissent	U	U0		GM2	human	零散		body	謂	謂	coord_conflict,ctx_guard_ref,ref_lib_coord_dissent,unsure,库	謂>諸
+02	75:2:12a	lib_sparse_dissent	U	U0		GM2	human	零散		body	謂	謂	coord_conflict,margin,ref_lib_coord_dissent,unsure,上下文,不足,库	謂>謂
 02	75:2:12b	near_form_guard	U	U0		GM2	human	零散		body	千	千	margin,unsure,上下文,不足,库,护栏	千/干
 02	75:2:14a	lib_unrecognized	U	U0		GM2	human	零散		body	書	書	coord_conflict,ref_lib_coord_dissent,same,wmax=3.7),但准入被拦,库	doubt_blocked:書
 02	75:2:17a	ref_gap	U	U0		GM2	human	零散		body	干	干	margin,unsure,上下文,不足,库,护栏	
@@ -64,51 +58,39 @@ vol	cell	pending_reason	big	sub	key	owner	fix	conc	cause	kind	ref	top	tok	detail
 02	77:5:1b	hard_pair	U	U0		GM2	human	零散		body	已	巳	group_flow_abstain	已/巳
 02	82:8:3b	lib_sparse_dissent	U	U0		GM2	human	零散		body	自	卽	context_vs_ref,replace_align,unsure,库	自>卽
 02	85:8:1	group_abstain	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,unsure,上下文,不足,库	xjz:lift
-02	85:8:2	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
-02	88:1:3	lib_unrecognized	U	U0		GM2	human	零散		body	州	州	margin,unsure,上下文,不足,库	clear:州
-02	88:1:4	lib_unrecognized	U	U0		GM2	human	零散		body	地	地	margin,unsure,上下文,不足,库	clear:地
-02	88:1:5	lib_unrecognized	U	U0		GM2	human	零散		body	也	也	margin,near_form,unsure,上下文,不足,库	clear:也
-02	89:8:2	group_abstain	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,near_form,unsure,上下文,不足,库	xjz:lift
-02	89:8:3	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,near_form,unsure,上下文,不足,库	clear:漢
-02	89:8:8	lib_unrecognized	U	U0		GM2	human	零散		body	證	證	margin,unsure,上下文,不足,库	clear:證
+02	89:8:2	group_abstain	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,near_form,unsure,上下文,不足,库,护栏	xjz:lift
 02	93:8:21b	lib_sparse_dissent	U	U0		GM2	human	零散		body	食	食	coord_conflict,margin,ref_lib_coord_dissent,unsure,上下文,不足,库	食>食
 02	94:7:16a	group_abstain	U	U0		GM2	human	零散		body	閒	間	group_flow_abstain,margin,near_form,replace_align,unsure,上下文,不足,库	men:lift
 02	100:7:5b	variant_pair	U	U0		GM2	human	零散		body	熒	滎	margin,replace_align,unsure,上下文,不足,库	滎/熒
-02	102:4:9	lib_missing	U	U0		GM2	human	零散		body	𡡓	類	margin,replace_align,unsure,上下文,不足,库	all_zero:𡡓
+02	102:4:9	lib_missing	U	U0		GM2	human	零散		body	𡡓	穎	margin,replace_align,unsure,上下文,不足,库	all_zero:𡡓
 02	102:4:2a	ref_gap	U	U0		GM2	human	零散		body	銖	銖	margin,unsure,上下文,不足,库	
-02	102:4:8a	lib_missing	U	U0		GM2	human	零散		body	𡡓	頽	margin,replace_align,unsure,上下文,不足,库	all_zero:𡡓
+02	102:4:8a	lib_missing	U	U0		GM2	human	零散		body	𡡓	穎	margin,replace_align,unsure,上下文,不足,库	all_zero:𡡓
 02	106:6:6	hard_pair	U	U0		GM2	human	零散		body	已	己	group_flow_abstain	己/已
-02	107:8:3	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
-02	111:8:2	group_abstain	U	U0		GM2	human	整列		body	前	前	group_flow_abstain,margin,unsure,上下文,不足,库	xjz:lift
-02	111:8:3	lib_unrecognized	U	U0		GM2	human	整列		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
-02	111:8:4	lib_unrecognized	U	U0		GM2	human	整列		body	書	書	margin,unsure,上下文,不足,库	clear:書
-02	111:8:7	lib_unrecognized	U	U0		GM2	human	整列		body	考	考	margin,unsure,上下文,不足,库	clear:考
-02	111:8:8	lib_unrecognized	U	U0		GM2	human	整列		body	證	證	margin,unsure,上下文,不足,库	clear:證
+02	107:8:6	lib_sparse_dissent	U	U0		GM2	human	零散		body	三	三	margin,solo_ctx_veto,unsure,上下文,不足,库	三>三
 02	121:2:17a	group_demoted	U	U0		GM2	human	零散		body	間	間	group_flow_disagree	wj:review
+02	122:7:4b	variant_pair	U	U0		GM2	human	零散		body	本	夲	margin,replace_align,unsure,上下文,不足,库	夲/本
 02	122:7:8a	ref_gap	U	U0		GM2	human	零散		body	南	南	margin,unsure,上下文,不足,库	
 02	126:3:4a	hard_pair	U	U0		GM2	human	零散		body	已	己	group_flow_abstain	己/已
 02	126:6:1	ref_lacuna	U	U0		GM2	human	零散		body	孤	孤	margin,unsure,上下文,不足,库	U+EB25
-02	129:3:18	hard_pair	U	U0		GM2	human	零散		body	己	己	group_flow_abstain,margin,near_form,unsure,上下文,不足,库	己/已
 02	137:6:11b	symbol_cell	U	U0		GM2	human	零散		body	○	○	margin,near_form,symbol,unsure,上下文,不足,库	○
-02	141:5:3a	variant_pair	U	U0		GM2	human	零散		body	頴	穎	iron_vs_ref,margin,replace_align,unsure,上下文,不足,库	穎/頴
+02	141:5:3a	variant_pair	U	U0		GM2	human	零散		body	頴	穎	iron_vs_ref,margin,replace_align,unsure,上下文,不足,库,护栏	穎/頴
 02	145:7:15	ref_lacuna	U	U0		GM2	human	零散		body	孤	孤	margin,unsure,上下文,不足,库	U+EB25
 02	148:8:1b	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
 02	151:8:2b	ref_lacuna	U	U0		GM2	human	零散		body	孤	孤	margin,unsure,上下文,不足,库	U+EB25
 02	155:1:3b	ref_lacuna	U	U0		GM2	human	零散		body	幢	幢	margin,unsure,上下文,不足,库	
 02	155:1:9b	ref_lacuna	U	U0		GM2	human	零散		body	幢	幢	margin,unsure,上下文,不足,库	
-02	163:8:3	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
 02	170:3:5	ref_lacuna	U	U0		GM2	human	零散		body	孤	孤	margin,unsure,上下文,不足,库	U+EB25
-02	177:2:11a	hard_pair	U	U0		GM2	human	零散		body	巳	已	group_flow_abstain	已/巳
+02	171:3:13	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
 02	179:7:11	group_demoted	U	U0		GM2	human	零散		body	傅	傅	group_flow_disagree	fc:review
 02	181:1:13	group_demoted	U	U0		GM2	human	零散		body	太	太	group_flow_disagree	dt:review
 02	181:1:1a	variant_pair	U	U0		GM2	human	零散		body	鳳	鳳	margin,unsure,上下文,不足,库	鳯/鳳
 02	181:8:15	group_demoted	U	U0		GM2	human	零散		body	傅	傅	group_flow_disagree	fc:review
-02	182:1:6a	variant_pair	U	U0		GM2	human	零散		body	頴	穎	margin,replace_align,unsure,上下文,不足,库	穎/頴
+02	182:1:6a	variant_pair	U	U0		GM2	human	零散		body	頴	穎	iron_vs_ref,margin,replace_align,unsure,上下文,不足,库	穎/頴
 02	182:1:13a	group_demoted	U	U0		GM2	human	零散		body	傅	傅	group_flow_disagree	fc:review
 02	185:7:19a	variant_pair	U	U0		GM2	human	零散		body	雙	䨇	margin,ref_lib_variant,replace_align,unsure,上下文,不足,库	䨇/雙
+02	186:2:15	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
 02	188:8:3b	hard_pair	U	U0		GM2	human	零散		body	日	日	margin,near_form,unsure,上下文,不足,库	日/曰
 02	189:3:20	ref_lacuna	U	U0		GM2	human	零散		body	蠧	蠧	margin,unsure,上下文,不足,库	U+EE36
 02	189:5:10	ref_lacuna	U	U0		GM2	human	零散		body	孤	孤	margin,unsure,上下文,不足,库	U+EB25
 02	193:3:14a	near_form_guard	U	U0		GM2	human	零散		body	大	大	coord_conflict,margin,near_form,ref_lib_coord_dissent,unsure,上下文,不足,库,护栏	大
-02	195:8:3	lib_unrecognized	U	U0		GM2	human	零散		body	漢	漢	margin,unsure,上下文,不足,库	clear:漢
-02	195:8:8	lib_unrecognized	U	U0		GM2	human	零散		body	證	證	margin,unsure,上下文,不足,库	clear:證
+02	195:8:2	group_abstain	U	U0		GM2	human	零散		body	前	前	group_flow_abstain,margin,unsure,上下文,不足,库	xjz:lift
