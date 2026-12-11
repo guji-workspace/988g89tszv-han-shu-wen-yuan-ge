@@ -1,13 +1,14 @@
 码	pending_reason	格数
-D01	occluded_with_ref	7
+D01	occluded_with_ref	4
 H01	hard_pair	5
 L01	lib_missing	5
-L02	lib_sparse_dissent	6
+L02	lib_sparse_dissent	5
 L04	lib_unrecognized	2
 L06	symbol_cell	2
 N01	near_form_guard	4
 R01	ref_lacuna	17
 R02	ref_gap	5
+S04	seg_defect	8
 S05	manual_cells_remapped	13
 V01	variant_pair	9
 Z01	group_abstain	9

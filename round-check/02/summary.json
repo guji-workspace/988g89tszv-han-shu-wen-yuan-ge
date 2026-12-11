@@ -1,6 +1,6 @@
 {
  "book": "02",
- "pack": "cv0.10.38-c8-g-938697-jysctx1211b",
+ "pack": "cv0.10.60-c9-g-938697-ring1b39",
  "main_req": "main",
  "ledger_book": null,
  "ledger_src": null,
@@ -16,7 +16,7 @@
   "seg_defect": false
  },
  "layer_overrides": null,
- "central_rev": 2398779,
+ "central_rev": 2404916,
  "preflight": [
   {
    "缺": "config/groups/pair_clf.json（形近字对分类器）",
@@ -27,26 +27,24 @@
    "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
   }
  ],
- "main": "cv0.10.38-c8-g-938697-segpins1210-a2",
- "pack_got": "cv0.10.38-c8-g-938697-jysctx1211b",
+ "main": "cv0.10.38-c8-g-938697-jysctx1211b",
+ "pack_got": "cv0.10.60-c9-g-938697-ring1b39",
  "unchanged": null,
  "gate": {
   "blocked": false,
   "n_regress": 0,
   "n_geo_same": 0,
   "n_bad_pages": 0,
-  "n_known": 15,
+  "n_known": 20,
   "n_fixed": 0,
-  "n_unregistered": 15,
+  "n_unregistered": 20,
   "geometry": true
  },
  "diff": {
-  "review_main": 113,
-  "review_new": 95,
+  "review_main": 95,
+  "review_new": 99,
   "flips": {
-   "review→admit": 11,
-   "admit→review": 9,
-   "review→human": 16
+   "admit→review": 4
   }
  },
  "human_lost": 0,
@@ -70,22 +68,22 @@
  "dense_pages": {
   "min": 5,
   "pages": 1,
-  "cells": 18
+  "cells": 20
  },
  "pending": {
   "cells": 38876,
-  "total": 95,
+  "total": 99,
   "by_layer": {
-   "1 切分": 21,
-   "2 库缺样本": 43,
-   "3 形近字组": 30,
+   "1 切分": 22,
+   "2 库缺样本": 44,
+   "3 形近字组": 32,
    "4 其余": 1
   },
   "by_reason": [
    {
     "码": "D01",
     "pending_reason": "occluded_with_ref",
-    "格数": 7
+    "格数": 4
    },
    {
     "码": "H01",
@@ -100,7 +98,7 @@
    {
     "码": "L02",
     "pending_reason": "lib_sparse_dissent",
-    "格数": 6
+    "格数": 5
    },
    {
     "码": "L04",
@@ -126,6 +124,11 @@
     "码": "R02",
     "pending_reason": "ref_gap",
     "格数": 5
+   },
+   {
+    "码": "S04",
+    "pending_reason": "seg_defect",
+    "格数": 8
    },
    {
     "码": "S05",
@@ -155,5 +158,5 @@
   ]
  },
  "pass": false,
- "secs": 613.6
+ "secs": 851.3
 }

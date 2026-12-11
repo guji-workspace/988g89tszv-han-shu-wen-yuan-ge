@@ -2,20 +2,11 @@
  "book": "02",
  "pages": 195,
  "columns": {
-  "same": 1527,
-  "state": 11,
-  "text": 14
+  "same": 1537,
+  "state": 2,
+  "geom": 13
  },
  "a": {
-  "cells": 38876,
-  "review": 113,
-  "admit": 38711,
-  "human": 52,
-  "excluded": 0,
-  "no_seed_admit": 0,
-  "review_rate": 0.00291
- },
- "b": {
   "cells": 38876,
   "review": 95,
   "admit": 38713,
@@ -24,10 +15,17 @@
   "no_seed_admit": 0,
   "review_rate": 0.00244
  },
+ "b": {
+  "cells": 38876,
+  "review": 99,
+  "admit": 38709,
+  "human": 68,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00255
+ },
  "flips": {
-  "review→admit": 11,
-  "admit→review": 9,
-  "review→human": 16
+  "admit→review": 4
  },
  "missing": {
   "a": [],
