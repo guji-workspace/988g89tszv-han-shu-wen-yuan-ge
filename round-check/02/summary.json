@@ -1,10 +1,10 @@
 {
  "book": "02",
- "pack": "cv0.10.38-c8-g-938697-lib3human1211-a2",
+ "pack": "cv0.10.62-c10-g-b5b7ac-cv62b40",
  "main_req": "main",
  "ledger_book": null,
  "ledger_src": null,
- "pages": "13,50,68,71,75,107,122,126,145,151,170,189",
+ "pages": "all",
  "layer_config": {
   "order": [
    "seg",
@@ -16,7 +16,7 @@
   "seg_defect": false
  },
  "layer_overrides": null,
- "central_rev": 2406480,
+ "central_rev": 2407250,
  "preflight": [
   {
    "缺": "config/groups/pair_clf.json（形近字对分类器）",
@@ -27,24 +27,24 @@
    "取法": "guji db pull -w /home/user/988g89tszv-han-shu-wen-yuan-ge --only corpus/<报错里的文件名> --no-rebuild（单个文件，路径不带斜杠）"
   }
  ],
- "main": "cv0.10.38-c8-g-938697-jysctx1211b",
- "pack_got": "cv0.10.38-c8-g-938697-lib3human1211-a2",
+ "main": "cv0.10.38-c8-g-938697-lib3human1211-a2",
+ "pack_got": "cv0.10.62-c10-g-b5b7ac-cv62b40",
  "unchanged": null,
  "gate": {
   "blocked": false,
   "n_regress": 0,
   "n_geo_same": 0,
   "n_bad_pages": 0,
-  "n_known": 2,
+  "n_known": 20,
   "n_fixed": 0,
-  "n_unregistered": 2,
+  "n_unregistered": 20,
   "geometry": true
  },
  "diff": {
-  "review_main": 21,
-  "review_new": 5,
+  "review_main": 79,
+  "review_new": 83,
   "flips": {
-   "review→human": 16
+   "admit→review": 4
   }
  },
  "human_lost": 0,
@@ -53,14 +53,14 @@
   "suspect": 0
  },
  "premain": {
-  "hits": 0,
-  "cols": 0,
-  "pass": true
+  "hits": 3,
+  "cols": 3,
+  "pass": false
  },
  "glyph_lib": {
   "path": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl",
-  "rows": 3384,
-  "sha": "db00259aceaf"
+  "rows": 3400,
+  "sha": "6d03294bd178"
  },
  "glyph_selfcheck": {
   "state": "none"
@@ -68,22 +68,22 @@
  "dense_pages": {
   "min": 5,
   "pages": 1,
-  "cells": 18
+  "cells": 20
  },
  "pending": {
   "cells": 38876,
-  "total": 79,
+  "total": 83,
   "by_layer": {
-   "1 切分": 21,
-   "2 库缺样本": 29,
-   "3 形近字组": 29,
+   "1 切分": 22,
+   "2 库缺样本": 30,
+   "3 形近字组": 31,
    "4 其余": 0
   },
   "by_reason": [
    {
     "码": "D01",
     "pending_reason": "occluded_with_ref",
-    "格数": 7
+    "格数": 4
    },
    {
     "码": "H01",
@@ -98,7 +98,7 @@
    {
     "码": "L02",
     "pending_reason": "lib_sparse_dissent",
-    "格数": 2
+    "格数": 1
    },
    {
     "码": "L06",
@@ -119,6 +119,11 @@
     "码": "R02",
     "pending_reason": "ref_gap",
     "格数": 3
+   },
+   {
+    "码": "S04",
+    "pending_reason": "seg_defect",
+    "格数": 8
    },
    {
     "码": "S05",
@@ -147,6 +152,6 @@
    }
   ]
  },
- "pass": true,
- "secs": 105.3
+ "pass": false,
+ "secs": 833.8
 }

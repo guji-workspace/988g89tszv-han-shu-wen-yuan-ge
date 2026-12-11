@@ -2314,3 +2314,25 @@ Traceback (most recent call last):
     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: PosixPath('/home/user/988g89tszv-han-shu-wen-yuan-ge/products/02')
 02: 取 main 包 cv0.10.38-c8-g-938697-lib3human1211-a2 失败（退出码 1）
+02: 条目上次对到 cv0.10.38-c8-g-938697-lib3human1211-a2，main 是 cv0.10.62-c10-g-b5b7ac-cv62b40，走 guji land 对账
+已取：products/988g89tszv/02/cv0.10.62-c10-g-b5b7ac-cv62b40 → /home/user/988g89tszv-han-shu-wen-yuan-ge/products/02（4510 个文件）
+ⓘ 02 不现算候选字 cands/1：缺向量模板索引 emb_0a33e21e48db0363.npz：先 `guji cache pull-rare-index --charset unicode-cjk-ab`；条目里原有的 cands 保留（keep_old_alt），要强制跑加 --audit-cands
+  02 送审原因对账：cv 直写 55 格，与 manager 反推不同 4 格（/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_land/pending-reason-diff.tsv）
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/events/",
+  "feedback/lists/pending/988g89tszv/02.items.jsonl"
+ ],
+ "rev": 2407331,
+ "files": 11,
+ "written": 0,
+ "removed": 0,
+ "reused": 0,
+ "fetched": 0,
+ "blobs": 0
+}
+  02 清理释放 0.03 GB
+02	没变	改5，不动 74	明细 /home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_land/land-detail.tsv	已写 0 行
+{"changed": [], "unchanged": ["02"]}
+02: land 退出码 0
