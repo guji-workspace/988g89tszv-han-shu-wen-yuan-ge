@@ -1990,3 +1990,293 @@
   核线上 988g89tszv 册 2：还没读到，166 秒内每 20 秒再试
   核线上 988g89tszv 册 2：还没读到，145 秒内每 20 秒再试
   核线上 988g89tszv 册 2：还没读到，124 秒内每 20 秒再试
+02: 条目上次对到 cv0.10.38-c8-g-938697-segpins1210-a2，main 是 cv0.10.38-c8-g-938697-jysctx1211b，走 guji land 对账
+已取：products/988g89tszv/02/cv0.10.38-c8-g-938697-jysctx1211b → /home/user/988g89tszv-han-shu-wen-yuan-ge/products/02（4314 个文件）
+ⓘ 02 不现算候选字 cands/1：缺向量模板索引 emb_0a33e21e48db0363.npz：先 `guji cache pull-rare-index --charset unicode-cjk-ab`；条目里原有的 cands 保留（keep_old_alt），要强制跑加 --audit-cands
+  02 送审原因对账：cv 直写 67 格，与 manager 反推不同 7 格（/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_land/pending-reason-diff.tsv）
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/events/",
+  "feedback/lists/pending/988g89tszv/02.items.jsonl"
+ ],
+ "rev": 2404725,
+ "files": 10,
+ "written": 0,
+ "removed": 0,
+ "reused": 0,
+ "fetched": 0,
+ "blobs": 0
+}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/open_guji_cv/cli_v2.py", line 1595, in <module>
+    main()
+    ~~~~^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/open_guji_cv/cli_v2.py", line 1585, in main
+    handler(args)
+    ~~~~~~~^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/commands.py", line 90, in run_
+    return fn(args, *a, **kw)
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/cli_db.py", line 345, in cmd_db
+    _print(only_workspace(args.action, ws_dir, args.only, dry_run=args.dry_run, force=args.force,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          allow_delete=args.allow_delete, bucket=args.bucket, vol=args.vol))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/cli_db.py", line 138, in only_workspace
+    return wo.sync_only(src or WorkerSource(branch=branch), conn, ws_dir, only, actor=actor, cache=BlobCache(),
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        bucket=bucket, uploader=up, dry_run=dry_run)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/datastore/workcopy_only.py", line 542, in sync_only
+    res = push_only(conn, ws_dir, only, actor=actor, uploader=uploader)
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/datastore/workcopy_only.py", line 458, in push_only
+    rep = import_scans(conn, [sc], label=f"push-only:{ws}@{floor}", actor=actor, dry_run=dry_run,
+                       source="push", guard=guard, allow_delete=allow_delete, only_paths=set(changed))
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/datastore/importer.py", line 379, in import_scans
+    guard(cur)
+    ~~~~~^^^^^
+  File "/root/.guji/runtimes/manager-0.7.115-e500c5e34db0/lib/python3.13/site-packages/guji_manager/datastore/workcopy_only.py", line 425, in guard
+    raise StaleBase(f"范围内这些文件库里有人改过（如 {sorted(set(stale))[:3]}）；先 guji db sync --only")
+guji_manager.datastore.workcopy.StaleBase: 范围内这些文件库里有人改过（如 ['feedback/lists/pending/988g89tszv/02.items.jsonl']）；先 guji db sync --only
+✗ 02 db sync --only 没成：条目已写本机，修好后重跑同一条命令（对账是幂等的）
+⚠ 02 卡片缺 0 格、9 格卡上没相似字，先跑 guji audit alt（最多 15 分钟）
+  工作区 /home/user/988g89tszv-han-shu-wen-yuan-ge  册 02
+02 相似字：待审 95 格，出 alt 95 格（字统网新取 0 字）→ /home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/02.cards.alt.json
+ⓘ 02 不现算候选字 cands/1：缺向量模板索引 emb_0a33e21e48db0363.npz：先 `guji cache pull-rare-index --charset unicode-cjk-ab`；条目里原有的 cands 保留（keep_old_alt），要强制跑加 --audit-cands
+  02 送审原因对账：cv 直写 67 格，与 manager 反推不同 7 格（/home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_land/pending-reason-diff.tsv）
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/events/",
+  "feedback/lists/pending/988g89tszv/02.items.jsonl"
+ ],
+ "rev": 2404804,
+ "files": 10,
+ "written": 0,
+ "removed": 0,
+ "reused": 0,
+ "fetched": 0,
+ "blobs": 0
+}
+{
+ "ws": "988g89tszv",
+ "only": [
+  "feedback/lists/pending/988g89tszv/02.items.jsonl"
+ ],
+ "local_changes": [
+  "feedback/lists/pending/988g89tszv/02.items.jsonl"
+ ],
+ "remote_changes": [],
+ "merged": [],
+ "pull": null,
+ "action": "push",
+ "push": {
+  "commit": "push-only:988g89tszv@2404804",
+  "import_id": 10055,
+  "rev_from": 2404804,
+  "rev_to": 2404900,
+  "per_table": {
+   "workspaces": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "books": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "events": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "consumed": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchors": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "verdicts": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "pending_items": {
+    "rows": 851,
+    "insert": 95,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "list_rows": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "ai_notes": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "file_chunks": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_sources": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_instances": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyphs": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_exemplars": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_admissions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_evictions": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_labels": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_approx_clears": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "glyph_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "source_files": {
+    "rows": 1,
+    "insert": 0,
+    "update": 1,
+    "delete": 0,
+    "moved": 0
+   },
+   "anchor_patches_meta": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   },
+   "corpus_files": {
+    "rows": 0,
+    "insert": 0,
+    "update": 0,
+    "delete": 0,
+    "moved": 0
+   }
+  },
+  "per_ws": {
+   "988g89tszv": {
+    "changes": 96
+   }
+  },
+  "problems": {
+   "988g89tszv": []
+  },
+  "skipped": {
+   "988g89tszv": {}
+  },
+  "invalid_events": [],
+  "dry_run": false,
+  "voids": null,
+  "pending_u": null,
+  "only": [
+   "feedback/lists/pending/988g89tszv/02.items.jsonl"
+  ],
+  "pushed": [
+   "feedback/lists/pending/988g89tszv/02.items.jsonl"
+  ],
+  "images": null,
+  "base_rev": 2404804
+ }
+}
+  02 清理释放 0.03 GB
+02	有变	改95，不动 0，alt 更新 95 格	明细 /home/user/988g89tszv-han-shu-wen-yuan-ge/reports/02/_land/land-detail.tsv	已写 95 行
+{"changed": ["02"], "unchanged": []}
+发站：1 册（02）排队等发站空闲、发完还要核线上，可能要几十分钟，期间没有输出是正常的；每册发完会打结论
+发站 02：success
+  核线上 988g89tszv 册 2：还没读到，359 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，338 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，317 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，296 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，276 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，255 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，234 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，213 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，192 秒内每 20 秒再试
+  核线上 988g89tszv 册 2：还没读到，171 秒内每 20 秒再试
