@@ -1,0 +1,54 @@
+{
+ "book": "31",
+ "n": 294,
+ "by_reason": {
+  "lib_sparse_dissent": 78,
+  "lib_missing": 51,
+  "seg_defect": 25,
+  "variant_pair": 24,
+  "ref_gap": 23,
+  "hard_pair": 20,
+  "ref_lacuna": 16,
+  "group_demoted": 10,
+  "group_abstain": 9,
+  "symbol_cell": 9,
+  "lib_unrecognized": 8,
+  "garble_gate": 6,
+  "seg_col_unaligned": 5,
+  "near_form_guard": 5,
+  "ref_ocr_diff": 3,
+  "group_conflict": 1,
+  "group_ref_dissent": 1
+ },
+ "algo": 23,
+ "algo_pages": {
+  "2": [
+   "31:2:1:1 seg_defect 鑿",
+   "31:2:1:2 seg_defect 慢",
+   "31:2:1:3 seg_defect 畫",
+   "31:2:1:4 seg_defect 葛",
+   "31:2:1:6 seg_defect 月",
+   "31:2:2:2 seg_defect 纛",
+   "31:2:2:3 seg_defect 稽",
+   "31:2:2:4 seg_defect 體",
+   "31:2:2:5 seg_defect 誼",
+   "31:2:2:6 seg_defect 麟",
+   "31:2:2:8 seg_defect 長",
+   "31:2:3:3 seg_defect 長",
+   "31:2:3:5 seg_defect 麟",
+   "31:2:3:6 seg_defect 甚",
+   "31:2:3:7 seg_defect 酈",
+   "31:2:6:2 seg_defect 申",
+   "31:2:6:3 seg_defect 穎"
+  ],
+  "5": [
+   "31:5:7:7b seg_col_unaligned 邱",
+   "31:5:7:8b seg_defect 小",
+   "31:5:7:9b seg_col_unaligned 于",
+   "31:5:7:10b seg_col_unaligned 龠",
+   "31:5:7:18b seg_col_unaligned 發",
+   "31:5:7:20b seg_col_unaligned 吉"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

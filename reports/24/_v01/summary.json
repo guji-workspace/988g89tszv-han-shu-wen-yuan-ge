@@ -1,0 +1,49 @@
+{
+ "book": "24",
+ "n": 202,
+ "by_reason": {
+  "lib_sparse_dissent": 56,
+  "seg_defect": 21,
+  "lib_missing": 21,
+  "ref_gap": 16,
+  "hard_pair": 13,
+  "symbol_cell": 13,
+  "group_demoted": 11,
+  "lib_unrecognized": 10,
+  "group_abstain": 9,
+  "variant_pair": 9,
+  "ref_ocr_diff": 7,
+  "near_form_guard": 7,
+  "garble_gate": 3,
+  "group_conflict": 3,
+  "ref_lacuna": 2,
+  "ref_final_diff": 1
+ },
+ "algo": 19,
+ "algo_pages": {
+  "2": [
+   "24:2:1:1 seg_defect 橐",
+   "24:2:1:2 seg_defect 疆",
+   "24:2:1:3 seg_defect 讐",
+   "24:2:1:4 seg_defect 月",
+   "24:2:1:5 seg_defect 目",
+   "24:2:1:6 seg_defect 盟",
+   "24:2:2:3 seg_defect 鑿",
+   "24:2:2:5 seg_defect 十",
+   "24:2:2:7 seg_defect 臘",
+   "24:2:2:8 seg_defect 纎",
+   "24:2:4:10 seg_defect 曰",
+   "24:2:4:13 seg_defect 纛",
+   "24:2:4:14 seg_defect 纛"
+  ],
+  "13": [
+   "24:13:2:13 seg_defect 之",
+   "24:13:4:13 seg_defect 得",
+   "24:13:5:13a seg_defect 曰",
+   "24:13:5:13b seg_defect 客",
+   "24:13:7:12 seg_defect 王",
+   "24:13:8:13 seg_defect 事"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

@@ -1,0 +1,252 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+33:2:1:1	occluded_with_ref	Category.OCCLUSION	GM4		欽	欽	留人审
+33:2:1:2	seg_defect	Category.SEGMENTATION	CV2	merged	定	定	算法再处理
+33:2:1:3	seg_defect	Category.SEGMENTATION	CV2	bleed	四	四	算法再处理
+33:2:1:4	occluded_with_ref	Category.OCCLUSION	GM4		庫	庫	留人审
+33:2:1:5	occluded_with_ref	Category.OCCLUSION	GM4		全	全	留人审
+33:2:1:6	occluded_with_ref	Category.OCCLUSION	GM4		書	書	留人审
+33:2:4:2	seg_defect	Category.SEGMENTATION	CV2	bleed	唐	唐	算法再处理
+33:2:4:3	seg_defect	Category.SEGMENTATION	CV2	bleed	正	正	算法再处理
+33:5:1:2	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:7:1:3a	lib_missing	Category.GLYPH_LIB	CV4	瓮	𦍑	瓮	留人审
+33:7:1:14a	lib_missing	Category.GLYPH_LIB	CV4	鍜	鉏	鍜	留人审
+33:7:3:1a	lib_missing	Category.GLYPH_LIB	CV4	衳	松	衳	留人审
+33:7:3:4b	lib_missing	Category.GLYPH_LIB	CV4	膝	滕	膝	留人审
+33:7:3:6a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+33:7:3:18a	lib_missing	Category.GLYPH_LIB	CV4	褌	禆	褌	留人审
+33:7:5:2a	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+33:7:8:7a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:9:8:2a	ref_gap	Category.REFERENCE	CV4		姓		留人审
+33:9:8:3a	ref_gap	Category.REFERENCE	CV4		論		留人审
+33:9:8:4a	ref_gap	Category.REFERENCE	CV4		誰		留人审
+33:9:8:6b	lib_missing	Category.GLYPH_LIB	CV4	詫	訖	詫	留人审
+33:11:1:1a	lib_missing	Category.GLYPH_LIB	CV4	閲	閭	閲	留人审
+33:13:1:13	ref_lacuna	Category.REFERENCE	CV4	U+ECC6	絃		留人审
+33:13:2:2b	ref_lacuna	Category.REFERENCE	CV4	U+ECC6	弦		留人审
+33:13:4:3b	ref_gap	Category.REFERENCE	CV4		足		留人审
+33:13:4:14a	lib_missing	Category.GLYPH_LIB	CV4	瓌	壞	瓌	留人审
+33:13:4:19	lib_missing	Category.GLYPH_LIB	CV4	玏	功	玏	留人审
+33:13:8:20b	ref_gap	Category.REFERENCE	CV4		藺		留人审
+33:14:5:16a	lib_missing	Category.GLYPH_LIB	CV4	蒪	尊	蒪	留人审
+33:15:1:4a	lib_missing	Category.GLYPH_LIB	CV4	葴	蔵	葴	留人审
+33:15:2:1a	lib_missing	Category.GLYPH_LIB	CV4	葴	蔵	葴	留人审
+33:15:2:11a	variant_pair	Category.VARIANT	CV4	隸/𨽻	𨽻	隸	留人审
+33:15:2:12a	lib_missing	Category.GLYPH_LIB	CV4	藨	薦	藨	留人审
+33:15:3:9a	lib_missing	Category.GLYPH_LIB	CV4	薠	頰	薠	留人审
+33:15:5:5b	group_abstain	Category.GROUP	CV4	lang:lift	郞	郎	留人审
+33:15:5:6b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	兼>兼	兼	兼	留人审
+33:15:5:9b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	兼>魚	魚	兼	留人审
+33:15:7:7a	lib_missing	Category.GLYPH_LIB	CV4	苽	恭	苽	留人审
+33:15:7:19a	lib_missing	Category.GLYPH_LIB	CV4	苽	衣	苽	留人审
+33:16:5:21a	group_demoted	Category.GROUP	CV4	dt:review	大	大	留人审
+33:16:6:2a	lib_missing	Category.GLYPH_LIB	CV4	鼉	甚	鼉	留人审
+33:16:8:8a	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:17:1:3a	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:17:3:18b	ref_lacuna	Category.REFERENCE	CV4		櫌	〓	留人审
+33:17:4:1b	lib_missing	Category.GLYPH_LIB	CV4	柚	袖	柚	留人审
+33:17:4:8b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	文>丈	丈	文	留人审
+33:17:4:9b	ref_gap	Category.REFERENCE	CV4		苙		留人审
+33:17:4:14b	lib_missing	Category.GLYPH_LIB	CV4	橘	橋	橘	留人审
+33:18:3:2b	ref_gap	Category.REFERENCE	CV4		甸		留人审
+33:18:3:4a	lib_missing	Category.GLYPH_LIB	CV4	鋸	踞	鋸	留人审
+33:18:7:1a	hard_pair	Category.HARD_PAIR	CV4	曰	曰	曰	留人审
+33:19:5:13	ref_gap	Category.REFERENCE	CV4		襲		留人审
+33:19:5:14	ref_gap	Category.REFERENCE	CV4		蚩		留人审
+33:19:5:15	ref_gap	Category.REFERENCE	CV4		蚤		留人审
+33:19:5:16	ref_gap	Category.REFERENCE	CV4		輯		留人审
+33:20:6:19	lib_missing	Category.GLYPH_LIB	CV4	佪	佪	佪	留人审
+33:21:1:4a	ref_lacuna	Category.REFERENCE	CV4		掘	〓	留人审
+33:21:1:7a	ref_lacuna	Category.REFERENCE	CV4		掘	〓	留人审
+33:21:4:20b	ref_gap	Category.REFERENCE	CV4		敵		留人审
+33:21:6:4a	lib_missing	Category.GLYPH_LIB	CV4	紵	紂	紵	留人审
+33:21:6:12b	near_form_guard	Category.NEAR_FORM	CV4	未/末	未	末	留人审
+33:22:2:14b	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	楊		留人审
+33:22:6:3a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	猗>掎	掎	猗	留人审
+33:23:5:8b	lib_missing	Category.GLYPH_LIB	CV4	獠	掩	獠	留人审
+33:24:2:1a	lib_missing	Category.GLYPH_LIB	CV4	矰	繒	矰	留人审
+33:24:2:11b	lib_missing	Category.GLYPH_LIB	CV4	鴐	駕	鴐	留人审
+33:24:2:12b	lib_missing	Category.GLYPH_LIB	CV4	鵞	驁	鵞	留人审
+33:24:2:14b	lib_missing	Category.GLYPH_LIB	CV4	鵞	驁	鵞	留人审
+33:24:2:15a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	鳥>烏	烏	鳥	留人审
+33:24:2:20a	lib_missing	Category.GLYPH_LIB	CV4	鵠	哉	鵠	留人审
+33:24:2:21a	lib_missing	Category.GLYPH_LIB	CV4	鵠	觀	鵠	留人审
+33:24:2:8	lib_missing	Category.GLYPH_LIB	CV4	鴐	駕	鴐	留人审
+33:24:3:19a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	關>𮤚	𮤚	關	留人审
+33:24:6:21b	lib_missing	Category.GLYPH_LIB	CV4	鷁	錫	鷁	留人审
+33:24:6:19	lib_missing	Category.GLYPH_LIB	CV4	鷁	齲	鷁	留人审
+33:24:7:16	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+33:24:8:7a	lib_missing	Category.GLYPH_LIB	CV4	舩	鄛	舩	留人审
+33:24:8:9a	lib_missing	Category.GLYPH_LIB	CV4	枻	拒	枻	留人审
+33:25:3:5b	ref_lacuna	Category.REFERENCE	CV4	U+EDA0	績		留人审
+33:25:3:7a	hard_pair	Category.HARD_PAIR	CV4	日/曰	日	曰	留人审
+33:25:3:4	ref_lacuna	Category.REFERENCE	CV4	U+EDA0	賴		留人审
+33:25:7:2a	lib_missing	Category.GLYPH_LIB	CV4	𥕤	謚	𥕤	留人审
+33:26:1:7b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	郎>即	即	郎	留人审
+33:29:2:3a	group_abstain	Category.GROUP	CV4	tsh:lift	愼	慎	留人审
+33:29:2:15b	lib_missing	Category.GLYPH_LIB	CV4	衺	衰	衺	留人审
+33:29:3:14a	lib_missing	Category.GLYPH_LIB	CV4	熱	執	熱	留人审
+33:31:3:19	ref_lacuna	Category.REFERENCE	CV4		専	〓	留人审
+33:31:4:6a	ref_lacuna	Category.REFERENCE	CV4		専	〓	留人审
+33:31:7:18a	ref_lacuna	Category.REFERENCE	CV4	U+EA7B	冢		留人审
+33:31:8:14a	variant_pair	Category.VARIANT	CV4	榖/穀	穀	榖	留人审
+33:35:2:11b	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+33:35:2:2	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+33:35:6:5	lib_missing	Category.GLYPH_LIB	CV4	潗	渠	潗	留人审
+33:37:3:13a	lib_missing	Category.GLYPH_LIB	CV4	鱓	蟬	鱓	留人审
+33:37:3:18	ref_gap	Category.REFERENCE	CV4		禹		留人审
+33:37:3:19	ref_gap	Category.REFERENCE	CV4		禹		留人审
+33:37:3:20	ref_gap	Category.REFERENCE	CV4		缺		留人审
+33:37:3:21	ref_gap	Category.REFERENCE	CV4		鮦		留人审
+33:39:1:17a	ref_lacuna	Category.REFERENCE	CV4		鴆	〓	留人审
+33:39:2:6b	ref_gap	Category.REFERENCE	CV4		憗		留人审
+33:39:2:12a	lib_missing	Category.GLYPH_LIB	CV4	貲	貨	貲	留人审
+33:39:2:14b	ref_gap	Category.REFERENCE	CV4		鴻		留人审
+33:39:2:18a	ref_gap	Category.REFERENCE	CV4		媯		留人审
+33:40:3:15a	ref_lacuna	Category.REFERENCE	CV4		崔	〓	留人审
+33:40:3:17b	ref_lacuna	Category.REFERENCE	CV4		雅	〓	留人审
+33:40:3:8	ref_lacuna	Category.REFERENCE	CV4		雅	〓	留人审
+33:40:3:10	lib_missing	Category.GLYPH_LIB	CV4	崛	堀	崛	留人审
+33:40:3:11	lib_missing	Category.GLYPH_LIB	CV4	崎	掎	崎	留人审
+33:40:4:15b	ref_lacuna	Category.REFERENCE	CV4		雅	〓	留人审
+33:40:8:17	variant_pair	Category.VARIANT	CV4	虚/虛	虚	虛	留人审
+33:41:6:8a	group_ref_dissent	Category.GROUP	CV4	hou:lift	侯	𠉀	留人审
+33:42:5:17a	lib_missing	Category.GLYPH_LIB	CV4	茈	荘	茈	留人审
+33:42:5:19	lib_missing	Category.GLYPH_LIB	CV4	葴	蔵	葴	留人审
+33:43:1:1a	variant_pair	Category.VARIANT	CV4	既/旣	旣	既	留人审
+33:43:1:14a	near_form_guard	Category.NEAR_FORM	CV4	口/曰	口	曰	留人审
+33:43:1:15a	ref_lacuna	Category.REFERENCE	CV4	U+EDFE	搏		留人审
+33:43:1:16a	lib_missing	Category.GLYPH_LIB	CV4	菰	蔡	菰	留人审
+33:43:4:3	ref_lacuna	Category.REFERENCE	CV4	U+EF6E			留人审
+33:43:8:1a	lib_missing	Category.GLYPH_LIB	CV4	縝	填	縝	留人审
+33:43:8:9a	lib_missing	Category.GLYPH_LIB	CV4	黠	㸃	黠	留人审
+33:43:8:9b	lib_missing	Category.GLYPH_LIB	CV4	縝	鎮	縝	留人审
+33:46:4:16	ref_lacuna	Category.REFERENCE	CV4		拜	〓	留人审
+33:46:5:12a	ref_lacuna	Category.REFERENCE	CV4		并	〓	留人审
+33:49:2:4a	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:50:3:2a	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:50:4:18b	variant_pair	Category.VARIANT	CV4	指/脂	指	脂	留人审
+33:50:4:21b	lib_missing	Category.GLYPH_LIB	CV4	香	眚	香	留人审
+33:50:5:4b	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:50:5:18a	group_demoted	Category.GROUP	CV4	mb:review	木	木	留人审
+33:51:4:11b	lib_missing	Category.GLYPH_LIB	CV4	住	往	住	留人审
+33:51:4:12a	ref_gap	Category.REFERENCE	CV4		䜛		留人审
+33:51:4:15	lib_missing	Category.GLYPH_LIB	CV4	癹	癸	癹	留人审
+33:51:4:16	lib_missing	Category.GLYPH_LIB	CV4	骫	龍	骫	留人审
+33:53:3:3b	lib_missing	Category.GLYPH_LIB	CV4	蝚	録	蝚	留人审
+33:53:3:6b	lib_missing	Category.GLYPH_LIB	CV4	猱	獂	猱	留人审
+33:53:3:16b	lib_missing	Category.GLYPH_LIB	CV4	豰	觳	豰	留人审
+33:57:1:2a	near_form_guard	Category.NEAR_FORM	CV4	斑/班	班	斑	留人审
+33:57:7:1b	lib_missing	Category.GLYPH_LIB	CV4	閤	閭	閤	留人审
+33:57:8:21	variant_pair	Category.VARIANT	CV4	虚/虛	虚	虛	留人审
+33:58:5:13a	lib_missing	Category.GLYPH_LIB	CV4	莵	苑	莵	留人审
+33:58:5:14b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	郭>郢	郢	郭	留人审
+33:58:5:6	variant_pair	Category.VARIANT	CV4	㨗/捷	㨗	捷	留人审
+33:58:5:8	lib_missing	Category.GLYPH_LIB	CV4	莵	荒	莵	留人审
+33:59:5:10b	ref_lacuna	Category.REFERENCE	CV4	U+F0F5E	弦	󰽞	留人审
+33:60:4:6	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+33:60:8:2b	lib_missing	Category.GLYPH_LIB	CV4	䧴	雄	䧴	留人审
+33:60:8:3a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+33:60:8:16a	lib_missing	Category.GLYPH_LIB	CV4	棃	犂	棃	留人审
+33:60:8:8	lib_missing	Category.GLYPH_LIB	CV4	棃	禁	棃	留人审
+33:61:6:19a	lib_missing	Category.GLYPH_LIB	CV4	蹂	雖	蹂	留人审
+33:62:1:2	lib_sparse_dissent	Category.GLYPH_LIB	CV3	藉>籍	籍	藉	留人审
+33:65:3:11b	variant_pair	Category.VARIANT	CV4	䨇/雙	䨇	雙	留人审
+33:65:6:20	lib_missing	Category.GLYPH_LIB	CV4	䄖	諭	䄖	留人审
+33:67:1:1a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+33:69:7:16b	near_form_guard	Category.NEAR_FORM	CV4	千/干	干	千	留人审
+33:70:7:2	lib_missing	Category.GLYPH_LIB	CV4	愀	狀	愀	留人审
+33:76:4:5	ref_gap	Category.REFERENCE	CV4		木		留人审
+33:76:4:8	variant_pair	Category.VARIANT	CV4	祕/袐	祕	袐	留人审
+33:77:1:11	group_demoted	Category.GROUP	CV4	ly:review	諭	諭	留人审
+33:79:1:1a	variant_pair	Category.VARIANT	CV4	新/薪	新	薪	留人审
+33:81:8:8	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:82:3:10a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:82:5:20b	ref_lacuna	Category.REFERENCE	CV4	U+EC04	變		留人审
+33:84:1:18a	lib_missing	Category.GLYPH_LIB	CV4	沬	未	沬	留人审
+33:84:1:20a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	出>本	本	出	留人审
+33:84:1:12	variant_pair	Category.VARIANT	CV4	沫/沬	沫	沬	留人审
+33:84:4:15a	group_conflict	Category.GROUP	CV4	zh:review	㑹	㑹	留人审
+33:84:7:18	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:85:3:12b	ref_gap	Category.REFERENCE	CV4		湮		留人审
+33:85:3:16	lib_missing	Category.GLYPH_LIB	CV4	濡	儒	濡	留人审
+33:86:6:14	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:87:6:4	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:89:1:18b	ref_gap	Category.REFERENCE	CV4		奏		留人审
+33:89:6:5	ref_ocr_diff	Category.MISMATCH	CV4	傳>傅	傅	傳	留人审
+33:90:1:6a	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:91:4:14a	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:91:4:7	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:91:6:7b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:91:6:4	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:92:6:3	lib_missing	Category.GLYPH_LIB	CV4	邇	通	邇	留人审
+33:93:5:6	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+33:93:7:14	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:95:6:21a	lib_missing	Category.GLYPH_LIB	CV4	𭧂	暴	𭧂	留人审
+33:96:1:15	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+33:96:2:15a	group_demoted	Category.GROUP	CV4	feng:review	逢	逢	留人审
+33:96:2:16b	group_demoted	Category.GROUP	CV4	feng:review	逢	逢	留人审
+33:96:2:5	group_demoted	Category.GROUP	CV4	feng:review	逢	逢	留人审
+33:97:7:16	group_demoted	Category.GROUP	CV4	guan:review	宫	宫	留人审
+33:99:4:15b	lib_missing	Category.GLYPH_LIB	CV4	魄	魄	魄	留人审
+33:101:3:19	lib_missing	Category.GLYPH_LIB	CV4	抳	拔	抳	留人审
+33:101:7:17b	ref_lacuna	Category.REFERENCE	CV4	U+ECC6	絃		留人审
+33:101:8:12b	ref_lacuna	Category.REFERENCE	CV4	U+ECC6	絃		留人审
+33:103:6:10a	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+33:104:1:10a	group_demoted	Category.GROUP	CV4	dt:review	太	太	留人审
+33:104:6:1b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:104:6:11b	variant_pair	Category.VARIANT	CV4	従/從	従	從	留人审
+33:106:2:1	lib_missing	Category.GLYPH_LIB	CV4	遝	還	遝	留人审
+33:106:3:12	lib_missing	Category.GLYPH_LIB	CV4	兮	分	兮	留人审
+33:110:8:21	variant_pair	Category.VARIANT	CV4	涉/渉	涉	渉	留人审
+33:111:8:19a	ref_lacuna	Category.REFERENCE	CV4	U+ED3F	絃		留人审
+33:111:8:4	ref_lacuna	Category.REFERENCE	CV4	U+ED3F	眭		留人审
+33:112:1:4a	ref_lacuna	Category.REFERENCE	CV4	U+ED3F	絃		留人审
+33:112:6:17a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+33:114:1:2a	variant_pair	Category.VARIANT	CV4	叔/淑	叔	淑	留人审
+33:114:2:10b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:114:2:8	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:114:3:15a	ref_gap	Category.REFERENCE	CV4		乏		留人审
+33:117:2:14	group_demoted	Category.GROUP	CV4	em:review	面	面	留人审
+33:117:7:4a	variant_pair	Category.VARIANT	CV4	両/兩	兩	両	留人审
+33:118:3:4a	ref_ocr_diff	Category.MISMATCH	CV4	傳>傅	傅	傳	留人审
+33:118:5:9b	group_abstain	Category.GROUP	CV4	men:lift	聞	閒	留人审
+33:118:5:17a	variant_pair	Category.VARIANT	CV4	圄/圉	圄	圉	留人审
+33:119:4:11a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:119:5:19b	variant_pair	Category.VARIANT	CV4	䓁/等	等	䓁	留人审
+33:119:7:15b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	期>聞	聞	期	留人审
+33:119:8:12b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	設>説	説	設	留人审
+33:119:8:13b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	壇>壇	壇	壇	留人审
+33:119:8:14b	ref_lacuna	Category.REFERENCE	CV4	U+EF6C	場		留人审
+33:119:8:15b	garble_gate	Category.GLYPH_LIB	CV4		禮	望	留人审
+33:121:2:3a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:121:3:3a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:121:8:7a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:122:3:13a	lib_missing	Category.GLYPH_LIB	CV4	祓	拔	祓	留人审
+33:122:3:13b	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+33:122:3:16a	lib_missing	Category.GLYPH_LIB	CV4	祓	拔	祓	留人审
+33:122:3:19b	lib_missing	Category.GLYPH_LIB	CV4	祓	伏	祓	留人审
+33:122:4:13a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:124:6:12a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:125:3:18b	ref_lacuna	Category.REFERENCE	CV4	U+ECC6	性		留人审
+33:125:4:19a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:125:8:8a	variant_pair	Category.VARIANT	CV4	穎/頴	穎	頴	留人审
+33:126:1:4	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:126:4:21a	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:127:3:18	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:127:4:8a	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:127:4:14a	group_abstain	Category.GROUP	CV4	jys:review	已	已	留人审
+33:127:4:19b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:127:6:17	lib_missing	Category.GLYPH_LIB	CV4	諌	陳	諌	留人审
+33:128:1:2b	seg_defect	Category.SEGMENTATION	CV2	bleed	曰		算法再处理
+33:128:1:3b	ref_gap	Category.REFERENCE	CV4		作		留人审
+33:128:1:6a	ref_gap	Category.REFERENCE	CV4		杜		留人审
+33:128:1:6b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+33:128:1:7a	seg_defect	Category.SEGMENTATION	CV2	bleed	學		算法再处理
+33:128:1:11a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	哉>哉	哉	哉	留人审
+33:129:8:2	group_abstain	Category.GROUP	CV4	xjz:lift	前	前	留人审
+33:129:8:3	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:漢	漢	漢	留人审
+33:129:8:4	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:書	書	書	留人审
+33:129:8:7	near_form_guard	Category.NEAR_FORM	CV4	十	十	十	留人审
+33:129:8:8	lib_sparse_dissent	Category.GLYPH_LIB	CV3	七>七	七	七	留人审
+33:129:8:9	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:下	下	下	留人审
+33:130:5:16	ref_final_diff	Category.MISMATCH	CV4	下>卜	卜	下	留人审

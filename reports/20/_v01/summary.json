@@ -1,0 +1,80 @@
+{
+ "book": "20",
+ "n": 336,
+ "by_reason": {
+  "lib_missing": 66,
+  "seg_defect": 51,
+  "lib_sparse_dissent": 44,
+  "ref_lacuna": 40,
+  "ref_gap": 18,
+  "variant_pair": 18,
+  "group_abstain": 18,
+  "symbol_cell": 16,
+  "near_form_guard": 12,
+  "group_demoted": 9,
+  "seg_col_unaligned": 9,
+  "ref_ocr_diff": 8,
+  "hard_pair": 7,
+  "occluded_with_ref": 6,
+  "lib_unrecognized": 6,
+  "ref_final_diff": 3,
+  "garble_gate": 3,
+  "group_conflict": 1,
+  "group_ref_dissent": 1
+ },
+ "algo": 37,
+ "algo_pages": {
+  "2": [
+   "20:2:3:12 seg_defect 史",
+   "20:2:4:5 seg_defect 大",
+   "20:2:4:11 seg_defect ",
+   "20:2:4:12 seg_defect ",
+   "20:2:4:19 seg_defect 吕"
+  ],
+  "12": [
+   "20:12:8:14b seg_col_unaligned 仲",
+   "20:12:8:15b seg_col_unaligned 纑",
+   "20:12:8:17b seg_col_unaligned 廣",
+   "20:12:8:5 seg_col_unaligned 綜",
+   "20:12:8:6 seg_col_unaligned 柴",
+   "20:12:8:7 seg_col_unaligned 織",
+   "20:12:8:8 seg_col_unaligned 繣"
+  ],
+  "19": [
+   "20:19:1:1a seg_defect 考",
+   "20:19:1:3a seg_defect 蠡",
+   "20:19:1:4a seg_defect 洹",
+   "20:19:1:5a seg_defect 遷",
+   "20:19:1:16a seg_defect 曰",
+   "20:19:1:16b seg_defect 扑",
+   "20:19:1:17a seg_defect 豈"
+  ],
+  "76": [
+   "20:76:8:4a seg_defect 巳",
+   "20:76:8:4b seg_defect 牙",
+   "20:76:8:13a seg_defect 冝",
+   "20:76:8:7 seg_defect 所"
+  ],
+  "85": [
+   "20:85:1:1 seg_defect 五",
+   "20:85:6:1b seg_defect 敬",
+   "20:85:7:1a seg_defect 而",
+   "20:85:8:10b seg_defect 朋"
+  ],
+  "87": [
+   "20:87:3:1b seg_defect 反",
+   "20:87:4:4b seg_defect 曰",
+   "20:87:4:3 seg_defect 虞",
+   "20:87:8:14b seg_defect 國"
+  ],
+  "109": [
+   "20:109:5:2a seg_col_unaligned 卧",
+   "20:109:5:2b seg_defect 費",
+   "20:109:5:3a seg_col_unaligned 蘭",
+   "20:109:5:1 seg_defect 婦",
+   "20:109:5:4 seg_defect 勢",
+   "20:109:6:2b seg_defect 朱"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

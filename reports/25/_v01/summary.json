@@ -1,0 +1,47 @@
+{
+ "book": "25",
+ "n": 265,
+ "by_reason": {
+  "lib_sparse_dissent": 56,
+  "lib_missing": 30,
+  "ref_gap": 25,
+  "hard_pair": 23,
+  "seg_defect": 21,
+  "group_demoted": 19,
+  "variant_pair": 17,
+  "lib_unrecognized": 16,
+  "group_abstain": 10,
+  "near_form_guard": 9,
+  "ref_lacuna": 9,
+  "garble_gate": 8,
+  "symbol_cell": 6,
+  "ref_final_diff": 6,
+  "ref_ocr_diff": 6,
+  "seg_col_unaligned": 3,
+  "group_conflict": 1
+ },
+ "algo": 16,
+ "algo_pages": {
+  "2": [
+   "25:2:1:1 seg_defect 醫",
+   "25:2:1:2 seg_defect 冀",
+   "25:2:1:3 seg_defect 夀",
+   "25:2:1:4 seg_defect 沇",
+   "25:2:1:5 seg_defect 臘",
+   "25:2:1:6 seg_defect 婦",
+   "25:2:2:3 seg_defect 奮",
+   "25:2:2:4 seg_defect 喜",
+   "25:2:2:8 seg_defect 懿"
+  ],
+  "70": [
+   "25:70:8:20a seg_defect 狐",
+   "25:70:8:20b seg_defect 目",
+   "25:70:8:21a seg_defect 白",
+   "25:70:8:14 seg_col_unaligned 裔",
+   "25:70:8:15 seg_col_unaligned 飭",
+   "25:70:8:18 seg_col_unaligned 縫",
+   "25:70:8:19 seg_defect 聊"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

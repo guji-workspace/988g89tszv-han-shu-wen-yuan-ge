@@ -1,0 +1,52 @@
+{
+ "book": "27",
+ "n": 130,
+ "by_reason": {
+  "seg_defect": 22,
+  "lib_unrecognized": 16,
+  "hard_pair": 14,
+  "lib_sparse_dissent": 11,
+  "group_abstain": 11,
+  "seg_col_unaligned": 10,
+  "group_demoted": 10,
+  "symbol_cell": 7,
+  "ref_gap": 5,
+  "near_form_guard": 5,
+  "variant_pair": 4,
+  "ref_ocr_diff": 4,
+  "ref_lacuna": 4,
+  "lib_missing": 3,
+  "garble_gate": 2,
+  "group_conflict": 1,
+  "group_ref_dissent": 1
+ },
+ "algo": 23,
+ "algo_pages": {
+  "2": [
+   "27:2:1:2 seg_defect 臮",
+   "27:2:1:3 seg_defect 夀",
+   "27:2:1:6 seg_defect 魯",
+   "27:2:2:2 seg_defect 驪",
+   "27:2:2:3 seg_defect 嚳",
+   "27:2:2:4 seg_defect 當",
+   "27:2:2:5 seg_defect 胥",
+   "27:2:2:8 seg_defect 懸",
+   "27:2:3:4 seg_defect 曰",
+   "27:2:3:7 seg_col_unaligned 鐵",
+   "27:2:3:8 seg_col_unaligned 鬚",
+   "27:2:3:9 seg_defect 裴",
+   "27:2:3:10 seg_col_unaligned 蠱",
+   "27:2:3:11 seg_col_unaligned 縣",
+   "27:2:4:13a seg_col_unaligned 覆",
+   "27:2:4:13b seg_defect 牙",
+   "27:2:4:14a seg_col_unaligned 索",
+   "27:2:4:14b seg_col_unaligned 集",
+   "27:2:4:2 seg_col_unaligned 婦",
+   "27:2:4:6 seg_defect 堯",
+   "27:2:4:16 seg_col_unaligned 朢",
+   "27:2:4:18 seg_col_unaligned 嬰",
+   "27:2:5:5 seg_defect 費"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}
