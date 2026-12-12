@@ -1,0 +1,64 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+07:2:1:1	seg_defect	Category.SEGMENTATION	CV2	bleed	鼈	欽	算法再处理
+07:2:1:2	seg_defect	Category.SEGMENTATION	CV2	bleed	驪	定	算法再处理
+07:2:1:3	seg_defect	Category.SEGMENTATION	CV2	bleed	纛	四	算法再处理
+07:2:1:4	lib_sparse_dissent	Category.GLYPH_LIB	CV3	庫>搏	搏	庫	留人审
+07:2:1:5	seg_defect	Category.SEGMENTATION	CV2	bleed	驪	全	算法再处理
+07:2:1:6	seg_defect	Category.SEGMENTATION	CV2	bleed	驪	書	算法再处理
+07:2:2:2	seg_defect	Category.SEGMENTATION	CV2	bleed	鬻		算法再处理
+07:2:2:3	seg_defect	Category.SEGMENTATION	CV2	bleed	還		算法再处理
+07:2:2:4	seg_defect	Category.SEGMENTATION	CV2	bleed	裏		算法再处理
+07:2:2:5	seg_col_unaligned	Category.SEGMENTATION	CV2	07:2:2	晝		算法再处理
+07:2:2:7	seg_defect	Category.SEGMENTATION	CV2	clipped	善		算法再处理
+07:2:2:8	seg_defect	Category.SEGMENTATION	CV2	bleed	贐		算法再处理
+07:2:3:4	seg_defect	Category.SEGMENTATION	CV2	bleed	鄴		算法再处理
+07:2:3:9	seg_defect	Category.SEGMENTATION	CV2	clipped	畢		算法再处理
+07:2:3:10	ref_gap	Category.REFERENCE	CV4		臺		留人审
+07:2:3:11	ref_gap	Category.REFERENCE	CV4		月		留人审
+07:2:4:2	seg_defect	Category.SEGMENTATION	CV2	bleed	綱		算法再处理
+07:2:4:4	seg_col_unaligned	Category.SEGMENTATION	CV2	07:2:4	告		算法再处理
+07:2:4:5	seg_col_unaligned	Category.SEGMENTATION	CV2	07:2:4	識		算法再处理
+07:2:4:6	seg_defect	Category.SEGMENTATION	CV2	bleed	李		算法再处理
+07:2:4:7	seg_defect	Category.SEGMENTATION	CV2	bleed	徐		算法再处理
+07:2:4:8	seg_defect	Category.SEGMENTATION	CV2	merged	秘		算法再处理
+07:2:5:2	seg_defect	Category.SEGMENTATION	CV2	bleed	王	王	算法再处理
+07:2:6:1	seg_defect	Category.SEGMENTATION	CV2	merged	无	元	算法再处理
+07:2:6:15	seg_defect	Category.SEGMENTATION	CV2	merged	合		算法再处理
+07:2:6:16	seg_defect	Category.SEGMENTATION	CV2	bleed	非		算法再处理
+07:2:6:17	ref_gap	Category.REFERENCE	CV4		弧		留人审
+07:116:1:5a	seg_defect	Category.SEGMENTATION	CV2	merged	示		算法再处理
+07:116:1:5b	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	百		算法再处理
+07:116:1:6a	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	月		算法再处理
+07:116:1:1	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	宛		算法再处理
+07:116:1:2	seg_defect	Category.SEGMENTATION	CV2	merged	退		算法再处理
+07:116:1:3	seg_defect	Category.SEGMENTATION	CV2	merged	以		算法再处理
+07:116:1:7	seg_defect	Category.SEGMENTATION	CV2	clipped	午		算法再处理
+07:116:2:1	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	侯		算法再处理
+07:116:2:2	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	隆		算法再处理
+07:116:2:3	seg_defect	Category.SEGMENTATION	CV2	bleed	五		算法再处理
+07:116:2:4	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	如		算法再处理
+07:116:2:7	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	免		算法再处理
+07:116:2:11	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+07:116:3:3	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+07:116:3:4	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	楚		算法再处理
+07:116:3:6	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+07:116:3:8	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+07:116:3:14	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+07:116:4:1	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	侯		算法再处理
+07:116:4:2	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	承		算法再处理
+07:116:4:3	seg_defect	Category.SEGMENTATION	CV2	merged	下		算法再处理
+07:116:4:6	seg_defect	Category.SEGMENTATION	CV2	bleed	年		算法再处理
+07:116:4:7	seg_page_unaligned	Category.SEGMENTATION	CV2	07:116	免		算法再处理
+07:116:4:13	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+07:118:5:7	symbol_cell	Category.GLYPH_LIB	GM2	○	口		留人审
+07:118:5:8	lib_missing	Category.GLYPH_LIB	CV4	緁	統	緁	留人审
+07:118:5:13	ref_lacuna	Category.REFERENCE	CV4		繣	〓	留人审
+07:118:8:3	ref_lacuna	Category.REFERENCE	CV4	U+F847	湯		留人审
+07:118:8:4	near_form_guard	Category.NEAR_FORM	CV4	侯/候	候	侯	留人审
+07:121:8:2	group_abstain	Category.GROUP	CV4	xjz:lift	前	前	留人审
+07:121:8:3	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:漢	漢	漢	留人审
+07:121:8:4	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:書	書	書	留人审
+07:121:8:6	near_form_guard	Category.NEAR_FORM	CV4	十	十	十	留人审
+07:121:8:7	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:五	五	五	留人审
+07:121:8:9	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:考	考	考	留人审
+07:121:8:10	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:證	證	證	留人审

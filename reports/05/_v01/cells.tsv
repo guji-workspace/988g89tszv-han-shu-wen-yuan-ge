@@ -1,0 +1,75 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+05:2:1:1	occluded_with_ref	Category.OCCLUSION	GM4		欽	欽	留人审
+05:2:1:2	occluded_with_ref	Category.OCCLUSION	GM4		定	定	留人审
+05:2:1:3	occluded_with_ref	Category.OCCLUSION	GM4		四	四	留人审
+05:2:1:4	occluded_with_ref	Category.OCCLUSION	GM4		庫	庫	留人审
+05:2:1:5	occluded_with_ref	Category.OCCLUSION	GM4		全	全	留人审
+05:2:1:6	seg_defect	Category.SEGMENTATION	CV2	merged	書	書	算法再处理
+05:2:4:2	occluded_with_ref	Category.OCCLUSION	GM4		正	正	留人审
+05:2:5:2	seg_defect	Category.SEGMENTATION	CV2	bleed	異	異	算法再处理
+05:2:5:3	seg_defect	Category.SEGMENTATION	CV2	bleed	姓	姓	算法再处理
+05:2:8:1a	seg_defect	Category.SEGMENTATION	CV2	bleed	已	已	算法再处理
+05:2:8:3a	seg_defect	Category.SEGMENTATION	CV2	bleed	天	天	算法再处理
+05:4:4:21a	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+05:12:1:1	seg_page_unaligned	Category.SEGMENTATION	CV2	05:12	十		算法再处理
+05:12:1:2	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+05:12:1:3	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:1:4	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+05:12:1:7	seg_defect	Category.SEGMENTATION	CV2	bleed	退		算法再处理
+05:12:1:8	seg_defect	Category.SEGMENTATION	CV2	bleed	退		算法再处理
+05:12:1:13	seg_defect	Category.SEGMENTATION	CV2	clipped	平		算法再处理
+05:12:1:19	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:1:21	seg_defect	Category.SEGMENTATION	CV2	merged	畔		算法再处理
+05:12:2:19a	seg_defect	Category.SEGMENTATION	CV2	bleed	二		算法再处理
+05:12:2:1	seg_defect	Category.SEGMENTATION	CV2	bleed	戸		算法再处理
+05:12:2:2	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+05:12:2:3	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+05:12:2:4	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+05:12:2:6	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:2:7	seg_defect	Category.SEGMENTATION	CV2	merged	犫		算法再处理
+05:12:2:8	seg_page_unaligned	Category.SEGMENTATION	CV2	05:12	縷		算法再处理
+05:12:2:13	seg_defect	Category.SEGMENTATION	CV2	clipped	誣		算法再处理
+05:12:2:21	seg_defect	Category.SEGMENTATION	CV2	merged	翊		算法再处理
+05:12:3:8	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:1a	seg_page_unaligned	Category.SEGMENTATION	CV2	05:12	十		算法再处理
+05:12:4:6a	seg_defect	Category.SEGMENTATION	CV2	merged	帝		算法再处理
+05:12:4:6b	seg_defect	Category.SEGMENTATION	CV2	bleed	宕		算法再处理
+05:12:4:19a	seg_page_unaligned	Category.SEGMENTATION	CV2	05:12	甘		算法再处理
+05:12:4:2	seg_defect	Category.SEGMENTATION	CV2	bleed	軰		算法再处理
+05:12:4:3	seg_defect	Category.SEGMENTATION	CV2	clipped	丑		算法再处理
+05:12:4:5	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:7	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:8	seg_defect	Category.SEGMENTATION	CV2	clipped	王		算法再处理
+05:12:4:9	seg_page_unaligned	Category.SEGMENTATION	CV2	05:12	七		算法再处理
+05:12:4:13	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:16	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:17	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:12:4:20	seg_defect	Category.SEGMENTATION	CV2	merged	車		算法再处理
+05:12:5:1a	seg_defect	Category.SEGMENTATION	CV2	bleed	廣		算法再处理
+05:12:5:2	seg_defect	Category.SEGMENTATION	CV2	merged	一		算法再处理
+05:12:5:8	seg_defect	Category.SEGMENTATION	CV2	bleed	仁		算法再处理
+05:12:5:20	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+05:44:4:10	lib_sparse_dissent	Category.GLYPH_LIB	CV3	少>少	少	少	留人审
+05:45:2:14	group_demoted	Category.GROUP	CV4	dt:review	大	大	留人审
+05:45:5:4a	group_demoted	Category.GROUP	CV4	dt:review	大	大	留人审
+05:45:7:14	lib_sparse_dissent	Category.GLYPH_LIB	CV3	關>𮤚	𮤚	關	留人审
+05:46:7:10a	variant_pair	Category.VARIANT	CV4	隠/𨼆	𨼆	隠	留人审
+05:50:5:20a	lib_missing	Category.GLYPH_LIB	CV4	撟	橋	撟	留人审
+05:50:5:11	lib_missing	Category.GLYPH_LIB	CV4	撟	橋	撟	留人审
+05:50:6:8a	ref_lacuna	Category.REFERENCE	CV4	U+EB25	孤		留人审
+05:51:2:18b	ref_lacuna	Category.REFERENCE	CV4	U+EB25	孤		留人审
+05:51:2:6	ref_lacuna	Category.REFERENCE	CV4	U+EB25	孤		留人审
+05:51:3:3a	ref_lacuna	Category.REFERENCE	CV4	U+EB25	孤		留人审
+05:52:5:5a	group_demoted	Category.GROUP	CV4	em:review	而	而	留人审
+05:52:7:1a	hard_pair	Category.HARD_PAIR	CV4	曰	曰	曰	留人审
+05:53:7:21	ref_lacuna	Category.REFERENCE	CV4		酣	〓	留人审
+05:54:1:16b	ref_lacuna	Category.REFERENCE	CV4		餔	〓	留人审
+05:99:4:9	lib_missing	Category.GLYPH_LIB	CV4	潁	穎	潁	留人审
+05:102:1:2	group_abstain	Category.GROUP	CV4	mb:lift	本	本	留人审
+05:102:1:3	lib_sparse_dissent	Category.GLYPH_LIB	CV3	及>及	及	及	留人审
+05:102:1:7	lib_sparse_dissent	Category.GLYPH_LIB	CV3	訛>訛	訛	訛	留人审
+05:103:8:2	group_abstain	Category.GROUP	CV4	xjz:lift	前	前	留人审
+05:103:8:3	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:漢	漢	漢	留人审
+05:103:8:6	near_form_guard	Category.NEAR_FORM	CV4	十	十	十	留人审
+05:103:8:8	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:考	考	考	留人审
+05:103:8:9	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:證	證	證	留人审
