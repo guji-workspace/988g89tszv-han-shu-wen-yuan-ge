@@ -1,0 +1,473 @@
+vol	cell	pending_reason	big	sub	key	owner	fix	conc	cause	kind	ref	top	tok	detail
+03	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	翳	occluded	
+03	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	耀	occluded	
+03	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	泗	occluded	
+03	2:1:4	seg_defect	U	U0		GM2	human	整列		body	庫	欒	occluded	merged
+03	2:1:5	seg_defect	U	U0		GM2	human	整列		body	全	論	occluded	merged
+03	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	書	occluded	
+03	2:4:2	seg_defect	U	U0		GM2	human	零散		body	唐	庫	lane_seal,seg_defect	bleed
+03	2:4:3	seg_defect	U	U0		GM2	human	零散		body	正	呈	lane_witness3,seg_defect	bleed
+03	2:4:10	seg_defect	U	U0		GM2	human	零散		body	少	思	lane_witness3,seg_defect	bleed
+03	2:6:13b	hard_pair	U	U0		GM2	human	零散		body	曰	白	occluded	曰/白
+04	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	繖	occluded	
+04	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	鑿	occluded	
+04	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	劒	occluded	
+04	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	離	occluded	
+04	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	全	occluded	
+04	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	書	occluded	
+04	2:4:9	seg_defect	U	U0		GM2	human	整列		body	康	康	margin,seg_defect,unsure,上下文,不足,库	bleed
+04	2:4:13	seg_defect	U	U0		GM2	human	整列		body	簫	簫	margin,seg_defect,unsure,上下文,不足,库	bleed
+04	2:4:14	seg_col_unaligned	U	U0		GM2	human	整列		body	冒	冒	margin,unsure,上下文,不足,库	04:2:4
+04	2:4:19	seg_defect	U	U0		GM2	human	整列		body	仕	仕	margin,unsure,上下文,不足,库	clipped
+04	2:4:20	seg_defect	U	U0		GM2	human	整列		body	𫝊	𫝊	ctx_garble_shape,库里没有这个字	clipped
+04	2:7:8b	occluded_with_ref	U	U0		GM2	human	零散		body	充	克	occluded	
+05	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	激	occluded	
+05	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	豫	occluded	
+05	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	泗	occluded	
+05	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	雞	occluded	
+05	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	怪	occluded	
+05	2:1:6	seg_defect	U	U0		GM2	human	整列		body	書	書	occluded	merged
+05	2:4:2	occluded_with_ref	U	U0		GM2	human	零散		body	正	正	lane_seal,seg_defect	
+05	2:5:2	seg_defect	U	U0		GM2	human	零散		body	異	毐	lane_seal,seg_defect	bleed
+05	2:5:3	seg_defect	U	U0		GM2	human	零散		body	姓	疆	lane_seal,seg_defect	bleed
+05	2:8:1a	seg_defect	U	U0		GM2	human	零散		body	已	戀	occluded,seg_defect	bleed
+05	2:8:3a	seg_defect	U	U0		GM2	human	零散		body	天	衆	lane_seal,seg_defect	bleed
+07	2:1:1	seg_defect	U	U0		GM2	human	整页		body	鼈	鼈	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:1:2	seg_defect	U	U0		GM2	human	整页		body	驪	驪	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:1:3	seg_defect	U	U0		GM2	human	整页		body	纛	纛	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:1:4	lib_sparse_dissent	U	U0		GM2	human	整页		body	搏	搏	ctx_garble_shape,库里没有这个字	庫>搏
+07	2:1:5	seg_defect	U	U0		GM2	human	整页		body	驪	驪	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+07	2:1:6	seg_defect	U	U0		GM2	human	整页		body	驪	驪	ctx_garble_shape,seg_defect,unsure,库	bleed
+07	2:2:2	seg_defect	U	U0		GM2	human	整页		body	鬻	鬻	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:2:3	seg_defect	U	U0		GM2	human	整页		body	還	還	margin,near_form,seg_defect,unsure,上下文,不足,库	bleed
+07	2:2:4	seg_defect	U	U0		GM2	human	整页		body	裏	裏	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:2:5	seg_col_unaligned	U	U0		GM2	human	整页		body	晝	晝	margin,unsure,上下文,不足,库	07:2:2
+07	2:2:7	seg_defect	U	U0		GM2	human	整页		body	善	善	context_tall_cell,库里没有这个字	clipped
+07	2:2:8	seg_defect	U	U0		GM2	human	整页		body	贐	贐	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+07	2:3:4	seg_defect	U	U0		GM2	human	整页		body	鄴	鄴	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+07	2:3:9	seg_defect	U	U0		GM2	human	整页		body	畢	畢	margin,unsure,上下文,不足,库	clipped
+07	2:3:10	ref_gap	U	U0		GM2	human	整页		body	臺	臺	margin,unsure,上下文,不足,库	
+07	2:3:11	ref_gap	U	U0		GM2	human	整页		body	月	月	margin,unsure,上下文,不足,库	
+07	2:4:2	seg_defect	U	U0		GM2	human	整页		body	綱	綱	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+07	2:4:4	seg_col_unaligned	U	U0		GM2	human	整页		body	告	告	margin,unsure,上下文,不足,库	07:2:4
+07	2:4:5	seg_col_unaligned	U	U0		GM2	human	整页		body	識	識	margin,unsure,上下文,不足,库	07:2:4
+07	2:4:6	seg_defect	U	U0		GM2	human	整页		body	李	李	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:4:7	seg_defect	U	U0		GM2	human	整页		body	徐	徐	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:4:8	seg_defect	U	U0		GM2	human	整页		body	秘	秘	margin,unsure,上下文,不足,库	merged
+07	2:5:2	seg_defect	U	U0		GM2	human	整页		body	王	全	lane_witness3,seg_defect	bleed
+07	2:6:1	seg_defect	U	U0		GM2	human	整页		body	无	无	margin,unsure,上下文,不足,库	merged
+07	2:6:15	seg_defect	U	U0		GM2	human	整页		body	合	合	margin,unsure,上下文,不足,库	merged
+07	2:6:16	seg_defect	U	U0		GM2	human	整页		body	非	非	margin,seg_defect,unsure,上下文,不足,库	bleed
+07	2:6:17	ref_gap	U	U0		GM2	human	整页		body	弧	弧	ctx_garble_shape,库里没有这个字	
+08	2:1:1	seg_defect	U	U0		GM2	human	整列		body	欽	臘	occluded	merged
+08	2:1:2	seg_defect	U	U0		GM2	human	整列		body	定	鑿	occluded,seg_defect	bleed
+08	2:1:3	seg_defect	U	U0		GM2	human	整列		body	四	泗	occluded	merged
+08	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	離	occluded	
+08	2:1:5	seg_defect	U	U0		GM2	human	整列		body	全	隆	occluded	merged
+08	2:1:6	seg_defect	U	U0		GM2	human	整列		body	書	檮	occluded,seg_defect	bleed
+08	2:3:6	occluded_no_ref	U	U0		GM2	human	零散		body		藺	occluded	
+08	2:4:18	seg_defect	U	U0		GM2	human	零散		body	鹽	鹽	margin,seg_defect,unsure,上下文,不足,库	bleed
+08	2:4:19	ref_gap	U	U0		GM2	human	零散		body	星	星	margin,unsure,上下文,不足,库	
+08	2:6:1	seg_defect	U	U0		GM2	human	零散		body	自	鯀	lane_seal,seg_defect	bleed
+08	2:7:1	seg_defect	U	U0		GM2	human	零散		body	乎	織	lane_seal,seg_defect	bleed
+08	2:7:7a	occluded_with_ref	U	U0		GM2	human	零散		body	天	夫	occluded	
+08	2:7:12b	seg_defect	U	U0		GM2	human	零散		body	功	竊	lane_seal,seg_defect	bleed
+08	2:8:7b	seg_defect	U	U0		GM2	human	零散		body	自	酬	lane_seal,seg_defect	bleed
+09	2:1:1	occluded_with_ref	U	U0		GM2	human	整页		body	欽	歟	occluded	
+09	2:1:2	occluded_with_ref	U	U0		GM2	human	整页		body	定	謹	occluded	
+09	2:1:3	occluded_with_ref	U	U0		GM2	human	整页		body	四	泗	occluded	
+09	2:1:4	seg_defect	U	U0		GM2	human	整页		body	庫	煇	occluded	merged
+09	2:1:5	occluded_with_ref	U	U0		GM2	human	整页		body	全	全	occluded	
+09	2:1:6	occluded_with_ref	U	U0		GM2	human	整页		body	書	羣	occluded	
+09	2:4:10	seg_defect	U	U0		GM2	human	整页		body		蠱	occluded,seg_defect	bleed
+09	2:4:11	occluded_no_ref	U	U0		GM2	human	整页		body		雖	occluded	
+09	2:4:18	lib_sparse_dissent	U	U0		GM2	human	整页		body	師	朢	margin,replace_align,unsure,上下文,不足,库	師>朢
+09	2:4:19	seg_defect	U	U0		GM2	human	整页		body	古	呈	margin,replace_align,seg_defect,unsure,上下文,不足,库	bleed
+09	2:4:20	lib_sparse_dissent	U	U0		GM2	human	整页		body	注	一	context_vs_ref,replace_align,unsure,库	注>一
+09	2:6:1	occluded_no_ref	U	U0		GM2	human	整页		body		譜	occluded	
+09	2:6:20	seg_defect	U	U0		GM2	human	整页		body	女	女	margin,seg_defect,unsure,上下文,不足,库	bleed
+09	2:6:21	seg_defect	U	U0		GM2	human	整页		body	邰	邰	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+09	2:6:8b	occluded_no_ref	U	U0		GM2	human	整页		body		釋	occluded	
+09	2:6:12b	seg_defect	U	U0		GM2	human	整页		body	四	圖	lane_seal,seg_defect	bleed
+09	2:6:15a	seg_page_unaligned	U	U0		GM2	human	整页		body	堂	堂	ctx_garble_shape,库里没有这个字	09:2
+09	2:6:16a	seg_page_unaligned	U	U0		GM2	human	整页		body	呈	呈	ctx_garble_shape,unsure,库	09:2
+09	2:6:18b	seg_page_unaligned	U	U0		GM2	human	整页		body	禜	禜	ctx_garble_shape,库里没有这个字	09:2
+09	2:6:19a	seg_page_unaligned	U	U0		GM2	human	整页		body	夀	夀	margin,unsure,上下文,不足,库	09:2
+09	2:6:19b	seg_defect	U	U0		GM2	human	整页		body	言	言	margin,seg_defect,unsure,上下文,不足,库	bleed
+09	2:7:5b	seg_defect	U	U0		GM2	human	整页		body	俫	檥	lane_seal,seg_defect	bleed
+09	2:8:1b	seg_defect	U	U0		GM2	human	整页		body	古	吉	lane_seal,seg_defect	bleed
+09	2:8:2b	occluded_with_ref	U	U0		GM2	human	整页		body	来	来	lane_seal,seg_defect	
+09	2:8:3a	seg_defect	U	U0		GM2	human	整页		body	俫	緣	lane_seal,seg_defect	bleed
+10	2:1:2	seg_defect	U	U0		GM2	human	整列		body	定	缻	lane_coord_fallback,seg_defect	bleed
+10	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	豳	occluded	
+10	2:1:4	seg_defect	U	U0		GM2	human	整列		body	庫	渾	occluded	merged
+10	2:1:5	seg_defect	U	U0		GM2	human	整列		body	全	隆	occluded	merged
+10	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	諸	occluded	
+10	2:4:2	seg_defect	U	U0		GM2	human	零散		body	輩	輩	ctx_garble_shape,库里没有这个字	bleed
+10	2:4:4	seg_defect	U	U0		GM2	human	零散		body	景	景	margin,seg_defect,unsure,上下文,不足,库	bleed
+10	2:4:5	seg_defect	U	U0		GM2	human	零散		body	鑿	鑿	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+10	2:6:21b	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
+10	2:7:13b	seg_defect	U	U0		GM2	human	零散		body	百	㫖	lane_coord_fallback,seg_defect	bleed
+10	2:7:17a	group_abstain	U	U0		GM2	human	零散		body	干	干	group_flow_abstain,margin,unsure,上下文,不足,库,护栏	zy:lift
+10	2:8:11a	seg_defect	U	U0		GM2	human	零散		body	石	滋	lane_seal,seg_defect	bleed
+11	2:1:1	seg_defect	U	U0		GM2	human	整列		body	欽	欽	occluded,seg_defect	bleed
+11	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	䝉	occluded	
+11	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	泗	occluded	
+11	2:1:4	seg_defect	U	U0		GM2	human	整列		body	庫	庫	occluded	merged
+11	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	全	occluded	
+11	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	書	occluded	
+11	2:3:13	seg_defect	U	U0		GM2	human	零散		body	令	舉	lane_seal,seg_defect	bleed
+11	2:4:8	ref_final_diff	U	U0		GM2	human	零散		body	讐	讐	margin,unsure,上下文,不足,库	書>讐
+11	2:4:18	lib_sparse_dissent	U	U0		GM2	human	零散		body	師	鹽	margin,replace_align,unsure,上下文,不足,库	師>鹽
+11	2:4:19	seg_defect	U	U0		GM2	human	零散		body	古	呈	margin,replace_align,seg_defect,unsure,上下文,不足,库	bleed
+11	2:4:20	lib_sparse_dissent	U	U0		GM2	human	零散		body	注	二	context_vs_ref,replace_align,库里没有这个字	注>二
+12	2:1:1	occluded_with_ref	U	U0		GM2	human	整页		body	欽	欽	occluded	
+12	2:1:2	occluded_with_ref	U	U0		GM2	human	整页		body	定	莢	occluded	
+12	2:1:3	occluded_with_ref	U	U0		GM2	human	整页		body	四	灃	occluded	
+12	2:1:4	seg_defect	U	U0		GM2	human	整页		body	庫	悼	occluded	merged
+12	2:1:5	seg_defect	U	U0		GM2	human	整页		body	全	全	occluded	merged
+12	2:1:6	occluded_with_ref	U	U0		GM2	human	整页		body	書	檮	occluded	
+12	2:2:6	occluded_with_ref	U	U0		GM2	human	整页		body	二	三	occluded	
+12	2:3:12	seg_defect	U	U0		GM2	human	整页		body	令	驪	lane_seal,seg_defect	bleed
+12	2:4:3	seg_defect	U	U0		GM2	human	整页		body		馬	occluded,seg_defect	bleed
+12	2:4:4	seg_defect	U	U0		GM2	human	整页		body	奚	奚	ctx_garble_shape,seg_defect,unsure,库	bleed
+12	2:4:5	seg_page_unaligned	U	U0		GM2	human	整页		body	作	作	margin,unsure,上下文,不足,库	12:2
+12	2:4:6	seg_page_unaligned	U	U0		GM2	human	整页		body	稍	稍	margin,unsure,上下文,不足,库	12:2
+12	2:4:8	seg_defect	U	U0		GM2	human	整页		body		露	occluded,seg_defect	bleed
+12	2:4:9	occluded_no_ref	U	U0		GM2	human	整页		body		血	occluded	
+12	2:4:10	occluded_no_ref	U	U0		GM2	human	整页		body		擊	occluded	
+12	2:4:11	seg_defect	U	U0		GM2	human	整页		body		綱	occluded	merged
+12	2:4:12	seg_defect	U	U0		GM2	human	整页		body		㣲	occluded	merged
+12	2:4:19	seg_page_unaligned	U	U0		GM2	human	整页		body	斥	斥	margin,unsure,上下文,不足,库	12:2
+12	2:6:9b	hard_pair	U	U0		GM2	human	整页		body	曰	白	occluded	曰/白
+12	2:7:11b	seg_defect	U	U0		GM2	human	整页		body	也	弛	lane_seal,seg_defect	bleed
+12	2:8:1	seg_defect	U	U0		GM2	human	整页		body	民	圖	lane_seal,seg_defect	bleed
+13	2:3:14	seg_defect	U	U0		GM2	human	整页		body	令	纎	lane_seal,seg_defect	bleed
+13	2:3:19	seg_defect	U	U0		GM2	human	整页		body	一	一	seg_defect	bleed
+13	2:4:2	seg_defect	U	U0		GM2	human	整页		body		豳	occluded	clipped
+13	2:4:5	seg_defect	U	U0		GM2	human	整页		body	夀	夀	margin,seg_defect,unsure,上下文,不足,库	bleed
+13	2:5:2	seg_defect	U	U0		GM2	human	整页		body		雞	occluded,seg_defect	bleed
+13	2:5:3	seg_defect	U	U0		GM2	human	整页		body		信	occluded	merged
+13	2:5:5	seg_defect	U	U0		GM2	human	整页		body		契	occluded,seg_defect	bleed
+13	2:5:6	seg_defect	U	U0		GM2	human	整页		body		心	occluded	clipped
+13	2:6:1	seg_defect	U	U0		GM2	human	整页		body	綂	叔	lane_seal,seg_defect	bleed
+13	2:7:1	seg_defect	U	U0		GM2	human	整页		body		猶	occluded,seg_defect	bleed
+13	2:7:3	seg_defect	U	U0		GM2	human	整页		body		牛	occluded	merged
+13	2:7:5	seg_defect	U	U0		GM2	human	整页		body		世	occluded	merged
+13	2:7:17	seg_defect	U	U0		GM2	human	整页		body	註	註	margin,seg_defect,unsure,上下文,不足,库	bleed
+13	2:7:18	seg_col_unaligned	U	U0		GM2	human	整页		body	鍾	鍾	margin,unsure,上下文,不足,库	13:2:7
+13	2:7:9a	seg_defect	U	U0		GM2	human	整页		body	一	示	lane_seal,seg_defect	bleed
+13	2:7:10b	seg_defect	U	U0		GM2	human	整页		body	之	巡	lane_seal,seg_defect	bleed
+13	2:7:14a	lib_sparse_dissent	U	U0		GM2	human	整页		body	一	曰	context_vs_ref,near_form,replace_align,库里没有这个字	一>曰
+14	2:1:1	seg_defect	U	U0		GM2	human	整页		body	讒	讒	margin,seg_defect,unsure,上下文,不足,库	bleed
+14	2:1:2	seg_defect	U	U0		GM2	human	整页		body	星	星	ctx_garble_shape,seg_defect,unsure,库	bleed
+14	2:1:4	seg_defect	U	U0		GM2	human	整页		body	賊	賊	ctx_garble_shape,库里没有这个字	clipped
+14	2:1:5	seg_defect	U	U0		GM2	human	整页		body	鼻	鼻	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+14	2:1:6	seg_defect	U	U0		GM2	human	整页		body	鳳	鳳	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+14	2:2:2	seg_defect	U	U0		GM2	human	整页		body	泗	泗	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+14	2:2:3	seg_defect	U	U0		GM2	human	整页		body	冀	冀	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+14	2:2:4	seg_defect	U	U0		GM2	human	整页		body	𬃷	𬃷	margin,seg_defect,unsure,上下文,不足,库	bleed
+14	2:2:5	garble_gate	U	U0		GM2	human	整页		body	韋	韋	ctx_garble_shape,库里没有这个字	
+14	2:2:7	lib_sparse_dissent	U	U0		GM2	human	整页		body	親	親	ctx_garble_shape,库里没有这个字	十>親
+14	2:2:8	seg_defect	U	U0		GM2	human	整页		body	長	長	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+14	2:3:2	ref_gap	U	U0		GM2	human	整页		body	滹	滹	ctx_garble_shape,库里没有这个字	
+14	2:3:6	seg_defect	U	U0		GM2	human	整页		body	令	令	seg_defect	bleed
+14	2:3:7	ref_gap	U	U0		GM2	human	整页		body	畔	畔	ctx_garble_shape,库里没有这个字	
+14	2:3:8	ref_gap	U	U0		GM2	human	整页		body	臺	臺	ctx_garble_shape,unsure,库	
+14	2:3:9	ref_gap	U	U0		GM2	human	整页		body	盟	盟	margin,unsure,上下文,不足,库	
+14	2:5:2	ref_gap	U	U0		GM2	human	整页		body	頫	頫	ctx_garble_shape,库里没有这个字	
+14	2:5:6	seg_defect	U	U0		GM2	human	整页		body	璽	璽	ctx_garble_shape,seg_defect,unsure,库	bleed
+15	2:1:1	seg_defect	U	U0		GM2	human	整页		body	發	發	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:1:2	seg_defect	U	U0		GM2	human	整页		body	豐	豐	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:1:3	seg_defect	U	U0		GM2	human	整页		body	書	書	seg_defect	bleed
+15	2:1:4	seg_defect	U	U0		GM2	human	整页		body	月	月	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+15	2:1:5	seg_col_unaligned	U	U0		GM2	human	整页		body	隠	隠	ctx_garble_shape,库里没有这个字	15:2:1
+15	2:1:6	seg_defect	U	U0		GM2	human	整页		body	賛	賛	context_tall_cell,seg_defect,库里没有这个字	bleed
+15	2:2:2	seg_defect	U	U0		GM2	human	整页		body	不	不	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+15	2:2:3	seg_defect	U	U0		GM2	human	整页		body	鑿	鑿	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:2:4	seg_defect	U	U0		GM2	human	整页		body	曩	曩	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:2:7	seg_col_unaligned	U	U0		GM2	human	整页		body	責	責	ctx_garble_shape,库里没有这个字	15:2:2
+15	2:2:8	seg_defect	U	U0		GM2	human	整页		body	州	州	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+15	2:2:9	seg_defect	U	U0		GM2	human	整页		body	長	長	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+15	2:3:3	ref_gap	U	U0		GM2	human	整页		body	將	將	ctx_garble_shape,库里没有这个字	
+15	2:3:4	seg_defect	U	U0		GM2	human	整页		body	薨	薨	context_blank_cell,库里没有这个字	clipped
+15	2:3:8	seg_defect	U	U0		GM2	human	整页		body	令	發	context_vs_ref,replace_align,seg_defect,库里没有这个字	bleed
+15	2:5:2	seg_defect	U	U0		GM2	human	整页		body	倉	倉	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:5:3	seg_defect	U	U0		GM2	human	整页		body	慧	慧	margin,seg_defect,unsure,上下文,不足,库	bleed
+15	2:5:6	ref_gap	U	U0		GM2	human	整页		body	盡	盡	ctx_garble_shape,库里没有这个字	
+16	2:1:1	occluded_with_ref	U	U0		GM2	human	整页		body	欽	欽	occluded	
+16	2:1:2	occluded_with_ref	U	U0		GM2	human	整页		body	定	疑	occluded	
+16	2:1:3	seg_defect	U	U0		GM2	human	整页		body	四	泗	occluded,seg_defect	bleed
+16	2:1:4	occluded_with_ref	U	U0		GM2	human	整页		body	庫	疆	occluded	
+16	2:1:5	occluded_with_ref	U	U0		GM2	human	整页		body	全	隆	occluded	
+16	2:1:6	occluded_with_ref	U	U0		GM2	human	整页		body	書	牆	occluded	
+16	2:3:12	seg_defect	U	U0		GM2	human	整页		body	令	繚	lane_seal,seg_defect	bleed
+16	2:4:2	seg_defect	U	U0		GM2	human	整页		body	唐	唐	lane_seal,seg_defect	bleed
+16	2:4:3	seg_defect	U	U0		GM2	human	整页		body	正	呈	lane_seal,seg_defect	bleed
+16	2:4:5	occluded_no_ref	U	U0		GM2	human	整页		body		犬	occluded	
+16	2:4:6	seg_defect	U	U0		GM2	human	整页		body	未	未	margin,near_form,seg_defect,unsure,上下文,不足,库	bleed
+16	2:4:7	seg_defect	U	U0		GM2	human	整页		body	儼	儼	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+16	2:4:8	seg_defect	U	U0		GM2	human	整页		body	撃	撃	margin,seg_defect,unsure,上下文,不足,库	bleed
+16	2:4:9	seg_defect	U	U0		GM2	human	整页		body		晏	occluded,seg_defect	bleed
+16	2:4:11	occluded_no_ref	U	U0		GM2	human	整页		body		浪	occluded	
+16	2:4:12	seg_defect	U	U0		GM2	human	整页		body		臧	occluded	merged
+16	2:4:13	seg_defect	U	U0		GM2	human	整页		body	鬚	鬚	margin,seg_defect,unsure,上下文,不足,库	bleed
+16	2:7:1	occluded_with_ref	U	U0		GM2	human	整页		body	明	驃	occluded	
+17	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	繖	occluded	
+17	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	驪	occluded	
+17	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	聰	occluded	
+17	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	辨	occluded	
+17	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	隆	occluded	
+17	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	檮	occluded	
+17	2:4:2	seg_defect	U	U0		GM2	human	整列		body		䳄	occluded	bleed
+17	2:4:4	seg_defect	U	U0		GM2	human	整列		body		晋	occluded,seg_defect	bleed
+17	2:4:5	seg_defect	U	U0		GM2	human	整列		body	焚	焚	margin,seg_defect,unsure,上下文,不足,库	bleed
+17	2:4:9	ref_ocr_diff	U	U0		GM2	human	整列		body	書	老	margin,replace_align,unsure,上下文,不足,库	書>老
+17	2:4:10	seg_defect	U	U0		GM2	human	整列		body	少	夢	lane_seal,seg_defect	bleed
+18	2:1:1	occluded_with_ref	U	U0		GM2	human	整页		body	欽	欽	occluded	
+18	2:1:2	seg_defect	U	U0		GM2	human	整页		body	定	定	occluded	merged
+18	2:1:3	occluded_with_ref	U	U0		GM2	human	整页		body	四	泗	occluded	
+18	2:1:4	seg_defect	U	U0		GM2	human	整页		body	庫	庫	occluded	merged
+18	2:1:5	occluded_with_ref	U	U0		GM2	human	整页		body	全	全	occluded	
+18	2:1:6	occluded_with_ref	U	U0		GM2	human	整页		body	書	壽	occluded	
+18	2:4:5	seg_defect	U	U0		GM2	human	整页		body	大	夭	lane_witness3,seg_defect	bleed
+18	2:4:10	occluded_with_ref	U	U0		GM2	human	整页		body	少	少	lane_seal,seg_defect	
+18	2:5:3	seg_defect	U	U0		GM2	human	整页		body	土	土	margin,seg_defect,unsure,上下文,不足,库	bleed
+18	2:5:4	seg_defect	U	U0		GM2	human	整页		body	心	心	seg_defect	bleed
+18	2:6:7	seg_col_unaligned	U	U0		GM2	human	整页		body	吉	吉	margin,unsure,上下文,不足,库	18:2:6
+18	2:6:8	lib_sparse_dissent	U	U0		GM2	human	整页		body	二	二	coord_conflict,margin,ref_lib_coord_dissent,unsure,上下文,不足,库	二>二
+18	2:6:10	occluded_no_ref	U	U0		GM2	human	整页		body		貌	occluded	
+18	2:6:11	seg_defect	U	U0		GM2	human	整页		body		長	occluded	merged
+18	2:6:12	hard_pair	U	U0		GM2	human	整页		body	曰	白	occluded	曰/白
+18	2:6:13	seg_col_unaligned	U	U0		GM2	human	整页		body	士	士	margin,unsure,上下文,不足,库	18:2:6
+18	2:6:14	seg_defect	U	U0		GM2	human	整页		body	吕	吕	margin,unsure,上下文,不足,库	clipped
+18	2:6:15	seg_defect	U	U0		GM2	human	整页		body	一	一	margin,unsure,上下文,不足,库	clipped
+18	2:7:11	occluded_with_ref	U	U0		GM2	human	整页		body	明	朋	occluded	
+18	2:8:1a	seg_defect	U	U0		GM2	human	整页		body	作	釋	lane_seal,seg_defect	bleed
+18	2:8:14a	ref_final_diff	U	U0		GM2	human	整页		body	又	又	margin,near_form,unsure,上下文,不足,库	乂>又
+19	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	歎	occluded	
+19	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	定	occluded	
+19	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	四	occluded	
+19	2:1:4	seg_defect	U	U0		GM2	human	整列		body	庫	庫	occluded	merged
+19	2:1:5	seg_defect	U	U0		GM2	human	整列		body	全	全	occluded	merged
+19	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	書	occluded	
+19	2:4:2	seg_defect	U	U0		GM2	human	整列		body	唐	庫	seg_defect	bleed
+19	2:4:3	garble_gate	U	U0		GM2	human	整列		body	一	一	ctx_garble_shape,unsure,库	
+19	2:4:4	seg_defect	U	U0		GM2	human	整列		body	莘	莘	margin,seg_defect,unsure,上下文,不足,库	bleed
+19	2:4:5	seg_defect	U	U0		GM2	human	整列		body	擊	擊	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+19	2:4:10	lib_sparse_dissent	U	U0		GM2	human	整列		body	少	少	seg_defect	少>少
+20	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	欽	occluded	
+20	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	嫁	occluded	
+20	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	四	occluded	
+20	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	庫	occluded	
+20	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	全	occluded	
+20	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	書	occluded	
+20	2:3:12	seg_defect	U	U0		GM2	human	零散		body	史	覺	lane_seal,seg_defect	bleed
+20	2:4:5	seg_defect	U	U0		GM2	human	整列		body	大	犬	lane_witness3,seg_defect	bleed
+20	2:4:10	ref_gap	U	U0		GM2	human	整列		body	省	省	margin,unsure,上下文,不足,库	
+20	2:4:11	seg_defect	U	U0		GM2	human	整列		body		覆	occluded,seg_defect	bleed
+20	2:4:12	seg_defect	U	U0		GM2	human	整列		body		邾	occluded	merged
+20	2:4:18	lib_sparse_dissent	U	U0		GM2	human	整列		body	師	鹽	margin,replace_align,unsure,上下文,不足,库	師>鹽
+20	2:4:19	seg_defect	U	U0		GM2	human	整列		body	古	吕	margin,replace_align,seg_defect,unsure,上下文,不足,库	bleed
+20	2:4:20	lib_sparse_dissent	U	U0		GM2	human	整列		body	注	八	context_vs_ref,replace_align,unsure,库	注>八
+21	2:1:1	seg_defect	U	U0		GM2	human	整页		body	欽	證	occluded,seg_defect	bleed
+21	2:1:2	seg_defect	U	U0		GM2	human	整页		body	定	瘳	occluded,seg_defect	bleed
+21	2:1:3	occluded_with_ref	U	U0		GM2	human	整页		body	四	疆	occluded	
+21	2:1:4	occluded_with_ref	U	U0		GM2	human	整页		body	庫	拜	occluded	
+21	2:1:5	occluded_with_ref	U	U0		GM2	human	整页		body	全	全	occluded	
+21	2:1:6	occluded_with_ref	U	U0		GM2	human	整页		body	書	竊	occluded	
+21	2:2:10	seg_defect	U	U0		GM2	human	整页		body	下	購	lane_seal,seg_defect	bleed
+21	2:3:12	seg_defect	U	U0		GM2	human	整页		body	令	繼	lane_seal,seg_defect	bleed
+21	2:4:4	seg_defect	U	U0		GM2	human	整页		body	臺	臺	margin,seg_defect,unsure,上下文,不足,库	bleed
+21	2:4:5	seg_defect	U	U0		GM2	human	整页		body	焚	焚	margin,seg_defect,unsure,上下文,不足,库	bleed
+21	2:4:10	seg_defect	U	U0		GM2	human	整页		body		藍	occluded	merged
+21	2:4:12	seg_defect	U	U0		GM2	human	整页		body		邢	occluded	merged
+21	2:4:13	seg_defect	U	U0		GM2	human	整页		body		寢	occluded	merged
+21	2:5:5	near_form_guard	U	U0		GM2	human	整页		body	八	弟	near_form,unsure,库,护栏	八/弟
+21	2:8:1a	seg_defect	U	U0		GM2	human	整页		body	氐	幾	lane_seal,seg_defect	bleed
+22	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	繖	occluded	
+22	2:1:2	seg_defect	U	U0		GM2	human	整列		body	定	懐	occluded,seg_defect	bleed
+22	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	禱	occluded	
+22	2:1:4	seg_defect	U	U0		GM2	human	整列		body	庫	韓	occluded	merged
+22	2:1:5	seg_defect	U	U0		GM2	human	整列		body	全	隆	occluded	merged
+22	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	檮	occluded	
+22	2:4:5	seg_defect	U	U0		GM2	human	零散		body	蒼	蒼	margin,seg_defect,unsure,上下文,不足,库	bleed
+22	2:4:6	seg_defect	U	U0		GM2	human	零散		body	行	符	seg_defect	bleed
+23	2:1:1	seg_col_unaligned	U	U0		GM2	human	整页		body	鑿	鑿	margin,unsure,上下文,不足,库	23:2:1
+23	2:1:2	seg_col_unaligned	U	U0		GM2	human	整页		body	䑕	䑕	margin,unsure,上下文,不足,库	23:2:1
+23	2:1:3	seg_defect	U	U0		GM2	human	整页		body	書	書	seg_defect	bleed
+23	2:1:4	seg_defect	U	U0		GM2	human	整页		body	林	林	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+23	2:1:5	seg_defect	U	U0		GM2	human	整页		body	麟	麟	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+23	2:1:6	seg_defect	U	U0		GM2	human	整页		body	月	月	context_tall_cell,seg_defect,库里没有这个字	bleed
+23	2:2:3	ref_gap	U	U0		GM2	human	整页		body	繫	繫	ctx_garble_shape,库里没有这个字	
+23	2:2:4	ref_gap	U	U0		GM2	human	整页		body	蚤	蚤	ctx_garble_shape,库里没有这个字	
+23	2:2:7	ref_gap	U	U0		GM2	human	整页		body	謝	謝	context_blank_cell,库里没有这个字	
+23	2:2:8	ref_gap	U	U0		GM2	human	整页		body	繼	繼	ctx_garble_shape,库里没有这个字	
+23	2:8:8b	garble_gate	U	U0		GM2	human	整页		body	忘	忘	ctx_garble_shape,unsure,库	
+23	2:8:9b	lib_sparse_dissent	U	U0		GM2	human	整页		body	騑	騑	margin,unsure,上下文,不足,库	屬>騑
+23	2:8:11a	garble_gate	U	U0		GM2	human	整页		body	施	施	ctx_garble_shape,unsure,库	
+23	2:8:12a	lib_sparse_dissent	U	U0		GM2	human	整页		body	戀	戀	ctx_garble_shape,库里没有这个字	理>戀
+23	2:8:21b	lib_sparse_dissent	U	U0		GM2	human	整页		body	占	占	margin,unsure,上下文,不足,库	古>占
+24	2:1:1	seg_defect	U	U0		GM2	human	整页		body	橐	橐	margin,seg_defect,unsure,上下文,不足,库	bleed
+24	2:1:2	seg_defect	U	U0		GM2	human	整页		body	疆	疆	margin,seg_defect,unsure,上下文,不足,库	bleed
+24	2:1:3	seg_defect	U	U0		GM2	human	整页		body	讐	讐	ctx_garble_shape,seg_defect,unsure,库	bleed
+24	2:1:4	seg_defect	U	U0		GM2	human	整页		body	月	月	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+24	2:1:5	seg_defect	U	U0		GM2	human	整页		body	目	目	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+24	2:1:6	seg_defect	U	U0		GM2	human	整页		body	盟	盟	ctx_garble_shape,seg_defect,unsure,库	bleed
+24	2:2:3	seg_defect	U	U0		GM2	human	整页		body	鑿	鑿	ctx_garble_shape,seg_defect,unsure,库	bleed
+24	2:2:4	ref_gap	U	U0		GM2	human	整页		body	蠡	蠡	ctx_garble_shape,库里没有这个字	
+24	2:2:5	seg_defect	U	U0		GM2	human	整页		body	十	十	seg_defect	bleed
+24	2:2:7	seg_defect	U	U0		GM2	human	整页		body	臘	臘	context_blank_cell,seg_defect,库里没有这个字	bleed
+24	2:2:8	seg_defect	U	U0		GM2	human	整页		body	纎	纎	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+24	2:4:9	ref_final_diff	U	U0		GM2	human	整页		body	士	士	margin,unsure,上下文,不足,库	書>士
+24	2:4:10	seg_defect	U	U0		GM2	human	整页		body	曰	曰	margin,near_form,seg_defect,unsure,上下文,不足,库	bleed
+24	2:4:12	ref_gap	U	U0		GM2	human	整页		body	卧	卧	margin,unsure,上下文,不足,库	
+24	2:4:13	seg_defect	U	U0		GM2	human	整页		body	纛	纛	margin,seg_defect,unsure,上下文,不足,库	bleed
+24	2:4:14	seg_defect	U	U0		GM2	human	整页		body	纛	纛	ctx_garble_shape,seg_defect,unsure,库	bleed
+24	2:8:1a	ref_ocr_diff	U	U0		GM2	human	整页		body	也	陋	margin,replace_align,unsure,上下文,不足,库	也>陋
+24	2:8:2a	lib_sparse_dissent	U	U0		GM2	human	整页		body	凡	𣏌	margin,replace_align,unsure,上下文,不足,库	凡>𣏌
+24	2:8:4a	lib_sparse_dissent	U	U0		GM2	human	整页		body	亡	軰	context_vs_ref,replace_align,unsure,库	亡>軰
+24	2:8:5a	lib_sparse_dissent	U	U0		GM2	human	整页		body	命	論	margin,near_form,replace_align,unsure,上下文,不足,库	命>論
+24	2:8:8a	lib_sparse_dissent	U	U0		GM2	human	整页		body	其	涕	context_vs_ref,replace_align,unsure,库	其>涕
+24	2:8:11a	lib_sparse_dissent	U	U0		GM2	human	整页		body	而	圃	context_vs_ref,replace_align,unsure,库	而>圃
+24	2:8:12a	lib_sparse_dissent	U	U0		GM2	human	整页		body	逃	繼	margin,near_form,replace_align,unsure,上下文,不足,库	逃>繼
+25	2:1:1	seg_defect	U	U0		GM2	human	整列		body	醫	醫	ctx_garble_shape,seg_defect,unsure,库	bleed
+25	2:1:2	seg_defect	U	U0		GM2	human	整列		body	冀	冀	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+25	2:1:3	seg_defect	U	U0		GM2	human	整列		body	夀	夀	margin,near_form,seg_defect,unsure,上下文,不足,库	bleed
+25	2:1:4	seg_defect	U	U0		GM2	human	整列		body	沇	沇	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+25	2:1:5	seg_defect	U	U0		GM2	human	整列		body	臘	臘	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+25	2:1:6	seg_defect	U	U0		GM2	human	整列		body	婦	婦	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+25	2:2:3	seg_defect	U	U0		GM2	human	零散		body	奮	奮	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+25	2:2:4	seg_defect	U	U0		GM2	human	零散		body	喜	喜	margin,seg_defect,unsure,上下文,不足,库	bleed
+25	2:2:7	ref_gap	U	U0		GM2	human	零散		body	將	將	context_blank_cell,库里没有这个字	
+25	2:2:8	seg_defect	U	U0		GM2	human	零散		body	懿	懿	context_blank_cell,seg_defect,库里没有这个字	bleed
+27	2:1:1	lib_sparse_dissent	U	U0		GM2	human	整页		body	襲	襲	margin,unsure,上下文,不足,库	欽>襲
+27	2:1:2	seg_defect	U	U0		GM2	human	整页		body	臮	臮	margin,seg_defect,unsure,上下文,不足,库	bleed
+27	2:1:3	seg_defect	U	U0		GM2	human	整页		body	夀	夀	margin,seg_defect,unsure,上下文,不足,库	bleed
+27	2:1:4	lib_sparse_dissent	U	U0		GM2	human	整页		body	阜	阜	context_tall_cell,库里没有这个字	庫>阜
+27	2:1:5	lib_sparse_dissent	U	U0		GM2	human	整页		body	鼻	鼻	context_tall_cell,库里没有这个字	全>鼻
+27	2:1:6	seg_defect	U	U0		GM2	human	整页		body	魯	魯	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+27	2:2:2	seg_defect	U	U0		GM2	human	整页		body	驪	驪	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+27	2:2:3	seg_defect	U	U0		GM2	human	整页		body	嚳	嚳	ctx_garble_shape,seg_defect,unsure,库	bleed
+27	2:2:4	seg_defect	U	U0		GM2	human	整页		body	當	當	group_flow_abstain,margin,seg_defect,unsure,上下文,不足,库	bleed
+27	2:2:5	seg_defect	U	U0		GM2	human	整页		body	胥	胥	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+27	2:2:6	lib_sparse_dissent	U	U0		GM2	human	整页		body	耳	耳	ctx_garble_shape,库里没有这个字	四>耳
+27	2:2:7	lib_sparse_dissent	U	U0		GM2	human	整页		body	猾	猾	ctx_garble_shape,库里没有这个字	十>猾
+27	2:2:8	seg_defect	U	U0		GM2	human	整页		body	懸	懸	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+27	2:3:4	seg_defect	U	U0		GM2	human	整页		body	曰	曰	context_blank_cell,near_form,seg_defect,库里没有这个字	bleed
+27	2:3:7	seg_col_unaligned	U	U0		GM2	human	整页		body	鐵	鐵	ctx_garble_shape,库里没有这个字	27:2:3
+27	2:3:8	seg_col_unaligned	U	U0		GM2	human	整页		body	鬚	鬚	ctx_garble_shape,库里没有这个字	27:2:3
+27	2:3:9	seg_defect	U	U0		GM2	human	整页		body	裴	裴	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+27	2:3:10	seg_col_unaligned	U	U0		GM2	human	整页		body	蠱	蠱	margin,unsure,上下文,不足,库	27:2:3
+27	2:3:11	seg_col_unaligned	U	U0		GM2	human	整页		body	縣	縣	margin,unsure,上下文,不足,库	27:2:3
+27	2:4:2	seg_col_unaligned	U	U0		GM2	human	整页		body	婦	婦	context_blank_cell,库里没有这个字	27:2:4
+27	2:4:6	seg_defect	U	U0		GM2	human	整页		body	堯	堯	margin,seg_defect,unsure,上下文,不足,库	bleed
+27	2:4:13a	seg_col_unaligned	U	U0		GM2	human	整页		body	覆	覆	margin,unsure,上下文,不足,库	27:2:4
+27	2:4:13b	seg_defect	U	U0		GM2	human	整页		body	牙	牙	margin,seg_defect,unsure,上下文,不足,库	bleed
+27	2:4:14a	seg_col_unaligned	U	U0		GM2	human	整页		body	索	索	margin,unsure,上下文,不足,库	27:2:4
+27	2:4:14b	seg_col_unaligned	U	U0		GM2	human	整页		body	集	集	margin,unsure,上下文,不足,库	27:2:4
+27	2:4:16	seg_col_unaligned	U	U0		GM2	human	整页		body	朢	朢	margin,unsure,上下文,不足,库	27:2:4
+27	2:4:18	seg_col_unaligned	U	U0		GM2	human	整页		body	嬰	嬰	margin,unsure,上下文,不足,库	27:2:4
+27	2:5:2	symbol_cell	U	U0		GM2	human	整页		body	日	日	context_blank_cell,near_form,库里没有这个字	日
+27	2:5:5	seg_defect	U	U0		GM2	human	整页		body	費	費	ctx_garble_shape,seg_defect,unsure,库	bleed
+27	2:5:12	lib_sparse_dissent	U	U0		GM2	human	整页		body	一	覆	context_vs_ref,replace_align,库里没有这个字	一>覆
+28	2:1:1	occluded_with_ref	U	U0		GM2	human	整页		body	欽	鯫	occluded	
+28	2:1:2	occluded_with_ref	U	U0		GM2	human	整页		body	定	褒	occluded	
+28	2:1:3	seg_defect	U	U0		GM2	human	整页		body	四	泗	occluded,seg_defect	bleed
+28	2:1:4	occluded_with_ref	U	U0		GM2	human	整页		body	庫	渾	occluded	
+28	2:1:5	seg_defect	U	U0		GM2	human	整页		body	全	證	occluded	merged
+28	2:1:6	seg_defect	U	U0		GM2	human	整页		body	書	隆	occluded,seg_defect	bleed
+28	2:2:8	seg_defect	U	U0		GM2	human	整页		body	四	寶	lane_seal,seg_defect	bleed
+28	2:3:9	seg_defect	U	U0		GM2	human	整页		body	爵	爵	ctx_garble_shape,seg_defect,unsure,库	bleed
+28	2:3:12	lib_sparse_dissent	U	U0		GM2	human	整页		body	姒	姒	ctx_garble_shape,库里没有这个字	令>姒
+28	2:4:2	seg_defect	U	U0		GM2	human	整页		body		庫	occluded,seg_defect	bleed
+28	2:4:3	seg_defect	U	U0		GM2	human	整页		body	細	細	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+28	2:4:6	seg_defect	U	U0		GM2	human	整页		body	大	是	lane_seal,seg_defect	bleed
+28	2:4:12	lib_sparse_dissent	U	U0		GM2	human	整页		body	監	藍	margin,replace_align,unsure,上下文,不足,库	監>藍
+28	2:4:14	occluded_no_ref	U	U0		GM2	human	整页		body		發	occluded	
+28	2:4:15	seg_defect	U	U0		GM2	human	整页		body	簡	簡	margin,seg_defect,unsure,上下文,不足,库	bleed
+28	2:5:9	ref_ocr_diff	U	U0		GM2	human	整页		body	傳	傅	margin,replace_align,unsure,上下文,不足,库	傳>傅
+28	2:7:1	seg_defect	U	U0		GM2	human	整页		body	八	發	lane_seal,seg_defect	bleed
+29	2:1:1	seg_defect	U	U0		GM2	human	整页		body	欽	欽	occluded	merged
+29	2:1:2	occluded_with_ref	U	U0		GM2	human	整页		body	定	縦	occluded	
+29	2:1:3	occluded_with_ref	U	U0		GM2	human	整页		body	四	四	occluded	
+29	2:1:4	occluded_with_ref	U	U0		GM2	human	整页		body	庫	庫	occluded	
+29	2:1:5	occluded_with_ref	U	U0		GM2	human	整页		body	全	全	occluded	
+29	2:1:6	seg_defect	U	U0		GM2	human	整页		body	書	書	occluded	merged
+29	2:4:20	ref_gap	U	U0		GM2	human	整页		body	嚳	嚳	margin,unsure,上下文,不足,库	
+29	2:5:8	ref_ocr_diff	U	U0		GM2	human	整页		body	傳	傅	margin,replace_align,unsure,上下文,不足,库	傳>傅
+29	2:7:1	seg_defect	U	U0		GM2	human	整页		body		類	occluded	merged
+29	2:7:2	occluded_no_ref	U	U0		GM2	human	整页		body		鯀	occluded	
+29	2:7:8	seg_defect	U	U0		GM2	human	整页		body	年	澤	margin,replace_align,unsure,上下文,不足,库	merged
+29	2:7:10	seg_defect	U	U0		GM2	human	整页		body		彝	occluded,seg_defect	bleed
+29	2:7:11	seg_defect	U	U0		GM2	human	整页		body		子	occluded,seg_defect	bleed
+29	2:7:12	seg_defect	U	U0		GM2	human	整页		body		羅	occluded	merged
+29	2:7:13	seg_defect	U	U0		GM2	human	整页		body		姒	occluded	merged
+30	2:1:1	seg_defect	U	U0		GM2	human	整页		body	發	發	margin,seg_defect,unsure,上下文,不足,库	bleed
+30	2:1:2	seg_defect	U	U0		GM2	human	整页		body	䑕	䑕	margin,seg_defect,unsure,上下文,不足,库	bleed
+30	2:1:3	seg_defect	U	U0		GM2	human	整页		body	書	書	seg_defect	bleed
+30	2:1:4	seg_defect	U	U0		GM2	human	整页		body	寶	寶	context_tall_cell,库里没有这个字	clipped
+30	2:1:5	seg_col_unaligned	U	U0		GM2	human	整页		body	綝	綝	ctx_garble_shape,库里没有这个字	30:2:1
+30	2:1:6	seg_col_unaligned	U	U0		GM2	human	整页		body	盟	盟	ctx_garble_shape,库里没有这个字	30:2:1
+30	2:2:2	seg_defect	U	U0		GM2	human	整页		body	侍	侍	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+30	2:2:3	seg_defect	U	U0		GM2	human	整页		body	驥	驥	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+30	2:2:4	seg_defect	U	U0		GM2	human	整页		body	奮	奮	margin,seg_defect,unsure,上下文,不足,库	bleed
+30	2:2:5	seg_defect	U	U0		GM2	human	整页		body	究	究	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+30	2:2:6	lib_sparse_dissent	U	U0		GM2	human	整页		body	索	索	context_blank_cell,库里没有这个字	四>索
+30	2:2:7	lib_sparse_dissent	U	U0		GM2	human	整页		body	曰	曰	context_blank_cell,near_form,库里没有这个字	十>曰
+30	2:2:8	lib_sparse_dissent	U	U0		GM2	human	整页		body	蠻	蠻	ctx_garble_shape,库里没有这个字	九>蠻
+30	2:3:3	ref_gap	U	U0		GM2	human	整页		body	其	其	ctx_garble_shape,库里没有这个字	
+30	2:3:6	seg_defect	U	U0		GM2	human	整页		body	干	干	context_tall_cell,unsure,库	clipped
+30	2:3:10	ref_gap	U	U0		GM2	human	整页		body	麗	麗	ctx_garble_shape,库里没有这个字	
+30	2:5:4	seg_defect	U	U0		GM2	human	整页		body	鼂	橐	lane_witness3,seg_defect	bleed
+31	2:1:1	seg_defect	U	U0		GM2	human	整页		body	鑿	鑿	ctx_garble_shape,seg_defect,unsure,库	bleed
+31	2:1:2	seg_defect	U	U0		GM2	human	整页		body	慢	慢	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:1:3	seg_defect	U	U0		GM2	human	整页		body	畫	畫	ctx_garble_shape,seg_defect,unsure,库	bleed
+31	2:1:4	seg_defect	U	U0		GM2	human	整页		body	葛	葛	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:1:5	lib_sparse_dissent	U	U0		GM2	human	整页		body	斟	斟	ctx_garble_shape,库里没有这个字	全>斟
+31	2:1:6	seg_defect	U	U0		GM2	human	整页		body	月	月	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:2:2	seg_defect	U	U0		GM2	human	整页		body	纛	纛	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:2:3	seg_defect	U	U0		GM2	human	整页		body	稽	稽	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:2:4	seg_defect	U	U0		GM2	human	整页		body	體	體	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:2:5	seg_defect	U	U0		GM2	human	整页		body	誼	誼	margin,seg_defect,unsure,上下文,不足,库	bleed
+31	2:2:6	seg_defect	U	U0		GM2	human	整页		body	麟	麟	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:2:7	lib_sparse_dissent	U	U0		GM2	human	整页		body	將	將	ctx_garble_shape,库里没有这个字	十>將
+31	2:2:8	seg_defect	U	U0		GM2	human	整页		body	長	長	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:3:3	seg_defect	U	U0		GM2	human	整页		body	長	長	context_blank_cell,seg_defect,库里没有这个字	bleed
+31	2:3:4	lib_sparse_dissent	U	U0		GM2	human	整页		body	筲	筲	ctx_garble_shape,库里没有这个字	蘭>筲
+31	2:3:5	seg_defect	U	U0		GM2	human	整页		body	麟	麟	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:3:6	seg_defect	U	U0		GM2	human	整页		body	甚	甚	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:3:7	seg_defect	U	U0		GM2	human	整页		body	酈	酈	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+31	2:3:8	lib_sparse_dissent	U	U0		GM2	human	整页		body	長	長	ctx_garble_shape,库里没有这个字	班>長
+31	2:3:9	garble_gate	U	U0		GM2	human	整页		body	費	費	ctx_garble_shape,库里没有这个字	
+31	2:3:10	lib_sparse_dissent	U	U0		GM2	human	整页		body	麗	麗	ctx_garble_shape,库里没有这个字	撰>麗
+31	2:5:7	variant_pair	U	U0		GM2	human	整页		body	第	弟	context_vs_ref,replace_align,unsure,库	弟/第
+31	2:5:9	lib_sparse_dissent	U	U0		GM2	human	整页		body	十	干	ctx_guard_ref,unsure,库	十>十
+31	2:5:10	lib_sparse_dissent	U	U0		GM2	human	整页		body	輟	輟	ctx_garble_shape,库里没有这个字	一>輟
+31	2:6:2	seg_defect	U	U0		GM2	human	整页		body	申	申	ctx_garble_shape,unsure,库	merged
+31	2:6:3	seg_defect	U	U0		GM2	human	整页		body	穎	穎	margin,unsure,上下文,不足,库	merged
+31	2:6:19b	lib_sparse_dissent	U	U0		GM2	human	整页		body	六	大	context_vs_ref,near_form,replace_align,库里没有这个字	六>大
+31	2:6:20b	lib_sparse_dissent	U	U0		GM2	human	整页		body	國	同	margin,replace_align,unsure,上下文,不足,库	國>同
+31	2:7:8	variant_pair	U	U0		GM2	human	整页		body	渉	涉	margin,ref_lib_variant,replace_align,unsure,上下文,不足,库	涉/渉
+31	2:8:3a	variant_pair	U	U0		GM2	human	整页		body	歴	歷	margin,ref_lib_variant,replace_align,unsure,上下文,不足,库	歴/歷
+32	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	欽	occluded	
+32	2:1:2	occluded_with_ref	U	U0		GM2	human	整列		body	定	㨗	occluded	
+32	2:1:3	occluded_with_ref	U	U0		GM2	human	整列		body	四	泗	occluded	
+32	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	羅	occluded	
+32	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	怪	occluded	
+32	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	繣	occluded	
+32	2:4:3	seg_defect	U	U0		GM2	human	整列		body	正	正	lane_seal,seg_defect	bleed
+32	2:4:4	seg_defect	U	U0		GM2	human	整列		body		摯	occluded,seg_defect	bleed
+32	2:4:7	seg_defect	U	U0		GM2	human	整列		body		鑿	occluded,seg_defect	bleed
+32	2:4:8	seg_defect	U	U0		GM2	human	整列		body		墨	occluded,seg_defect	bleed
+32	2:4:9	seg_col_unaligned	U	U0		GM2	human	整列		body	盈	盈	margin,unsure,上下文,不足,库	32:2:4
+32	2:4:19	seg_defect	U	U0		GM2	human	整列		body	堪	堪	ctx_garble_shape,seg_defect,库里没有这个字	bleed
+32	2:4:20	seg_defect	U	U0		GM2	human	整列		body	二	二	ctx_garble_shape,unsure,库	clipped
+33	2:1:1	occluded_with_ref	U	U0		GM2	human	整列		body	欽	欽	occluded	
+33	2:1:2	seg_defect	U	U0		GM2	human	整列		body	定	徙	occluded	merged
+33	2:1:3	seg_defect	U	U0		GM2	human	整列		body	四	幽	occluded,seg_defect	bleed
+33	2:1:4	occluded_with_ref	U	U0		GM2	human	整列		body	庫	驕	occluded	
+33	2:1:5	occluded_with_ref	U	U0		GM2	human	整列		body	全	撥	occluded	
+33	2:1:6	occluded_with_ref	U	U0		GM2	human	整列		body	書	繡	occluded	
+33	2:4:2	seg_defect	U	U0		GM2	human	零散		body	唐	當	lane_seal,seg_defect	bleed
+33	2:4:3	seg_defect	U	U0		GM2	human	零散		body	正	篚	lane_seal,seg_defect	bleed
