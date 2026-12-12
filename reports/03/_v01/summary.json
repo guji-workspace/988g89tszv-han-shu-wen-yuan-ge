@@ -1,0 +1,37 @@
+{
+ "book": "03",
+ "n": 120,
+ "by_reason": {
+  "seg_defect": 22,
+  "lib_missing": 17,
+  "group_abstain": 16,
+  "ref_lacuna": 14,
+  "group_demoted": 10,
+  "hard_pair": 8,
+  "ref_gap": 8,
+  "variant_pair": 7,
+  "near_form_guard": 6,
+  "lib_sparse_dissent": 5,
+  "occluded_with_ref": 4,
+  "group_ref_dissent": 2,
+  "symbol_cell": 1
+ },
+ "algo": 10,
+ "algo_pages": {
+  "2": [
+   "03:2:1:4 seg_defect 庫",
+   "03:2:1:5 seg_defect 全",
+   "03:2:4:2 seg_defect 唐",
+   "03:2:4:3 seg_defect 正",
+   "03:2:4:10 seg_defect 少"
+  ],
+  "73": [
+   "03:73:1:1 seg_defect 七",
+   "03:73:2:2 seg_defect 年",
+   "03:73:3:1 seg_defect 出",
+   "03:73:4:1a seg_defect 即",
+   "03:73:4:1b seg_defect 祁"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}
