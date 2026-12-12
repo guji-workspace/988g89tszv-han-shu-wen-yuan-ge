@@ -1,0 +1,314 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+12:2:1:1	occluded_with_ref	Category.OCCLUSION	GM4		欽	欽	留人审
+12:2:1:2	occluded_with_ref	Category.OCCLUSION	GM4		定	定	留人审
+12:2:1:3	occluded_with_ref	Category.OCCLUSION	GM4		四	四	留人审
+12:2:1:4	seg_defect	Category.SEGMENTATION	CV2	merged	庫	庫	算法再处理
+12:2:1:5	seg_defect	Category.SEGMENTATION	CV2	merged	全	全	算法再处理
+12:2:1:6	occluded_with_ref	Category.OCCLUSION	GM4		書	書	留人审
+12:2:2:6	occluded_with_ref	Category.OCCLUSION	GM4		二	二	留人审
+12:2:3:12	seg_defect	Category.SEGMENTATION	CV2	bleed	令	令	算法再处理
+12:2:4:3	seg_defect	Category.SEGMENTATION	CV2	bleed			算法再处理
+12:2:4:4	seg_defect	Category.SEGMENTATION	CV2	bleed	奚		算法再处理
+12:2:4:5	seg_page_unaligned	Category.SEGMENTATION	CV2	12:2	作		算法再处理
+12:2:4:6	seg_page_unaligned	Category.SEGMENTATION	CV2	12:2	稍		算法再处理
+12:2:4:8	seg_defect	Category.SEGMENTATION	CV2	bleed			算法再处理
+12:2:4:9	occluded_no_ref	Category.OCCLUSION	GM4				留人审
+12:2:4:10	occluded_no_ref	Category.OCCLUSION	GM4				留人审
+12:2:4:11	seg_defect	Category.SEGMENTATION	CV2	merged			算法再处理
+12:2:4:12	seg_defect	Category.SEGMENTATION	CV2	merged			算法再处理
+12:2:4:19	seg_page_unaligned	Category.SEGMENTATION	CV2	12:2	斥		算法再处理
+12:2:6:9b	hard_pair	Category.HARD_PAIR	CV4	曰/白	曰	曰	留人审
+12:2:7:11b	seg_defect	Category.SEGMENTATION	CV2	bleed	也	也	算法再处理
+12:2:8:1	seg_defect	Category.SEGMENTATION	CV2	bleed	民	民	算法再处理
+12:4:2:1	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	考		算法再处理
+12:4:3:1	seg_defect	Category.SEGMENTATION	CV2	merged	二	一	算法再处理
+12:4:5:1	seg_defect	Category.SEGMENTATION	CV2	bleed	西		算法再处理
+12:4:5:2	seg_defect	Category.SEGMENTATION	CV2	bleed	干		算法再处理
+12:4:6:6a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	干		算法再处理
+12:4:6:7a	seg_defect	Category.SEGMENTATION	CV2	bleed	烏		算法再处理
+12:4:6:7b	seg_defect	Category.SEGMENTATION	CV2	bleed	善		算法再处理
+12:4:6:8a	seg_defect	Category.SEGMENTATION	CV2	clipped	笋		算法再处理
+12:4:6:8b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	也		算法再处理
+12:4:6:9a	seg_defect	Category.SEGMENTATION	CV2	bleed	斤		算法再处理
+12:4:6:9b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	戸		算法再处理
+12:4:6:10a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	父		算法再处理
+12:4:6:10b	seg_defect	Category.SEGMENTATION	CV2	bleed	歩		算法再处理
+12:4:6:11a	seg_defect	Category.SEGMENTATION	CV2	bleed	乍		算法再处理
+12:4:6:11b	seg_defect	Category.SEGMENTATION	CV2	bleed	寧		算法再处理
+12:4:6:12a	seg_defect	Category.SEGMENTATION	CV2	bleed	丈		算法再处理
+12:4:6:12b	seg_defect	Category.SEGMENTATION	CV2	bleed	嬰		算法再处理
+12:4:6:13a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	事>事	事	事	留人审
+12:4:6:13b	seg_defect	Category.SEGMENTATION	CV2	bleed	百		算法再处理
+12:4:6:14a	seg_defect	Category.SEGMENTATION	CV2	bleed	勿		算法再处理
+12:4:6:14b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	牙		算法再处理
+12:4:6:15a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	頊		算法再处理
+12:4:6:15b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	州		算法再处理
+12:4:7:16a	seg_defect	Category.SEGMENTATION	CV2	bleed	又		算法再处理
+12:4:7:16b	seg_defect	Category.SEGMENTATION	CV2	bleed	才		算法再处理
+12:4:7:17b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	走		算法再处理
+12:4:7:18a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	今		算法再处理
+12:4:7:18b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	方		算法再处理
+12:4:7:19a	seg_defect	Category.SEGMENTATION	CV2	bleed	㫖		算法再处理
+12:4:7:19b	seg_defect	Category.SEGMENTATION	CV2	bleed	青		算法再处理
+12:4:7:20a	seg_defect	Category.SEGMENTATION	CV2	bleed	童		算法再处理
+12:4:7:20b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	董		算法再处理
+12:4:7:1	ref_ocr_diff	Category.MISMATCH	CV4	曰>白	白	曰	留人审
+12:4:7:6	seg_defect	Category.SEGMENTATION	CV2	merged	綱		算法再处理
+12:4:7:7	seg_defect	Category.SEGMENTATION	CV2	merged	尉		算法再处理
+12:4:7:8	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	加		算法再处理
+12:4:7:9	seg_defect	Category.SEGMENTATION	CV2	merged	往		算法再处理
+12:4:7:10	seg_defect	Category.SEGMENTATION	CV2	merged	斟		算法再处理
+12:4:7:11	seg_defect	Category.SEGMENTATION	CV2	merged	妃		算法再处理
+12:4:8:1a	seg_defect	Category.SEGMENTATION	CV2	bleed	丈		算法再处理
+12:4:8:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	晏		算法再处理
+12:4:8:2a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	台		算法再处理
+12:4:8:2b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	古		算法再处理
+12:4:8:3a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	今		算法再处理
+12:4:8:3b	seg_defect	Category.SEGMENTATION	CV2	clipped	更		算法再处理
+12:4:8:4b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:4	冒		算法再处理
+12:4:8:5a	seg_defect	Category.SEGMENTATION	CV2	bleed	白		算法再处理
+12:4:8:12	seg_defect	Category.SEGMENTATION	CV2	merged	鮮		算法再处理
+12:4:8:13	seg_defect	Category.SEGMENTATION	CV2	merged	妹		算法再处理
+12:4:8:14	seg_defect	Category.SEGMENTATION	CV2	merged	駟		算法再处理
+12:4:8:15	seg_defect	Category.SEGMENTATION	CV2	merged	驗		算法再处理
+12:4:8:16	seg_defect	Category.SEGMENTATION	CV2	merged	䧺		算法再处理
+12:4:8:17	seg_defect	Category.SEGMENTATION	CV2	merged	斯		算法再处理
+12:4:8:18	seg_defect	Category.SEGMENTATION	CV2	merged	註		算法再处理
+12:4:8:19	seg_defect	Category.SEGMENTATION	CV2	merged	畔		算法再处理
+12:4:8:20	seg_defect	Category.SEGMENTATION	CV2	merged	紕		算法再处理
+12:4:8:21	seg_defect	Category.SEGMENTATION	CV2	merged	廿		算法再处理
+12:6:1:14a	ref_ocr_diff	Category.MISMATCH	CV4	曰>四	四	曰	留人审
+12:6:1:16b	ref_ocr_diff	Category.MISMATCH	CV4	曰>四	四	曰	留人审
+12:6:1:2	seg_defect	Category.SEGMENTATION	CV2	merged	却	矩	算法再处理
+12:6:1:19	seg_defect	Category.SEGMENTATION	CV2	merged	據	探	算法再处理
+12:6:1:20	seg_defect	Category.SEGMENTATION	CV2	merged	祿	賾	算法再处理
+12:6:2:1	variant_pair	Category.VARIANT	CV4	隐/隠	隐	隠	留人审
+12:7:3:3b	ref_gap	Category.REFERENCE	CV4		弧		留人审
+12:7:3:5a	ref_final_diff	Category.MISMATCH	CV4	曰>田	田	曰	留人审
+12:7:3:6a	ref_gap	Category.REFERENCE	CV4		馳		留人审
+12:7:3:6b	lib_missing	Category.GLYPH_LIB	CV4	簧	黃	簧	留人审
+12:7:3:7a	ref_gap	Category.REFERENCE	CV4		瓠		留人审
+12:7:5:15	ref_lacuna	Category.REFERENCE	CV4	U+EDAB	絃		留人审
+12:12:5:16a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	林>木	木	林	留人审
+12:12:5:16b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	才		算法再处理
+12:12:5:17a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	君>召	召	君	留人审
+12:12:5:17b	seg_defect	Category.SEGMENTATION	CV2	bleed	夕		算法再处理
+12:12:5:18a	ref_ocr_diff	Category.MISMATCH	CV4	也>彗	彗	也	留人审
+12:12:5:18b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	也		算法再处理
+12:12:5:21a	seg_defect	Category.SEGMENTATION	CV2	clipped	曰		算法再处理
+12:12:6:1a	seg_defect	Category.SEGMENTATION	CV2	bleed	二		算法再处理
+12:12:6:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	廣		算法再处理
+12:12:6:2a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	壬		算法再处理
+12:12:6:2b	seg_defect	Category.SEGMENTATION	CV2	bleed	乍		算法再处理
+12:12:6:3a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	力		算法再处理
+12:12:6:3b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	曰		算法再处理
+12:12:6:4	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	散		算法再处理
+12:12:6:13	seg_defect	Category.SEGMENTATION	CV2	merged	林	楙	算法再处理
+12:12:6:16	seg_defect	Category.SEGMENTATION	CV2	merged	鑄		算法再处理
+12:12:6:17	seg_defect	Category.SEGMENTATION	CV2	merged	婦		算法再处理
+12:12:6:18	seg_defect	Category.SEGMENTATION	CV2	merged	加		算法再处理
+12:12:6:19	seg_defect	Category.SEGMENTATION	CV2	merged	權		算法再处理
+12:12:6:20	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	翊		算法再处理
+12:12:6:21	seg_defect	Category.SEGMENTATION	CV2	merged	惟		算法再处理
+12:12:7:10a	seg_defect	Category.SEGMENTATION	CV2	clipped	守		算法再处理
+12:12:7:11a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	月		算法再处理
+12:12:7:11b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	則>貝	貝	則	留人审
+12:12:7:12a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	月		算法再处理
+12:12:7:12b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	則>貝	貝	則	留人审
+12:12:7:1	seg_defect	Category.SEGMENTATION	CV2	merged	舛		算法再处理
+12:12:7:2	seg_defect	Category.SEGMENTATION	CV2	merged	雜		算法再处理
+12:12:7:3	seg_defect	Category.SEGMENTATION	CV2	merged	歸		算法再处理
+12:12:8:10	seg_defect	Category.SEGMENTATION	CV2	merged	斯		算法再处理
+12:12:8:11	seg_page_unaligned	Category.SEGMENTATION	CV2	12:12	尉		算法再处理
+12:12:8:12	seg_defect	Category.SEGMENTATION	CV2	merged	加		算法再处理
+12:13:2:3	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+12:14:5:15a	lib_missing	Category.GLYPH_LIB	CV4	棣	𨽻	棣	留人审
+12:14:5:17a	ref_gap	Category.REFERENCE	CV4		瞽		留人审
+12:14:5:17b	lib_missing	Category.GLYPH_LIB	CV4	逮	遺	逮	留人审
+12:15:6:1	near_form_guard	Category.NEAR_FORM	CV4	三/二	二	三	留人审
+12:17:6:5	hard_pair	Category.HARD_PAIR	CV4	日/曰	曰	日	留人审
+12:20:1:1	seg_defect	Category.SEGMENTATION	CV2	merged	享	又	算法再处理
+12:20:1:14	seg_defect	Category.SEGMENTATION	CV2	merged	人	又	算法再处理
+12:20:1:16	seg_defect	Category.SEGMENTATION	CV2	bleed	之	之	算法再处理
+12:20:5:15	hard_pair	Category.HARD_PAIR	CV4	己/巳	巳	巳	留人审
+12:20:5:18	hard_pair	Category.HARD_PAIR	CV4	巳	巳	巳	留人审
+12:20:8:4	seg_defect	Category.SEGMENTATION	CV2	clipped	袒		算法再处理
+12:20:8:6	seg_defect	Category.SEGMENTATION	CV2	bleed	善		算法再处理
+12:20:8:9	seg_defect	Category.SEGMENTATION	CV2	bleed	已		算法再处理
+12:20:8:10	seg_defect	Category.SEGMENTATION	CV2	bleed	巴		算法再处理
+12:20:8:11	seg_defect	Category.SEGMENTATION	CV2	bleed	山		算法再处理
+12:20:8:12	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+12:20:8:13	seg_defect	Category.SEGMENTATION	CV2	clipped	二		算法再处理
+12:20:8:14	seg_defect	Category.SEGMENTATION	CV2	bleed	乙		算法再处理
+12:20:8:15	seg_defect	Category.SEGMENTATION	CV2	bleed	卜		算法再处理
+12:20:8:16	seg_defect	Category.SEGMENTATION	CV2	bleed	曰	曰	算法再处理
+12:20:8:17	seg_defect	Category.SEGMENTATION	CV2	bleed	塗		算法再处理
+12:20:8:18	seg_defect	Category.SEGMENTATION	CV2	bleed	癸		算法再处理
+12:20:8:19	seg_page_unaligned	Category.SEGMENTATION	CV2	12:20	善		算法再处理
+12:20:8:20	seg_page_unaligned	Category.SEGMENTATION	CV2	12:20	斤		算法再处理
+12:20:8:21	seg_page_unaligned	Category.SEGMENTATION	CV2	12:20	人		算法再处理
+12:21:3:7b	seg_defect	Category.SEGMENTATION	CV2	bleed	天	天	算法再处理
+12:22:8:1	seg_defect	Category.SEGMENTATION	CV2	bleed	又		算法再处理
+12:22:8:2	seg_defect	Category.SEGMENTATION	CV2	bleed	八		算法再处理
+12:22:8:3	seg_defect	Category.SEGMENTATION	CV2	clipped	古		算法再处理
+12:22:8:4	seg_defect	Category.SEGMENTATION	CV2	bleed	己		算法再处理
+12:22:8:5	seg_defect	Category.SEGMENTATION	CV2	bleed	羊		算法再处理
+12:22:8:6	symbol_cell	Category.GLYPH_LIB	GM2	四	四		留人审
+12:22:8:7	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+12:22:8:8	seg_defect	Category.SEGMENTATION	CV2	bleed	云		算法再处理
+12:22:8:9	seg_defect	Category.SEGMENTATION	CV2	bleed	屬		算法再处理
+12:22:8:10	seg_defect	Category.SEGMENTATION	CV2	bleed	王		算法再处理
+12:22:8:12	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+12:22:8:13	seg_defect	Category.SEGMENTATION	CV2	clipped	喜		算法再处理
+12:22:8:14	seg_defect	Category.SEGMENTATION	CV2	bleed	卜		算法再处理
+12:22:8:15	seg_defect	Category.SEGMENTATION	CV2	clipped	賈		算法再处理
+12:22:8:16	seg_defect	Category.SEGMENTATION	CV2	clipped	二		算法再处理
+12:22:8:17	symbol_cell	Category.GLYPH_LIB	GM2	四	四		留人审
+12:22:8:19	seg_defect	Category.SEGMENTATION	CV2	bleed	土		算法再处理
+12:23:7:17a	lib_missing	Category.GLYPH_LIB	CV4	榖	觳	榖	留人审
+12:23:8:7a	variant_pair	Category.VARIANT	CV4	榖/穀	穀	榖	留人审
+12:24:7:9	lib_sparse_dissent	Category.GLYPH_LIB	CV3	引>引	引	引	留人审
+12:25:4:21	lib_missing	Category.GLYPH_LIB	CV4	㮣	藥	㮣	留人审
+12:28:8:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	卷	權	算法再处理
+12:28:8:2b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	圍	也	算法再处理
+12:28:8:3a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	口	如	算法再处理
+12:28:8:3b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	東	音	算法再处理
+12:28:8:4a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	策	環	算法再处理
+12:28:8:4b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	房	直	算法再处理
+12:28:8:5b	seg_defect	Category.SEGMENTATION	CV2	bleed	名	垂	算法再处理
+12:28:8:6a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	口	如	算法再处理
+12:28:8:6b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	輿	反	算法再处理
+12:28:8:7a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	享	淳	算法再处理
+12:28:8:7b	seg_defect	Category.SEGMENTATION	CV2	bleed	身	又	算法再处理
+12:28:8:8a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	白	曰	算法再处理
+12:28:8:8b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	言	直	算法再处理
+12:28:8:9b	seg_defect	Category.SEGMENTATION	CV2	bleed	讙	睡	算法再处理
+12:28:8:10b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	眭	反	算法再处理
+12:28:8:11a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	月	肉	算法再处理
+12:28:8:11b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	陵	宋	算法再处理
+12:28:8:12a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	乙	孔	算法再处理
+12:28:8:12b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	盟	祁	算法再处理
+12:28:8:14a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	子	好	算法再处理
+12:28:8:14b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	女	南	算法再处理
+12:28:8:15a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	中	師	算法再处理
+12:28:8:15b	seg_defect	Category.SEGMENTATION	CV2	bleed	増	本	算法再处理
+12:28:8:16b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	口	爲	算法再处理
+12:28:8:17b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	伊	好	算法再处理
+12:28:8:18a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	妄	錘	算法再处理
+12:28:8:18b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	金	字	算法再处理
+12:28:8:19a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	首	者	算法再处理
+12:28:8:19b	seg_defect	Category.SEGMENTATION	CV2	bleed	上	下	算法再处理
+12:28:8:20a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	再	稱	算法再处理
+12:28:8:20b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	季	冇	算法再处理
+12:28:8:21a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:28	一	之	算法再处理
+12:28:8:21b	ref_gap	Category.REFERENCE	CV4		乏		留人审
+12:29:1:1a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	肉>曰	曰	肉	留人审
+12:29:8:10b	variant_pair	Category.VARIANT	CV4	節/莭	莭	節	留人审
+12:29:8:21b	variant_pair	Category.VARIANT	CV4	節/莭	莭	節	留人审
+12:30:8:19a	ref_gap	Category.REFERENCE	CV4		刁		留人审
+12:30:8:20a	ref_gap	Category.REFERENCE	CV4		幸		留人审
+12:30:8:20b	symbol_cell	Category.GLYPH_LIB	GM2	日	日		留人审
+12:30:8:21b	ref_gap	Category.REFERENCE	CV4		乏		留人审
+12:31:7:2	group_demoted	Category.GROUP	CV4	dt:review	大	大	留人审
+12:33:1:16	ref_gap	Category.REFERENCE	CV4		錯		留人审
+12:33:1:17	ref_gap	Category.REFERENCE	CV4		于		留人审
+12:35:8:17b	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+12:36:3:2b	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+12:36:8:1a	ref_ocr_diff	Category.MISMATCH	CV4	百>羊	羊	百	留人审
+12:36:8:3b	seg_defect	Category.SEGMENTATION	CV2	clipped	賈		算法再处理
+12:36:8:4b	seg_defect	Category.SEGMENTATION	CV2	clipped	卜		算法再处理
+12:36:8:5a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	日>于	于	日	留人审
+12:36:8:5b	seg_defect	Category.SEGMENTATION	CV2	clipped	舊		算法再处理
+12:36:8:6b	seg_defect	Category.SEGMENTATION	CV2	bleed	手		算法再处理
+12:36:8:7b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:36	夕		算法再处理
+12:36:8:8b	seg_defect	Category.SEGMENTATION	CV2	clipped	此		算法再处理
+12:36:8:10b	seg_defect	Category.SEGMENTATION	CV2	clipped	種		算法再处理
+12:36:8:11b	seg_defect	Category.SEGMENTATION	CV2	clipped	顚		算法再处理
+12:36:8:12a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	月>于	于	月	留人审
+12:36:8:12b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:36	户		算法再处理
+12:36:8:13b	symbol_cell	Category.GLYPH_LIB	GM2	四	四		留人审
+12:36:8:14b	seg_defect	Category.SEGMENTATION	CV2	clipped	覆		算法再处理
+12:36:8:15b	seg_defect	Category.SEGMENTATION	CV2	clipped	晉		算法再处理
+12:36:8:16b	seg_defect	Category.SEGMENTATION	CV2	clipped	圖		算法再处理
+12:36:8:17b	seg_defect	Category.SEGMENTATION	CV2	bleed	黥		算法再处理
+12:36:8:18b	seg_defect	Category.SEGMENTATION	CV2	clipped	聖		算法再处理
+12:36:8:19b	seg_defect	Category.SEGMENTATION	CV2	clipped	圖		算法再处理
+12:36:8:20a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	六>言	言	六	留人审
+12:36:8:20b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:36	歩		算法再处理
+12:36:8:21b	symbol_cell	Category.GLYPH_LIB	GM2	口	口		留人审
+12:38:4:12	ref_lacuna	Category.REFERENCE	CV4	U+F0F5E	弦	󰽞	留人审
+12:38:7:5a	seg_defect	Category.SEGMENTATION	CV2	bleed	亭		算法再处理
+12:38:7:5b	seg_defect	Category.SEGMENTATION	CV2	bleed	集		算法再处理
+12:38:7:6a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:38	掌		算法再处理
+12:38:7:6b	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+12:38:7:7a	seg_defect	Category.SEGMENTATION	CV2	bleed	王		算法再处理
+12:38:7:7b	seg_defect	Category.SEGMENTATION	CV2	bleed	厪		算法再处理
+12:38:7:8a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:38	己		算法再处理
+12:38:7:8b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:38	烝		算法再处理
+12:38:8:5	seg_defect	Category.SEGMENTATION	CV2	merged	飾		算法再处理
+12:38:8:6	seg_page_unaligned	Category.SEGMENTATION	CV2	12:38	畤		算法再处理
+12:38:8:7	seg_defect	Category.SEGMENTATION	CV2	merged	知		算法再处理
+12:38:8:8	seg_page_unaligned	Category.SEGMENTATION	CV2	12:38	雄		算法再处理
+12:38:8:14	lib_sparse_dissent	Category.GLYPH_LIB	CV3	與>興	興	與	留人审
+12:38:8:19	lib_sparse_dissent	Category.GLYPH_LIB	CV3	今>令	令	今	留人审
+12:39:3:10	garble_gate	Category.GLYPH_LIB	CV4		𤼵	𤼵	留人审
+12:41:2:19	ref_lacuna	Category.REFERENCE	CV4	U+F0F5E	󰽞	󰽞	留人审
+12:41:6:4b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	攽>牧	牧	攽	留人审
+12:42:2:14	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+12:43:6:2	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+12:44:1:1	seg_defect	Category.SEGMENTATION	CV2	merged	西	曰	算法再处理
+12:44:3:19	ref_lacuna	Category.REFERENCE	CV4	U+F0F5E	弦	󰽞	留人审
+12:45:2:18	ref_lacuna	Category.REFERENCE	CV4	U+F0F5E	弦	󰽞	留人审
+12:46:6:1a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	于		算法再处理
+12:46:6:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	骨		算法再处理
+12:46:6:2b	seg_defect	Category.SEGMENTATION	CV2	bleed	二	二	算法再处理
+12:46:6:3a	seg_defect	Category.SEGMENTATION	CV2	bleed	求		算法再处理
+12:46:6:3b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	畜		算法再处理
+12:46:6:4a	seg_defect	Category.SEGMENTATION	CV2	bleed	曰		算法再处理
+12:46:6:4b	seg_defect	Category.SEGMENTATION	CV2	bleed	步		算法再处理
+12:46:7:19a	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	理		算法再处理
+12:46:7:19b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	脅		算法再处理
+12:46:7:20b	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	律		算法再处理
+12:46:7:21a	seg_defect	Category.SEGMENTATION	CV2	bleed	弟		算法再处理
+12:46:7:21b	seg_defect	Category.SEGMENTATION	CV2	bleed	喜		算法再处理
+12:46:7:1	seg_defect	Category.SEGMENTATION	CV2	merged	齮		算法再处理
+12:46:7:2	seg_defect	Category.SEGMENTATION	CV2	merged	帷		算法再处理
+12:46:7:3	seg_defect	Category.SEGMENTATION	CV2	merged	加		算法再处理
+12:46:7:4	seg_defect	Category.SEGMENTATION	CV2	merged	華		算法再处理
+12:46:8:11	seg_defect	Category.SEGMENTATION	CV2	merged	玉	王	算法再处理
+12:46:8:19	seg_defect	Category.SEGMENTATION	CV2	merged	飾		算法再处理
+12:46:8:20	seg_defect	Category.SEGMENTATION	CV2	merged	畤		算法再处理
+12:46:8:21	seg_page_unaligned	Category.SEGMENTATION	CV2	12:46	却		算法再处理
+12:48:6:7	variant_pair	Category.VARIANT	CV4	陰/隂	陰	隂	留人审
+12:49:5:13a	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+12:50:4:4	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+12:50:5:18a	variant_pair	Category.VARIANT	CV4	厎/底	底	厎	留人审
+12:50:5:11	variant_pair	Category.VARIANT	CV4	厎/底	底	厎	留人审
+12:50:8:2a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	微>徴	徴	微	留人审
+12:51:3:8b	variant_pair	Category.VARIANT	CV4	統/綂	統	綂	留人审
+12:53:4:13a	near_form_guard	Category.NEAR_FORM	CV4	曰/田	田	曰	留人审
+12:53:4:10	variant_pair	Category.VARIANT	CV4	嵗/歲	歲	嵗	留人审
+12:53:5:1a	variant_pair	Category.VARIANT	CV4	陰/隂	陰	隂	留人审
+12:55:8:-1	seg_defect	Category.SEGMENTATION	CV2	clipped	疆		算法再处理
+12:56:1:10	variant_pair	Category.VARIANT	CV4	参/參	参	參	留人审
+12:58:2:2a	variant_pair	Category.VARIANT	CV4	嵗/歲	歲	嵗	留人审
+12:58:4:6b	lib_missing	Category.GLYPH_LIB	CV4	嵗	牧	嵗	留人审
+12:58:5:6b	variant_pair	Category.VARIANT	CV4	嵗/歲	歲	嵗	留人审
+12:59:6:6b	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+12:62:1:13	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+12:65:5:1	seg_defect	Category.SEGMENTATION	CV2	bleed	㑹	㑹	算法再处理
+12:65:5:2	lib_missing	Category.GLYPH_LIB	CV4	爲	鬬	爲	留人审
+12:65:5:5	seg_defect	Category.SEGMENTATION	CV2	merged	巡	八	算法再处理
+12:65:6:1	seg_defect	Category.SEGMENTATION	CV2	bleed	萴	二	算法再处理
+12:65:6:2	lib_sparse_dissent	Category.GLYPH_LIB	CV3	千>證	證	千	留人审
+12:65:6:3	lib_sparse_dissent	Category.GLYPH_LIB	CV3	三>乖	乖	三	留人审
+12:65:6:4	ref_final_diff	Category.MISMATCH	CV4	百>讙	讙	百	留人审
+12:65:6:5	lib_sparse_dissent	Category.GLYPH_LIB	CV3	六>地	地	六	留人审
+12:67:8:2	group_abstain	Category.GROUP	CV4	xjz:lift	前	前	留人审
+12:67:8:6	group_abstain	Category.GROUP	CV4	yr:lift	二	二	留人审
+12:67:8:7	near_form_guard	Category.NEAR_FORM	CV4	十	十	十	留人审
+12:69:2:19	group_demoted	Category.GROUP	CV4	guan:review	宫	宫	留人审
+12:69:3:7	group_demoted	Category.GROUP	CV4	guan:review	宫	宫	留人审
+12:74:7:2	variant_pair	Category.VARIANT	CV4	參/叅	參	叅	留人审
+12:80:1:3	group_abstain	Category.GROUP	CV4	hou:lift	候	𠉀	留人审
+12:80:1:14	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审

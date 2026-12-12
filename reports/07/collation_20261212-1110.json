@@ -1,0 +1,3379 @@
+{
+ "book": "07",
+ "built_at": "2026-12-12 11:10",
+ "elapsed_s": 1.9,
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121
+ ],
+ "witnesses": [
+  {
+   "name": "hanshu_wyg_daizhige.txt",
+   "label": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "accuracy": "low",
+   "line_is_column": true,
+   "n_chars": 1342804
+  }
+ ],
+ "unanchored": {
+  "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   121
+  ]
+ },
+ "gaps": [],
+ "stale": [],
+ "page_errors": [],
+ "summary": {
+  "by_witness": {
+   "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+    "accuracy": "low",
+    "n_equal": 423,
+    "counts": {
+     "unreadable": 20,
+     "missing": 2,
+     "extra": 8,
+     "variant.to_simp": 2
+    },
+    "by_kind_channel": {
+     "unreadable": {
+      "未放行": 20
+     },
+     "missing": {
+      "未放行": 2
+     },
+     "extra": {
+      "symbol_ref_blank": 5,
+      "symbol_shape": 3
+     },
+     "variant.to_simp": {
+      "match_ref": 2
+     }
+    },
+    "variant_pairs": [
+     [
+      "別",
+      "别",
+      2
+     ]
+    ],
+    "human_disagree": [],
+    "cols": {
+     "col.drift": 2,
+     "col.ok": 16,
+     "col.long": 9
+    },
+    "grade_counts": {
+     "taboo": 0,
+     "systematic": 0,
+     "variant": 2,
+     "gap": 8,
+     "human": 0,
+     "misanchor": 17,
+     "suspect": 5
+    },
+    "n_settled": 2,
+    "n_todo": 5,
+    "misanchored_pages": [
+     2
+    ]
+   }
+  },
+  "n_diffs": 32,
+  "n_page_errors": 0,
+  "absent_runs": [
+   {
+    "ids": [
+     "07:2:1:1",
+     "07:2:1:2",
+     "07:2:1:3",
+     "07:2:1:4",
+     "07:2:1:5",
+     "07:2:1:6"
+    ],
+    "text": "鼈驪纛搏驪驪",
+    "kind": "卷端题",
+    "col": 1,
+    "n": 6,
+    "page": 2,
+    "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+   },
+   {
+    "ids": [
+     "07:2:2:2",
+     "07:2:2:3",
+     "07:2:2:4",
+     "07:2:2:5",
+     "07:2:2:6",
+     "07:2:2:7",
+     "07:2:2:8"
+    ],
+    "text": "鬻還裏晝下善贐",
+    "kind": "卷端题",
+    "col": 2,
+    "n": 7,
+    "page": 2,
+    "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+   },
+   {
+    "ids": [
+     "07:116:1:1",
+     "07:116:1:2",
+     "07:116:1:3",
+     "07:116:1:7",
+     "07:116:1:10",
+     "07:116:1:13"
+    ],
+    "text": "宛退以午一一",
+    "kind": "卷端题",
+    "col": 1,
+    "n": 6,
+    "page": 116,
+    "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+   },
+   {
+    "ids": [
+     "07:116:2:1",
+     "07:116:2:2",
+     "07:116:2:3",
+     "07:116:2:4",
+     "07:116:2:5",
+     "07:116:2:6",
+     "07:116:2:7",
+     "07:116:2:8",
+     "07:116:2:11"
+    ],
+    "text": "侯隆五如一年免一一",
+    "kind": "卷端题",
+    "col": 2,
+    "n": 9,
+    "page": 116,
+    "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+   },
+   {
+    "ids": [
+     "07:116:4:1",
+     "07:116:4:2",
+     "07:116:4:3",
+     "07:116:4:5",
+     "07:116:4:6",
+     "07:116:4:7",
+     "07:116:4:8",
+     "07:116:4:11",
+     "07:116:4:13"
+    ],
+    "text": "侯承下一年免一一一",
+    "kind": "卷末题",
+    "col": 4,
+    "n": 9,
+    "page": 116,
+    "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+   }
+  ]
+ },
+ "page_stats": [
+  {
+   "page": 1,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 2,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": true,
+     "note": "",
+     "n_slots": 126,
+     "n_text": 126,
+     "n_excluded": 0,
+     "n_unreadable": 27,
+     "n_equal": 98,
+     "counts": {
+      "unreadable": 15,
+      "missing": 2
+     },
+     "cols": {
+      "col.drift": 2,
+      "col.ok": 4
+     },
+     "absent_runs": [
+      {
+       "ids": [
+        "07:2:1:1",
+        "07:2:1:2",
+        "07:2:1:3",
+        "07:2:1:4",
+        "07:2:1:5",
+        "07:2:1:6"
+       ],
+       "text": "鼈驪纛搏驪驪",
+       "kind": "卷端题",
+       "col": 1,
+       "n": 6
+      },
+      {
+       "ids": [
+        "07:2:2:2",
+        "07:2:2:3",
+        "07:2:2:4",
+        "07:2:2:5",
+        "07:2:2:6",
+        "07:2:2:7",
+        "07:2:2:8"
+       ],
+       "text": "鬻還裏晝下善贐",
+       "kind": "卷端题",
+       "col": 2,
+       "n": 7
+      }
+     ],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 3,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 4,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 5,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 6,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 7,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 8,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 9,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 10,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 11,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 12,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 13,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 14,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 15,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 16,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 17,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 18,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 19,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 20,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 21,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 22,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 23,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 24,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 25,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 26,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 27,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 28,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 29,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 30,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 31,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 32,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 33,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 34,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 35,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 36,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 37,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 38,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 39,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 40,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 41,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 42,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 43,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 44,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 45,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 46,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 47,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 48,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 49,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 50,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 51,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 52,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 53,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 54,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 55,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 56,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 57,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 58,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 59,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 60,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 61,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 62,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 63,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 64,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 65,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 66,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 67,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 68,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 69,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 70,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 71,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 72,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 73,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 74,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 75,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 76,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 77,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 78,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 79,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 80,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 81,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 82,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 83,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 84,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 85,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 86,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 87,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 88,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 89,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 90,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 91,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 92,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 93,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 94,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 95,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 96,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 97,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 98,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 99,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 100,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 101,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 102,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 103,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 104,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 105,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 106,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 107,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 108,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 109,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 110,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 111,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 112,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 113,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 114,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 115,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 116,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "8-gram 锚定失败",
+     "n_slots": 35,
+     "n_text": 35,
+     "n_excluded": 0,
+     "n_unreadable": 24,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [
+      {
+       "ids": [
+        "07:116:1:1",
+        "07:116:1:2",
+        "07:116:1:3",
+        "07:116:1:7",
+        "07:116:1:10",
+        "07:116:1:13"
+       ],
+       "text": "宛退以午一一",
+       "kind": "卷端题",
+       "col": 1,
+       "n": 6
+      },
+      {
+       "ids": [
+        "07:116:2:1",
+        "07:116:2:2",
+        "07:116:2:3",
+        "07:116:2:4",
+        "07:116:2:5",
+        "07:116:2:6",
+        "07:116:2:7",
+        "07:116:2:8",
+        "07:116:2:11"
+       ],
+       "text": "侯隆五如一年免一一",
+       "kind": "卷端题",
+       "col": 2,
+       "n": 9
+      },
+      {
+       "ids": [
+        "07:116:4:1",
+        "07:116:4:2",
+        "07:116:4:3",
+        "07:116:4:5",
+        "07:116:4:6",
+        "07:116:4:7",
+        "07:116:4:8",
+        "07:116:4:11",
+        "07:116:4:13"
+       ],
+       "text": "侯承下一年免一一一",
+       "kind": "卷末题",
+       "col": 4,
+       "n": 9
+      }
+     ],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 117,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "没有可比对的字位",
+     "n_slots": 0,
+     "n_text": 0,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 118,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": true,
+     "note": "",
+     "n_slots": 125,
+     "n_text": 125,
+     "n_excluded": 0,
+     "n_unreadable": 5,
+     "n_equal": 117,
+     "counts": {
+      "extra": 3,
+      "unreadable": 5
+     },
+     "cols": {
+      "col.ok": 4,
+      "col.long": 4
+     },
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 119,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": true,
+     "note": "",
+     "n_slots": 139,
+     "n_text": 139,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 135,
+     "counts": {
+      "variant.to_simp": 2,
+      "extra": 2
+     },
+     "cols": {
+      "col.ok": 6,
+      "col.long": 2
+     },
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 120,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": true,
+     "note": "",
+     "n_slots": 76,
+     "n_text": 76,
+     "n_excluded": 0,
+     "n_unreadable": 0,
+     "n_equal": 73,
+     "counts": {
+      "extra": 3
+     },
+     "cols": {
+      "col.ok": 2,
+      "col.long": 3
+     },
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  },
+  {
+   "page": 121,
+   "witnesses": {
+    "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）": {
+     "anchored": false,
+     "note": "8-gram 锚定失败",
+     "n_slots": 9,
+     "n_text": 9,
+     "n_excluded": 0,
+     "n_unreadable": 7,
+     "n_equal": 0,
+     "counts": {},
+     "cols": {},
+     "absent_runs": [],
+     "warnings": []
+    }
+   }
+  }
+ ],
+ "diffs": [
+  {
+   "id": "07:2:3:4",
+   "page": 2,
+   "col": 3,
+   "slot": 4,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "下",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "【□】漢蘭臺令□",
+   "ref_ctx": "漢書卷十五【下】漢蘭臺令史",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:3:9",
+   "page": 2,
+   "col": 3,
+   "slot": 9,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "史",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□漢蘭臺令【□】□□□唐□",
+   "ref_ctx": "下漢蘭臺令【史】班固撰唐正",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:3:10",
+   "page": 2,
+   "col": 3,
+   "slot": 10,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "班",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "漢蘭臺令□【□】□□唐□□",
+   "ref_ctx": "漢蘭臺令史【班】固撰唐正議",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:3:11",
+   "page": 2,
+   "col": 3,
+   "slot": 11,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "固",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "蘭臺令□□【□】□唐□□□",
+   "ref_ctx": "蘭臺令史班【固】撰唐正議大",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:2",
+   "page": 2,
+   "col": 4,
+   "slot": 2,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "撰",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "臺令□□□【□】唐□□□□",
+   "ref_ctx": "臺令史班固【撰】唐正議大夫",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:4",
+   "page": 2,
+   "col": 4,
+   "slot": 4,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "正",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□□□□唐【□】□□□□書",
+   "ref_ctx": "史班固撰唐【正】議大夫行祕",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:5",
+   "page": 2,
+   "col": 4,
+   "slot": 5,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "議",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□□□唐□【□】□□□書少",
+   "ref_ctx": "班固撰唐正【議】大夫行祕書",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:6",
+   "page": 2,
+   "col": 4,
+   "slot": 6,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "大",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□□唐□□【□】□□書少監",
+   "ref_ctx": "固撰唐正議【大】夫行祕書少",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:7",
+   "page": 2,
+   "col": 4,
+   "slot": 7,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "夫",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□唐□□□【□】□書少監琅",
+   "ref_ctx": "撰唐正議大【夫】行祕書少監",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:8",
+   "page": 2,
+   "col": 4,
+   "slot": 8,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "行",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "唐□□□□【□】書少監琅邪",
+   "ref_ctx": "唐正議大夫【行】祕書少監琅",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:4:8",
+   "page": 2,
+   "col": 4,
+   "slot": 8,
+   "sub": null,
+   "kind": "missing",
+   "char": "",
+   "ref": "祕",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "唐□□□□【□】書少監琅邪",
+   "ref_ctx": "正議大夫行【祕】書少監琅邪",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:5:2",
+   "page": 2,
+   "col": 5,
+   "slot": 2,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "王",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "子顔師古注【□】子侯表第三",
+   "ref_ctx": "子顔師古注【王】子侯表第三",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:6:1",
+   "page": 2,
+   "col": 6,
+   "slot": 1,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "孝",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "侯表第三下【□】之世亡王子",
+   "ref_ctx": "侯表第三下【孝】元之世亡王",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:6:1",
+   "page": 2,
+   "col": 6,
+   "slot": 1,
+   "sub": null,
+   "kind": "missing",
+   "char": "",
+   "ref": "元",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "侯表第三下【□】之世亡王子",
+   "ref_ctx": "表第三下孝【元】之世亡王子",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:6:15",
+   "page": 2,
+   "col": 6,
+   "slot": 15,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "命",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "衰終始豈非【□】□□元始之",
+   "ref_ctx": "衰終始豈非【命】哉元始之際",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:6:16",
+   "page": 2,
+   "col": 6,
+   "slot": 16,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "哉",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "終始豈非□【□】□元始之際",
+   "ref_ctx": "終始豈非命【哉】元始之際王",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:2:6:17",
+   "page": 2,
+   "col": 6,
+   "slot": 17,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "始豈非□□【□】元始之際王",
+   "ref_ctx": "始豈非命哉【元】始之際王莽",
+   "grade": "misanchor",
+   "strip": null
+  },
+  {
+   "id": "07:118:2:15",
+   "page": 118,
+   "col": 2,
+   "slot": 15,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_ref_blank",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "亡王子侯者【○】臣召南按元",
+   "ref_ctx": "亡王子侯者【臣】召南按元帝",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:118:5:7",
+   "page": 118,
+   "col": 5,
+   "slot": 7,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "緁",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "兹頃侯緁嗣【□】□字宋本作",
+   "ref_ctx": "兹頃侯緁嗣【緁】字宋本作蘭",
+   "grade": "suspect",
+   "strip": null
+  },
+  {
+   "id": "07:118:5:8",
+   "page": 118,
+   "col": 5,
+   "slot": 8,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "頃侯緁嗣□【□】字宋本作□",
+   "ref_ctx": "頃侯緁嗣緁【字】宋本作蘭旗",
+   "grade": "suspect",
+   "strip": null
+  },
+  {
+   "id": "07:118:5:13",
+   "page": 118,
+   "col": 5,
+   "slot": 13,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "□字宋本作【□】蘭旗頃侯臨",
+   "ref_ctx": "緁字宋本作【蘭】旗頃侯臨朝",
+   "grade": "suspect",
+   "strip": null
+  },
+  {
+   "id": "07:118:6:7",
+   "page": 118,
+   "col": 6,
+   "slot": 7,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_ref_blank",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "旗頃侯臨朝【○】臣召南按地",
+   "ref_ctx": "旗頃侯臨朝【臣】召南按地理",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:118:8:3",
+   "page": 118,
+   "col": 8,
+   "slot": 3,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "侯",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "應作祺蒲領【□】□禄清河綱",
+   "ref_ctx": "應作祺蒲領【侯】禄清河綱王",
+   "grade": "suspect",
+   "strip": null
+  },
+  {
+   "id": "07:118:8:4",
+   "page": 118,
+   "col": 8,
+   "slot": 4,
+   "sub": null,
+   "kind": "unreadable",
+   "char": "□",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": null,
+   "admit": false,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "作祺蒲領□【□】禄清河綱王",
+   "ref_ctx": "作祺蒲領侯【禄】清河綱王子",
+   "grade": "suspect",
+   "strip": null
+  },
+  {
+   "id": "07:118:8:11",
+   "page": 118,
+   "col": 8,
+   "slot": 11,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_ref_blank",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "清河綱王子【○】臣召南按綱",
+   "ref_ctx": "清河綱王子【臣】召南按綱王",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:119:1:14",
+   "page": 119,
+   "col": 1,
+   "slot": 14,
+   "sub": null,
+   "kind": "variant.to_simp",
+   "char": "別",
+   "ref": "别",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "match_ref",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "徙清河宋本【別】本俱作綱王",
+   "ref_ctx": "徙清河宋本【别】本俱作綱王",
+   "grade": "variant",
+   "strip": null
+  },
+  {
+   "id": "07:119:4:10",
+   "page": 119,
+   "col": 4,
+   "slot": 10,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_ref_blank",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "城陽慧王子【○】臣召南按慧",
+   "ref_ctx": "城陽慧王子【臣】召南按慧王",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:119:5:12",
+   "page": 119,
+   "col": 5,
+   "slot": 12,
+   "sub": null,
+   "kind": "variant.to_simp",
+   "char": "別",
+   "ref": "别",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "match_ref",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "城陽王宋本【別】本俱誤以慧",
+   "ref_ctx": "城陽王宋本【别】本俱誤以慧",
+   "grade": "variant",
+   "strip": null
+  },
+  {
+   "id": "07:119:7:11",
+   "page": 119,
+   "col": 7,
+   "slot": 11,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_ref_blank",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "長沙頃王子【○】顧炎武曰高",
+   "ref_ctx": "長沙頃王子【顧】炎武曰高城",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:120:2:10",
+   "page": 120,
+   "col": 2,
+   "slot": 10,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_shape",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "真定列王子【○】臣召南按列",
+   "ref_ctx": "真定列王子【臣】召南按列王",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:120:4:6",
+   "page": 120,
+   "col": 4,
+   "slot": 6,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_shape",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "利鄉侯國嗣【○】國汲古閣本",
+   "ref_ctx": "利鄉侯國嗣【國】汲古閣本作",
+   "grade": "gap",
+   "strip": null
+  },
+  {
+   "id": "07:120:5:6",
+   "page": 120,
+   "col": 5,
+   "slot": 6,
+   "sub": null,
+   "kind": "extra",
+   "char": "○",
+   "ref": "",
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）",
+   "channel": "symbol_shape",
+   "admit": true,
+   "human": false,
+   "n": 1,
+   "hyp_ctx": "都陽侯閌嗣【○】閌宋本作閎",
+   "ref_ctx": "都陽侯閌嗣【閌】宋本作閎前",
+   "grade": "gap",
+   "strip": null
+  }
+ ],
+ "cols": [
+  {
+   "page": 2,
+   "col": 3,
+   "kind": "col.drift",
+   "delta": 0,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 2,
+   "col": 4,
+   "kind": "col.drift",
+   "delta": 0,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 118,
+   "col": 2,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 118,
+   "col": 5,
+   "kind": "col.long",
+   "delta": 2,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 118,
+   "col": 6,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 118,
+   "col": 8,
+   "kind": "col.long",
+   "delta": 2,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 119,
+   "col": 4,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 119,
+   "col": 7,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 120,
+   "col": 2,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 120,
+   "col": 4,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  },
+  {
+   "page": 120,
+   "col": 5,
+   "kind": "col.long",
+   "delta": 1,
+   "witness": "殆知阁文渊阁光盘版（0249–0251，不含班馬異同）"
+  }
+ ]
+}

@@ -1,0 +1,1730 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对勘报告 · 03</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#232018;--mut:#8a8578;--line:#e2ddd2;--acc:#7a5c2e;--warn:#b4471f}
+*{box-sizing:border-box}
+body{margin:0;padding:0 16px 60px;background:var(--bg);color:var(--fg);
+ font:14px/1.7 system-ui,"Noto Sans TC",sans-serif;max-width:1100px;margin:0 auto}
+header{padding:22px 0 10px;border-bottom:2px solid var(--line);margin-bottom:8px}
+h1{font-size:22px;margin:0 0 4px}
+h2{font-size:17px;margin:26px 0 8px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+h3{font-size:14px;margin:16px 0 6px;color:var(--mut)}
+.sub{color:var(--mut);margin:0}
+nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-size:12px;padding:3px 9px;border:1px solid var(--line);border-radius:11px;
+ color:var(--acc);text-decoration:none;background:#fff}
+nav a:hover{background:var(--acc);color:#fff}
+.note{color:var(--mut);font-size:13px;margin:4px 0 10px}
+.t{border-collapse:collapse;width:100%;background:#fff;font-size:13px}
+.t th,.t td{border:1px solid var(--line);padding:5px 8px;text-align:left}
+.t th{background:#f3efe6;font-weight:600;font-size:12px}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--mut)}
+.warn{color:var(--warn)}
+.gl{font-family:"Noto Serif TC",serif}
+.big{font-size:21px;margin:0 10px 0 3px}
+.q{font-size:11px;padding:1px 7px;border-radius:9px;color:#fff}
+.q-very_high,.q-best{background:#1f5a2c}.q-high{background:#2f6b3a}.q-mid{background:#8a6b2e}.q-low{background:#9a9488}
+.ent{background:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 12px;margin:7px 0}
+.head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:4px}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--mut)}
+.src{font-size:11px;padding:1px 7px;border-radius:9px;color:#fff}
+.src.human{background:#2f6b3a}.src.auto{background:#5a7fa8}.src.guess{background:#b0a99a}
+.wit{font-size:11px;color:var(--acc);border:1px solid var(--line);padding:1px 7px;border-radius:9px}
+.jump{margin-left:auto;font-size:12px;color:var(--acc);text-decoration:none;
+ border:1px solid var(--acc);padding:2px 9px;border-radius:11px}
+.jump:hover{background:var(--acc);color:#fff}
+.pair,.ctx{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.k{font-size:11px;color:var(--mut);min-width:42px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:10px;
+ background:#fff;color:var(--acc);text-decoration:none}
+.chip:hover{background:var(--acc);color:#fff}
+.chip b{color:var(--warn)}
+.lede{font-size:14px;line-height:1.85;margin:.4rem 0 1rem;max-width:66ch}
+details{border-top:1px solid var(--line);margin:0}
+details[open]{padding-bottom:10px}
+summary{cursor:pointer;padding:10px 0;display:flex;align-items:baseline;gap:8px;
+ flex-wrap:wrap}
+summary::marker{color:var(--mut)}
+.gname{font-size:15px;font-weight:700}
+#g-suspect .gname{color:var(--warn)}
+.ents{display:grid;grid-template-columns:repeat(auto-fill,minmax(26rem,1fr));gap:0 20px}
+.ent .strip{display:block;background:#fff;border:1px solid var(--line);margin:0 0 5px;
+ max-width:100%}
+.kind{font-size:11px;color:var(--acc)}
+.gapverb{font-size:12px;color:var(--mut)}
+.th{height:48px;border:1px solid var(--line);background:#fff;margin-right:3px;
+ vertical-align:middle}
+footer{margin-top:36px;padding-top:12px;border-top:1px solid var(--line);
+ color:var(--mut);font-size:12px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ctx .gl,.pair .gl{overflow-wrap:anywhere}
+.ent{overflow-wrap:anywhere}
+@media(max-width:640px){.t{font-size:12px}.big{font-size:18px}
+ .head{gap:6px}.jump{margin-left:0}.ents{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>对勘报告 · 03</h1>
+<p class="sub">123 页 · 生成 2026-12-12 10:29 · 4.1s
+</p>
+<p class="lede">按层分：<b>17</b> 处是两个本子的真实不同（避諱改字、正俗、异体、
+人裁定字，转写忠于刻本，不用改）；真正<b>存疑待覈的只有 88 处</b>
+（各证人分开算，见下表「已定层／存疑」两列；判据见
+<code>report/collation_grade.py</code>，分层是排序不是闸）。</p>
+<nav><a href='#g-suspect'>存疑·待覈</a><a href='#g-misanchor'>整段错位（锚定失败）</a><a href='#g-gap'>增删（脱衍）</a><a href='#g-variant'>异体（关系图已收）</a></nav></header>
+<section><h2>证人总览</h2>
+<p class="note">按质量加权，<b>不是简单多数</b>：与最好的证人不一致优先怀疑我们错。
+一致数里约 85% 是「与整理本一致才放行」的回声（这些字当初就是靠它选的），
+真正有信息量的是下面各类差异与人裁位。</p>
+<div class="scroll"><table class="t"><tr><th>证人</th><th>质量</th><th>一致</th>
+<th>形近字（最可能认错）</th><th>不同字</th><th>无法辨认</th><th>整理本有、我们无（漏切）</th><th>我们有、整理本无</th><th>同组异形（方向不明）</th><th>异体/繁体 → 简体</th><th>异体 → 整理本正字</th><th>未锚定页</th>
+<th>已定层</th><th>存疑</th></tr>
+<tr><td>殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</td><td><span class='q q-low'>low</span></td><td class='num'>25,054</td><td class='num'></td><td class='num'>1</td><td class='num'>97</td><td class='num'>21</td><td class='num'>53</td><td class='num'>6</td><td class='num'>9</td><td class='num'>2</td><td class='num muted'>3</td><td class='num'>17</td><td class='num warn'>88</td></tr></table></div></section>
+<section><h2>列结构 · 殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</h2>
+<p class="note">这份证人的<b>行就是我们的列</b>（实测见 05 卡 §二）。列长不等是
+<b>独立于字符对齐</b>的丢格信号——页尾那一列字符比对结构上看不见（窗口余量规则），
+只有这条通道抓得到。</p>
+<table class="t"><tr><th>裁定</th><th>列数</th></tr><tr><td>列长一致</td><td class='num'>850</td></tr><tr><td>我们多字</td><td class='num'>61</td></tr><tr><td>列首未对齐（抬头/标题或累积错位）</td><td class='num'>16</td></tr><tr><td>我们少字（丢格）</td><td class='num'>13</td></tr></table>
+<h3>少字的列（点击跳 Step3 该页该列）</h3><div class="chips"><a class='chip' href=''>p44·col8 <b>-41</b></a><a class='chip' href=''>p73·col7 <b>-36</b></a><a class='chip' href=''>p38·col1 <b>-31</b></a><a class='chip' href=''>p23·col6 <b>-23</b></a><a class='chip' href=''>p54·col8 <b>-23</b></a><a class='chip' href=''>p47·col2 <b>-20</b></a><a class='chip' href=''>p96·col3 <b>-20</b></a><a class='chip' href=''>p96·col5 <b>-18</b></a><a class='chip' href=''>p54·col3 <b>-10</b></a><a class='chip' href=''>p5·col8 <b>-8</b></a><a class='chip' href=''>p65·col1 <b>-8</b></a><a class='chip' href=''>p86·col1 <b>-7</b></a><a class='chip' href=''>p62·col3 <b>-6</b></a></div></section><section><h2>异体对 · 殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</h2><table class='t'><tr><th>刻本</th><th>整理本</th><th>次数</th><th>例</th></tr><tr><td class='gl'>別</td><td class='gl'>别</td><td class='num'>8</td><td></td></tr><tr><td class='gl'>衛</td><td class='gl'>衞</td><td class='num'>4</td><td></td></tr><tr><td class='gl'>爲</td><td class='gl'>為</td><td class='num'>1</td><td></td></tr><tr><td class='gl'>歲</td><td class='gl'>嵗</td><td class='num'>1</td><td></td></tr><tr><td class='gl'>叙</td><td class='gl'>敘</td><td class='num'>1</td><td></td></tr><tr><td class='gl'>罕</td><td class='gl'>䍐</td><td class='num'>1</td><td></td></tr><tr><td class='gl'>減</td><td class='gl'>减</td><td class='num'>1</td><td></td></tr></table></section>
+<section><h2>差异（按层）</h2><details id="g-suspect" open><summary><span class='gname'>存疑·待覈</span><span class='muted'>88</span><span class='note' style='margin:0'>只出现一两次、无已知关系——最该先看这批（殆知阁文渊阁光盘版（0249–0251，不含班馬異同） 88）</span></summary><div class='ents'><div class="ent">
+  
+  <div class="head"><span class="mono">03:2:4:3</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">正</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">史班固撰唐【□】議大夫行祕</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">史班固撰唐【正】議大夫行祕</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:2:4:10</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">少</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">大夫行祕書【□】監琅邪縣開</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">大夫行祕書【少】監琅邪縣開</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:7:1:10</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">戍</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">蚡春二月丙【□】朔□有蝕之</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">蚡春二月丙【戍】朔日有蝕之</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:7:1:12</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">日</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">二月丙□朔【□】有蝕之夏四</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">二月丙戍朔【日】有蝕之夏四</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:7:7:10</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">傅</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">王明坐殺太【□】中傅廢遷防</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">王明坐殺太【傅】中傅廢遷防</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:10:7:9a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">㓷</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">冀反字或作【□】其音同耳髕</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">冀反字或作【㓷】其音同耳髕</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:11:2:5a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">夫餘之東北【□】餘里大海之</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">夫餘之東北【千】餘里大海之</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:11:6:13</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">日</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">反星辰不孛【□】月不蝕山陵</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">反星辰不孛【日】月不蝕山陵</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:13:3:5</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">已</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">加嫚侵盗亡【□】師古曰待命</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">加嫚侵盗亡【已】師古曰待命</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:13:6:17</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">太</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">為將屯將軍【□】中大夫李息</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">為將屯將軍【太】中大夫李息</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:14:6:2a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">劎</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">界也汜音敷【□】反發卒十萬</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">界也汜音敷【劎】反發卒十萬</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:14:8:7a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">劎</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">水可用淬刀【□】特堅利古龍</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">水可用淬刀【劎】特堅利古龍</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:14:8:15a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">劎</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">利古龍淵之【□】取於此水師</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">利古龍淵之【劎】取於此水師</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:15:1:3b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">劎</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">書韓稜龍淵【□】孟説是也淬</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">書韓稜龍淵【劎】孟説是也淬</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:17:2:15</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">還</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">廣敖失師而【□】詔曰夷狄無</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">廣敖失師而【還】詔曰夷狄無</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:20:5:7</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">雍讀曰壅二【□】石官長紀綱</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">雍讀曰壅二【千】石官長紀綱</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:22:1:21</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">帝聖緒令二【□】石舉孝廉所</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">帝聖緒令二【千】石舉孝廉所</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:31:3:13</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">已</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">慘憂戚之貎【□】赦天下滌除</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">慘憂戚之貎【已】赦天下滌除</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:31:4:12</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">田哀夫老眊【□】寡鰥獨師古</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">田哀夫老眊【寡】鰥獨師古曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:31:8:12</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">㠯上及鰥寡【□】獨帛人二匹</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">㠯上及鰥寡【獨】帛人二匹絮</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:33:5:8</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">敖出北地二【□】餘里過居延</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">敖出北地二【千】餘里過居延</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:35:2:12</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">戌</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">西北地上郡【□】卒半發讁吏</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">西北地上郡【戌】卒半發讁吏</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:36:1:21a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">貫錢也一貫【□】錢出筭二十</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">貫錢也一貫【千】錢出筭二十</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:36:2:13b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">占率緡錢二【□】而一筭此緡</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">占率緡錢二【千】而一筭此緡</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:43:1:15a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">師</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">夏四月雨雹【□】古曰雨音于</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">夏四月雨雹【師】古曰雨音于</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:43:2:13</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">子</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">常山王舜薨【□】㪍嗣立有罪</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">常山王舜薨【子】㪍嗣立有罪</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:48:7:21a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">害張說近之【□】劉攽曰船下</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">害張說近之【劉】攽曰船下安</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:49:2:11a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">瀬</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">者也臣瓉曰【□】湍也吳越謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">者也臣瓉曰【瀬】湍也吳越謂</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:49:2:18a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">瀬</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">也吳越謂之【□】中國謂之磧</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">也吳越謂之【瀬】中國謂之磧</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:49:2:9b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">瀬</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">子胥書有下【□】船師古曰□</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">子胥書有下【瀬】船師古曰瀬</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:49:2:14b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">瀬</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">□船師古曰【□】音賴○宋祁</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">瀬船師古曰【瀬】音賴宋祁曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:51:6:17b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">雞腸累耳下【□】臣瓉曰茂陵</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">雞腸累耳下【臣】瓉曰茂陵書</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:52:1:20b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">都去長安三【□】三百三十五</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">都去長安三【千】三百三十五</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:52:6:10b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">奴中去令居【□】里見匈奴傳</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">奴中去令居【千】里見匈奴傳</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:53:5:10</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">萬騎旌旗徑【□】餘里威振匈</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">萬騎旌旗徑【千】餘里威振匈</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:53:6:1</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">于</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">遣使者告單【□】曰南越王頭</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">遣使者告單【于】曰南越王頭</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:54:1:5b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">陽縣有黄帝【□】廼歸甘泉東</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">陽縣有黄帝【廼】歸甘泉東越</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:56:3:1a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">祀</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">魚下禪梁父【□】地主示増廣</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">魚下禪梁父【祀】地主示増廣</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:56:8:1a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">日</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">主隂主陽主【□】主月主四時</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">主隂主陽主【日】主月主四時</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:57:2:13a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">㞕</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">祁曰姚本云【□】先結反與屑</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">祁曰姚本云【㞕】先結反與屑</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:57:8:5</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">年七十㠯上【□】寡帛人二匹</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">年七十㠯上【寡】帛人二匹四</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:58:6:1</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">二</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">台齊王閎薨【□】年冬十月行</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">台齊王閎薨【二】年冬十月行</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:58:8:15</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">將軍㠯下皆【□】薪塞河隄作</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">將軍㠯下皆【薪】塞河隄作瓠</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:59:1:9</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">赦所過徒賜【□】獨高年米人</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">赦所過徒賜【獨】高年米人四</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:59:8:1a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">廣</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">上帝天也博【□】也𢎞大也休</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">上帝天也博【廣】也𢎞大也休</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:61:1:1a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">抵</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">【□】觸文說是也</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">者當也非謂【抵】觸文說是也</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:61:3:2a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">臨屯郡治東【□】縣去長安六</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">臨屯郡治東【縣】去長安六千</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:61:4:9a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">番音普安反【□】音弋支反霅</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">番音普安反【音】弋支反霅音</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:62:5:7</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">一</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">光集于靈壇【□】夜三燭服䖍</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">光集于靈壇【一】夜三燭服䖍</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:63:6:10a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">音疑其山九【□】形勢相似故</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">音疑其山九【形】勢相似故曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:64:3:15b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">師古曰樅音【□】松反作盛唐</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">師古曰樅音【千】松反作盛唐</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:65:3:17</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">租賦賜鰥寡【□】獨帛貧窮者</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">租賦賜鰥寡【獨】帛貧窮者粟</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:65:8:13</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">計反士或有【□】俗之累而立</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">計反士或有【俗】之累而立功</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:68:1:11a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">者也字則為【□】蒿之蒿或者</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">者也字則為【蒿】之蒿或者既</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:69:8:6a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">膢</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">宗廟故有貙【□】之祭也師古</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">宗廟故有貙【膢】之祭也師古</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:70:1:2a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">續</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰【□】五日衍五字</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">祭也師古曰【續】漢書作貙劉</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:71:8:1b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">日</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">出如血號一【□】□里師古曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">出如血號一【日】千里師古曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:71:8:2b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">如血號一□【□】里師古曰蹋</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">如血號一日【千】里師古曰蹋</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:79:3:19</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">戍</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">甲申脩封丙【□】䄠石閭夏四</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">甲申脩封丙【戍】䄠石閭夏四</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:80:8:21</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">閠</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">風發屋折木【□】</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">風發屋折木【閠】月諸邑公主</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:81:5:11a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">屈音丘勿反【□】音其勿反□</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">屈音丘勿反【音】其勿反𣯛音</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:81:5:7b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">𣯛</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">□音其勿反【□】音力之反死</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">反音其勿反【𣯛】音力之死者</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:85:7:9</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">高</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">承百王之弊【□】祖撥亂反正</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">承百王之弊【高】祖撥亂反正</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:88:8:11</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">時中尉為張【□】又按李廣傳</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">時中尉為張【又】按李廣傳廣</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:97:2:7b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">大鳥也一舉【□】里者非白鵠</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">大鳥也一舉【千】里者非白鵠</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:97:4:18a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">嵗</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰時帝年九【□】未能親耕帝</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰時帝年九【嵗】未能親耕帝</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:99:7:19</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">災害多今年【□】麥傷所振貸</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">災害多今年【麥】傷所振貸種</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:100:8:15</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">軍列侯中二【□】石以下及郎</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">軍列侯中二【千】石以下及郎</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:102:5:16a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">傅</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰賈誼作保【□】傳在禮大戴</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰賈誼作保【傅】傳在禮大戴</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:102:6:3a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">傅</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">帝自謂通保【□】傳未能有所</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">帝自謂通保【傅】傳未能有所</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:102:8:11</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">高</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">人郡國文學【□】□第□人賜</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">人郡國文學【高】第各一人賜</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:102:8:12</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">郡國文學□【□】第□人賜中</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">郡國文學高【第】各一人賜中</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:102:8:14</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">各</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">文學□□第【□】人賜中二千</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">國文學高第【各】一人賜中二</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:104:6:17a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">𣙜</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">攽曰予謂罷【□】酤官令民得</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">攽曰予謂罷【𣙜】酤官令民得</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:106:7:16a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">頟</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">適名建也龍【□】漢書夲或作</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">適名建也龍【頟】漢書夲或作</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:4:11</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">干</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">皆數以邪枉【□】輔政師古曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">皆數以邪枉【干】輔政師古曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:4:18b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">干</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">邪曲之事而【□】求也大將軍</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">邪曲之事而【干】求也大將軍</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:8:2</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">書</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">遺等交通私【□】□䖍曰外人</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">遺等交通私【書】服䖍曰外人</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:8:3a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">服</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">等交通私□【□】䖍曰外人主</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">等交通私書【服】䖍曰外人主</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:8:3b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">師</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">漢語字少君【□】古曰此杜延</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">漢語字少君【師】古曰此杜延</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:109:2:14</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">覺</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">者燕倉先發【□】□淳曰特為</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">者燕倉先發【覺】如淳曰特為</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:109:2:15a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">如</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">燕倉先發□【□】淳曰特為諸</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">燕倉先發覺【如】淳曰特為諸</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:109:6:2a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">石皆故吏二【□】石不以臧罪</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">石皆故吏二【千】石不以臧罪</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:110:1:1</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">迷</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">【□】惑失道前與</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">侯又曰燕王【迷】惑失道前與</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:112:5:21a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">史復間有所【□】今勑自上所</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">史復間有所【今】勑自上所賜</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:113:3:1b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">服</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">所著故曰元【□】其下汲黯傳</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">所著故曰元【服】其下汲黯傳</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:115:7:15</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">朝益國萬一【□】户賜錢二千</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">朝益國萬一【千】户賜錢二千</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:122:4:8</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">邊七郡郡二【□】騎擊之○臣</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">邊七郡郡二【千】騎擊之臣召</span></div>
+</div></div></details><details id="g-misanchor"><summary><span class='gname'>整段错位（锚定失败）</span><span class='muted'>21</span><span class='note' style='margin:0'>这一页与整理本对不上号（锚到了错的位置），不是逐字认错；转写本身多半是对的（殆知阁文渊阁光盘版（0249–0251，不含班馬異同） 21）</span></summary><div class='ents'><div class="ent">
+  
+  <div class="head"><span class="mono">03:44:3:13b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">遠</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">祀師古曰邈【□】絶之意詢問</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">祀師古曰邈【遠】絶之意詢問</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:44:4:5a</span> <span class='src auto'>symbol_shape</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">○</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">廼得孽子嘉【○】宋祁曰景德</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">廼得孽子嘉【宋】祁曰景德本</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:44:8:21</span> <span class='src auto'>match_ref</span>
+    <span class="kind">不同字</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">春</span>
+    <span class="k">整理本</span><span class="gl big">臣</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">君㠯奉周祀【春】</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">君㠯奉周祀【臣】瓉曰汲冡古</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:1</span> <span class='src auto'>match_ref</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">親</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">【親】省邊埀用事</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">親省邊埀用【事】所極李斐曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:2</span> <span class='src auto'>match_ref</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">省</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">親【省】邊埀用事所</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">親省邊埀用【事】所極李斐曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:3</span> <span class='src auto'>match_ref</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">邊</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">親省【邊】埀用事所極</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">親省邊埀用【事】所極李斐曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:4</span> <span class='src auto'>match_ref</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">埀</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">親省邊【埀】用事所極李</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">親省邊埀用【事】所極李斐曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:5</span> <span class='src auto'>match_ref</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">用</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">親省邊埀【用】事所極李斐</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">親省邊埀用【事】所極李斐曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:1:14b</span> <span class='src auto'>symbol_shape</span>
+    <span class="kind">我们有、整理本无</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">○</span>
+    <span class="k">整理本</span><span class="gl big">—</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">古曰逸詩也【○】劉攽曰予謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">古曰逸詩也【劉】攽曰予謂親</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:47:2:11</span> <span class='src auto'>witness3</span>
+    <span class="kind">整理本有、我们无（漏切）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">—</span>
+    <span class="k">整理本</span><span class="gl big">文頴曰䄠祭也晉灼曰䄠古禪字也臣瓉曰此年初祭泰畤於甘泉此祭天於文䄠也祭天則天文從故曰脩天文䄠也師古曰文晉二說是也朝日夕月即天文䄠之謂也</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">泰一脩天文【襢】辛卯夜若景</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">一脩天文襢【文頴曰䄠祭也晉灼曰䄠古禪字也臣瓉曰此年初祭泰畤於甘泉此祭天於文䄠也祭天則天文從故曰脩天文䄠也師古曰文晉二說是也朝日夕月即天文䄠之謂也】辛卯夜若景</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:1:1</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">屯</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">【□】五原二□春</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">侈也發謫戍【屯】五原二年春</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:2:2</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">年</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">□五原二【□】春行幸東海</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">戍屯五原二【年】春行幸東海</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:3:1</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">出</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">將軍三萬騎【□】酒泉與右賢</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">將軍三萬騎【出】酒泉與右賢</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:3:16b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">國去長安八【□】餘里師古曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">國去長安八【千】餘里師古曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:4:1a</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">即</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">餘里師古曰【□】祁連山也匈</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">餘里師古曰【即】祁連山也匈</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:4:1b</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">祁</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">謂天為祁連【□】音巨夷反今</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">謂天為祁連【祁】音巨夷反今</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:5:16</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">千</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">陵將歩兵五【□】人出居延北</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">陵將歩兵五【千】人出居延北</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:73:7:3</span> <span class='src auto'>match_ref</span>
+    <span class="kind">整理本有、我们无（漏切）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">—</span>
+    <span class="k">整理本</span><span class="gl big">文頴曰始漢家于道中祠排禍咎移之於行人百姓以其不經今止之也師古曰文說非也秘祝移過文帝久已除之今此總禁百姓巫覡於道中祠祭者耳</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">禁巫祠道中【者】大捜臣瓉曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">巫祠道中者【文頴曰始漢家于道中祠排禍咎移之於行人百姓以其不經今止之也師古曰文說非也秘祝移過文帝久已除之今此總禁百姓巫覡於道中祠祭者耳】大捜臣瓉曰</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:96:3:2</span> <span class='src auto'>match_ref</span>
+    <span class="kind">整理本有、我们无（漏切）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">—</span>
+    <span class="k">整理本</span><span class="gl big">劉攽曰是年二月有赦紀失載宣紀及丙吉傳可考</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">夏六月赦天【下】秋七月有星</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">六月赦天下【劉攽曰是年二月有赦紀失載宣紀及丙吉傳可考】秋七月有星</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:96:5:9</span> <span class='src auto'>match_ref</span>
+    <span class="kind">整理本有、我们无（漏切）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">—</span>
+    <span class="k">整理本</span><span class="gl big">起雲陵文頴曰倢伃先葬於雲陽是以就雲陽為</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">倢伃為皇太【后】起雲陵冬匈</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">伃為皇太后【起雲陵文頴曰倢伃先葬於雲陽是以就雲陽為】起雲陵冬匈</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:114:5:14</span> <span class='src guess'>未放行</span>
+    <span class="kind">无法辨认</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">□</span>
+    <span class="k">整理本</span><span class="gl big">日</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">令天下酺五【□】甲戌丞相千</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">令天下酺五【日】甲戌丞相千</span></div>
+</div></div></details><details id="g-gap"><summary><span class='gname'>增删（脱衍）</span><span class='muted'>63</span><span class='note' style='margin:0'>刻本多出或整理本多出，多半是漏切/两字并一格，或整理本据他本补字（殆知阁文渊阁光盘版（0249–0251，不含班馬異同） 63）</span></summary><div class='ents'><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:3:5:20a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">號始起於此【○】劉攽曰封禪</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">號始起於此【劉】攽曰封禪書</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:5:7:20b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">耳非止祈農【○】劉攽曰為音</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">耳非止祈農【劉】攽曰為音于</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">曲加禮</span>
+    <span class="muted">3 字</span>
+    <span class="mono">03:5:8:8b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">事曲加以禮【耳】如淳曰祭禮</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曲加以禮耳【曲加禮】如淳曰祭禮</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:15:1:13b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">淬音千内反【○】劉攽曰予謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">淬音千内反【劉】攽曰予謂救</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:15:7:21a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">止匈奴之冦【○】劉攽曰予謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">止匈奴之冦【劉】攽曰予謂治</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:16:5:5a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">遠致誤後學【○】宋祁曰舊本</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">遠致誤後學【宋】祁曰舊本正</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">師古曰逋亡也乆官物亡匿不還者皆謂之逋逋音布胡反</span>
+    <span class="muted">23 字</span>
+    <span class="mono">03:23:6:3</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">㠯前皆勿聽【治】秋匈奴入遼</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">前皆勿聽治【師古曰逋亡也乆官物亡匿不還者皆謂之逋逋音布胡反】秋匈奴入遼</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:29:5:1a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">重為一貤也【○】宋祁曰貤音</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">重為一貤也【宋】祁曰貤音難</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">南越獻馴象</span>
+    <span class="muted">5 字</span>
+    <span class="mono">03:33:1:6b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰在朔方北【也】應劭曰馴者</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">在朔方北也【南越獻馴象】應劭曰馴者</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">晉灼曰乘𮪍諸從者師古曰流俗書本乘上或有公字非也復人妄加之宋祁曰百金新本無百字</span>
+    <span class="muted">38 字</span>
+    <span class="mono">03:38:1:5</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">至乘從者【帛】蠻夷錦各有</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">至乘從者帛【晉灼曰乘𮪍諸從者師古曰流俗書本乘上或有公字非也復人妄加之宋祁曰百金新本無百字】蠻夷錦各有</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:48:8:4b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">予謂瓉說是【○】宋祁曰戈船</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">予謂瓉說是【宋】祁曰戈船將</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:49:2:17b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">古曰□音賴【○】宋祁曰注文</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">古曰瀬音賴【宋】祁曰注文吳</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:49:5:6b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">即今之廣州【○】宋祁曰刋誤</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">即今之廣州【宋】祁曰刋誤本</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">煌郡</span>
+    <span class="muted">2 字</span>
+    <span class="mono">03:52:7:21</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">泉地置張掖【敦】師古曰敦音</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">地置張掖敦【煌郡】師古曰敦音</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">文頴曰嵩高也在潁川陽城縣</span>
+    <span class="muted">12 字</span>
+    <span class="mono">03:54:3:16</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">華山至於中【嶽】獲駮麃見夏</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">山至於中嶽【文頴曰嵩高也在潁川陽城縣】獲駮麃見夏</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:54:7:16a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">之非當時文【○】劉攽曰此石</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">之非當時文【劉】攽曰此石本</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:56:7:21a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰八方之神【○】劉攽曰八神</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰八方之神【劉】攽曰八神則</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:57:2:6a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">嵗者三是也【○】宋祁曰姚本</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">嵗者三是也【宋】祁曰姚本云</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:58:3:8b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">也音其列反【○】宋祁曰絫縣</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">也音其列反【宋】祁曰絫縣舊</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">歴獨鹿鳴澤</span>
+    <span class="muted">5 字</span>
+    <span class="mono">03:62:3:4b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">安定朝郍縣【也】服䖍曰獨鹿</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">定朝郍縣也【歴獨鹿鳴澤】服䖍曰獨鹿</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">自</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:62:3:20b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">郡廼縣北界【也】代而還幸河</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">廼縣北界也【自】代而還幸河</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:63:6:20a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">故曰九嶷山【○】宋祁曰舊本</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">故曰九嶷山【宋】祁曰舊本是</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:64:7:3a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">諸州計帳也【○】宋祁曰南本</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">諸州計帳也【宋】祁曰南本無</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">會大海氣</span>
+    <span class="muted">4 字</span>
+    <span class="mono">03:65:1:2b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰輯與集【同】鄭氏曰會合</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰輯與集同【會大海氣】鄭氏曰會合</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">㠯合泰山</span>
+    <span class="muted">4 字</span>
+    <span class="mono">03:65:1:13b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">神之氣并祭【之】師古曰集江</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">之氣并祭之【㠯合泰山】師古曰集江</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:69:8:19b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">臘音來盍反【○】劉攽</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">臘音來盍反【劉】攽曰膢五日</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">漢書作貙劉膢劉義各通耳臘者冬至後臘祭百神也臘音來盍反劉攽曰膢</span>
+    <span class="muted">30 字</span>
+    <span class="mono">03:70:1:2a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰【□】五日衍五字</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">也師古曰續【漢書作貙劉膢劉義各通耳臘者冬至後臘祭百神也臘音來盍反劉攽曰膢】五日衍五字</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">西北至盧</span>
+    <span class="muted">4 字</span>
+    <span class="mono">03:71:1:17b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">師古曰棝音【固】朐服䖍曰匈</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">古曰棝音固【西北至盧】朐服䖍曰匈</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:78:1:19a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">褭音奴了反【○】劉攽曰按元</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">褭音奴了反【劉】攽曰按元封</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">之罘</span>
+    <span class="muted">2 字</span>
+    <span class="mono">03:78:7:21</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">盛山其音同【登】晉灼曰地理</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">山其音同登【之罘】晉灼曰地理</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">孤</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:79:1:13</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">五千錢鰥寡【孤】獨帛人一匹</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">五千錢鰥寡【獨】帛人一匹四</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">反</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:81:5:11b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">反□音力之【反】死者數萬人</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">反𣯛音力之【死】者數萬人庚</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:84:6:16b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">莽音莫户反【○】宋祁曰案馬</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">莽音莫户反【宋】祁曰案馬亦</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">六經表章</span>
+    <span class="muted">4 字</span>
+    <span class="mono">03:86:1:5b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">諸子雜說違【背】六經師古曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">子雜說違背【六經表章】六經師古曰</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">遂疇咨</span>
+    <span class="muted">3 字</span>
+    <span class="mono">03:86:1:18b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">書春秋禮樂【也】海内舉其俊</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">春秋禮樂也【遂疇咨】海内舉其俊</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:88:2:8</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">紀建元元年【○】劉攽云云○</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">紀建元元年【劉】攽云云臣照</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:88:2:13</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">○劉攽云云【○】臣照按攽論</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">年劉攽云云【臣】照按攽論當</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:88:5:15</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">不害書執術【○】監本訛執衞</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">不害書執術【監】本訛執衞宋</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:88:7:11</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">為車騎將軍【○】臣召南按公</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">為車騎將軍【臣】召南按公卿</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:89:3:17</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">韓稜龍淵劒【○】章訛帝今改</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">韓稜龍淵劒【章】訛帝今改正</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:89:5:8</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">屬國以處之【○】臣召南按杜</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">屬國以處之【臣】召南按杜佑</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:90:5:7</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">故安圍枹罕【○】胡三省曰故</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">故安圍枹䍐【胡】三省曰故安</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:90:8:9</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">史部十三州【○】監本訛十二</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">史部十三州【監】本訛十二州</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:91:4:14</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">索踰侈者也【○】顧炎武曰此</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">索踰侈者也【顧】炎武曰此與</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:91:6:21</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">即祁連山也【○】臣召南按晉</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">即祁連山也【臣】召南按晉灼</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:92:4:8</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">北地祠常山【○】臣召南按此</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">北地祠常山【臣】召南按此北</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:92:6:17</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">萬減死一等【○】臣浩按此文</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">萬減死一等【臣】浩按此文天</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:93:3:5</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">也後元元年【○】王禕曰武帝</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">也後元元年【王】禕曰武帝沿</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">有奇異得幸</span>
+    <span class="muted">5 字</span>
+    <span class="mono">03:94:7:21</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">或並從女本【以】師古曰謂望</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">並從女本以【有奇異得幸】師古曰謂望</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:102:7:7b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">猶未能明也【○】劉攽曰予謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">猶未能明也【劉】攽曰予謂瓉</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本多出</span>
+    <span class="gl big">一</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:102:8:14</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">文學□□第【□】人賜中二千</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">文學高第各【一】人賜中二千</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:104:6:10a</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">取今始復舊【○】劉攽曰予謂</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">取今始復舊【劉】攽曰予謂罷</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:110:6:7b</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">吏所執持者【○】劉攽曰在吏</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">吏所執持者【劉】攽曰在吏謂</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:120:2:9</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">發軍屯西河【○】監本訛屯河</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">發軍屯西河【監】本訛屯河西</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:120:3:9</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">鉤盾弄田注【○】臣召南按百</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">鉤盾弄田注【臣】召南按百官</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:120:6:8</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">男子張延年【○】通鑑考異曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">男子張延年【通】鑑考異曰紀</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:120:8:16</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">安為桑樂侯【○】臣召南按驃</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">安為桑樂侯【臣】召南按驃騎</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:121:3:7</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">儋耳眞番郡【○】臣召南按儋</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">儋耳眞番郡【臣】召南按儋耳</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:121:6:8</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">輔太常徒注【○】胡三省曰此</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">輔太常徒注【胡】三省曰此刑</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:121:8:13</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">叔粟當賦注【○】顧炎武曰漢</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">叔粟當賦注【顧】炎武曰漢時</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:122:4:12</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">二□騎擊之【○】臣召南按匈</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">二千騎擊之【臣】召南按匈奴</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:122:7:12</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">五校作治注【○】王禕曰五校</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">五校作治注【王】禕曰五校謂</span></div>
+</div><div class="ent gap">
+  <div class="head"><span class="gapverb">整理本无（刻本多出）</span>
+    <span class="gl big">○</span>
+    <span class="muted">1 字</span>
+    <span class="mono">03:123:1:11</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">屬鬱林牂牁【○】臣召南按此</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">屬鬱林牂牁【臣】召南按此文</span></div>
+</div></div></details><details id="g-variant"><summary><span class='gname'>异体（关系图已收）</span><span class='muted'>17</span><span class='note' style='margin:0'>异体关系图已收，同字异形（殆知阁文渊阁光盘版（0249–0251，不含班馬異同） 17）</span></summary><div class='ents'><div class="ent">
+  
+  <div class="head"><span class="mono">03:2:8:2</span> <span class='src auto'>seal</span>
+    <span class="kind">异体 → 整理本正字</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">爲</span>
+    <span class="k">整理本</span><span class="gl big">為</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">膠東王七歲【爲】皇太子母為</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">膠東王七歲【為】皇太子母為</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:2:8:12</span> <span class='src auto'>seal</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">歲</span>
+    <span class="k">整理本</span><span class="gl big">嵗</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">為皇后十六【歲】後三年正月</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">為皇后十六【嵗】後三年正月</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:26:3:9</span> <span class='src auto'>group_flow</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">衛</span>
+    <span class="k">整理本</span><span class="gl big">衞</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">大旱大將軍【衛】青將六將軍</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">大旱大將軍【衞】青將六將軍</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:40:6:6b</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">任在使者分【別】之詳問隱處</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">任在使者分【别】之詳問隱處</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:46:4:5b</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">揖日月此又【別】儀詔曰朕㠯</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">揖日月此又【别】儀詔曰朕㠯</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:49:4:6</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰亦越人也【別】將巴蜀罪人</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰亦越人也【别】將巴蜀罪人</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:71:5:18a</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">制每塞要處【別】築為城置人</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">制每塞要處【别】築為城置人</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:78:2:11b</span> <span class='src auto'>group_flow</span>
+    <span class="kind">异体 → 整理本正字</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">叙</span>
+    <span class="k">整理本</span><span class="gl big">敘</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">之耳故詔先【叙】三瑞下乃云</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">之耳故詔先【敘】三瑞下乃云</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:81:7:6b</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">加其上黄以【別】之御史大夫</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">加其上黄以【别】之御史大夫</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:89:2:5</span> <span class='src auto'>group_flow</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">衛</span>
+    <span class="k">整理本</span><span class="gl big">衞</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">俱為東西宫【衛】尉者也此文</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">俱為東西宫【衞】尉者也此文</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:89:2:15</span> <span class='src auto'>group_flow</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">衛</span>
+    <span class="k">整理本</span><span class="gl big">衞</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">文當云長樂【衛】尉訛作中尉</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">文當云長樂【衞】尉訛作中尉</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:90:5:6</span> <span class='src auto'>edge_pair</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">罕</span>
+    <span class="k">整理本</span><span class="gl big">䍐</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">攻故安圍枹【罕】○胡三省曰</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">攻故安圍枹【䍐】胡三省曰故</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:92:8:6</span> <span class='src auto'>ref_lib</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">減</span>
+    <span class="k">整理本</span><span class="gl big">减</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">贖錢五十萬【減】死一等二文</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">贖錢五十萬【减】死一等二文</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:99:6:2</span> <span class='src auto'>group_flow</span>
+    <span class="kind">同组异形（方向不明）</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">衛</span>
+    <span class="k">整理本</span><span class="gl big">衞</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">辟彊守長樂【衛】尉師古曰長</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">辟彊守長樂【衞】尉師古曰長</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:107:1:18a</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">此既地名無【別】指義各依書</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">此既地名無【别】指義各依書</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:108:8:10b</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">曰此杜延年【別】自一人非下</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">曰此杜延年【别】自一人非下</span></div>
+</div><div class="ent">
+  
+  <div class="head"><span class="mono">03:111:5:21b</span> <span class='src auto'>match_ref</span>
+    <span class="kind">异体/繁体 → 简体</span>
+    <span class="wit">殆知阁文渊阁光盘版（0249–0251，不含班馬異同）</span> </div>
+  <div class="pair"><span class="k">刻本</span><span class="gl big">別</span>
+    <span class="k">整理本</span><span class="gl big">别</span></div>
+  <div class="ctx"><span class="k">我们</span><span class="gl">太常主諸陵【別】治其縣爵秩</span></div>
+  <div class="ctx"><span class="k">整理本</span><span class="gl">太常主諸陵【别】治其縣爵秩</span></div>
+</div></div></details></section>
+<footer>JSON 正本同目录同名 .json · 深链指向 （未配置控制台地址，也没有截图）</footer>
+</body></html>
