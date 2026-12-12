@@ -1,0 +1,55 @@
+{
+ "book": "09",
+ "n": 61,
+ "by_reason": {
+  "seg_defect": 18,
+  "seg_page_unaligned": 11,
+  "occluded_with_ref": 6,
+  "lib_unrecognized": 5,
+  "near_form_guard": 5,
+  "lib_sparse_dissent": 4,
+  "occluded_no_ref": 3,
+  "symbol_cell": 3,
+  "group_abstain": 2,
+  "ref_lacuna": 2,
+  "hard_pair": 1,
+  "lib_missing": 1
+ },
+ "algo": 29,
+ "algo_pages": {
+  "2": [
+   "09:2:1:4 seg_defect 庫",
+   "09:2:4:10 seg_defect ",
+   "09:2:4:19 seg_defect 呈",
+   "09:2:6:12b seg_defect 四",
+   "09:2:6:15a seg_page_unaligned 堂",
+   "09:2:6:16a seg_page_unaligned 呈",
+   "09:2:6:18b seg_page_unaligned 禜",
+   "09:2:6:19a seg_page_unaligned 夀",
+   "09:2:6:19b seg_defect 言",
+   "09:2:6:20 seg_defect 女",
+   "09:2:6:21 seg_defect 邰",
+   "09:2:7:5b seg_defect 俫",
+   "09:2:8:1b seg_defect 古",
+   "09:2:8:3a seg_defect 俫"
+  ],
+  "12": [
+   "09:12:3:-2 seg_defect 南",
+   "09:12:3:-1a seg_page_unaligned 乍",
+   "09:12:3:1b seg_defect 王",
+   "09:12:3:3a seg_page_unaligned 斗",
+   "09:12:3:7a seg_defect 母",
+   "09:12:3:9a seg_defect 口",
+   "09:12:3:4 seg_defect 二",
+   "09:12:3:6 seg_defect 十",
+   "09:12:3:10 seg_defect 畤",
+   "09:12:3:11 seg_page_unaligned 慶",
+   "09:12:3:20 seg_page_unaligned 内",
+   "09:12:8:4b seg_page_unaligned 謁",
+   "09:12:8:5b seg_page_unaligned 也",
+   "09:12:8:6a seg_page_unaligned 聶",
+   "09:12:8:7 seg_defect 一"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

@@ -1,0 +1,76 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+11:2:1:1	seg_defect	Category.SEGMENTATION	CV2	bleed	欽	欽	算法再处理
+11:2:1:2	occluded_with_ref	Category.OCCLUSION	GM4		定	定	留人审
+11:2:1:3	occluded_with_ref	Category.OCCLUSION	GM4		四	四	留人审
+11:2:1:4	seg_defect	Category.SEGMENTATION	CV2	merged	庫	庫	算法再处理
+11:2:1:5	occluded_with_ref	Category.OCCLUSION	GM4		全	全	留人审
+11:2:1:6	occluded_with_ref	Category.OCCLUSION	GM4		書	書	留人审
+11:2:3:13	seg_defect	Category.SEGMENTATION	CV2	bleed	令	令	算法再处理
+11:2:4:8	ref_final_diff	Category.MISMATCH	CV4	書>讐	讐	書	留人审
+11:2:4:18	lib_sparse_dissent	Category.GLYPH_LIB	CV3	師>鹽	鹽	師	留人审
+11:2:4:19	seg_defect	Category.SEGMENTATION	CV2	bleed	呈	古	算法再处理
+11:2:4:20	lib_sparse_dissent	Category.GLYPH_LIB	CV3	注>二	二	注	留人审
+11:5:1:12b	ref_lacuna	Category.REFERENCE	CV4	U+EB25	孤		留人审
+11:5:4:3a	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+11:38:1:1	seg_defect	Category.SEGMENTATION	CV2	bleed	由		算法再处理
+11:38:1:2	seg_defect	Category.SEGMENTATION	CV2	merged	向		算法再处理
+11:38:1:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	續		算法再处理
+11:38:1:5	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	身		算法再处理
+11:38:2:1	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	畢		算法再处理
+11:38:2:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	栢		算法再处理
+11:38:2:5	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	陽		算法再处理
+11:38:3:1	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	朱		算法再处理
+11:38:3:2	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	折		算法再处理
+11:38:3:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	東		算法再处理
+11:38:3:5	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	不		算法再处理
+11:38:4:2	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	譽		算法再处理
+11:38:4:3	seg_defect	Category.SEGMENTATION	CV2	bleed	正		算法再处理
+11:38:4:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	西		算法再处理
+11:38:5:1a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	師		算法再处理
+11:38:5:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	譽		算法再处理
+11:38:5:3a	seg_defect	Category.SEGMENTATION	CV2	merged	旦		算法再处理
+11:38:5:3b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	戈		算法再处理
+11:38:6:1a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	於		算法再处理
+11:38:6:1b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	反		算法再处理
+11:38:6:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	虚		算法再处理
+11:38:7:4a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	師		算法再处理
+11:38:7:4b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	雒		算法再处理
+11:38:7:5b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	陶		算法再处理
+11:38:7:6a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	旦		算法再处理
+11:38:7:6b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	己		算法再处理
+11:38:7:1	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	栢		算法再处理
+11:38:7:2	seg_page_unaligned	Category.SEGMENTATION	CV2	11:38	壬		算法再处理
+11:38:7:3	seg_defect	Category.SEGMENTATION	CV2	merged	退		算法再处理
+11:38:7:9	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+11:52:3:6	seg_defect	Category.SEGMENTATION	CV2	bleed	卞		算法再处理
+11:52:3:8	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	甫		算法再处理
+11:52:3:9	seg_defect	Category.SEGMENTATION	CV2	merged	公		算法再处理
+11:52:3:14	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	扶		算法再处理
+11:52:4:7a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	沃		算法再处理
+11:52:4:13a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	髙		算法再处理
+11:52:4:13b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	子		算法再处理
+11:52:4:14a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	圉		算法再处理
+11:52:4:3	seg_defect	Category.SEGMENTATION	CV2	bleed	卞		算法再处理
+11:52:4:4	seg_defect	Category.SEGMENTATION	CV2	merged	大		算法再处理
+11:52:4:5	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	彭		算法再处理
+11:52:4:6	seg_defect	Category.SEGMENTATION	CV2	merged	旱		算法再处理
+11:52:5:13a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	師		算法再处理
+11:52:5:13b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	授		算法再处理
+11:52:5:14b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	興		算法再处理
+11:52:5:15b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	候		算法再处理
+11:52:5:9	seg_defect	Category.SEGMENTATION	CV2	clipped	一		算法再处理
+11:52:6:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	豕		算法再处理
+11:52:6:5	seg_defect	Category.SEGMENTATION	CV2	merged	吾		算法再处理
+11:52:6:6	seg_defect	Category.SEGMENTATION	CV2	bleed	正		算法再处理
+11:52:6:13	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	同		算法再处理
+11:52:7:15	seg_defect	Category.SEGMENTATION	CV2	merged	高		算法再处理
+11:52:7:16	seg_defect	Category.SEGMENTATION	CV2	merged	上		算法再处理
+11:52:7:17	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	圉		算法再处理
+11:52:8:13a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	髙		算法再处理
+11:52:8:13b	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	子		算法再处理
+11:52:8:14a	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	圉		算法再处理
+11:52:8:3	seg_defect	Category.SEGMENTATION	CV2	merged	西		算法再处理
+11:52:8:4	seg_page_unaligned	Category.SEGMENTATION	CV2	11:52	勿		算法再处理
+11:52:8:12	seg_defect	Category.SEGMENTATION	CV2	bleed	一		算法再处理
+11:177:4:4	lib_missing	Category.GLYPH_LIB	CV4	漬	潰	漬	留人审
+11:180:7:4	lib_missing	Category.GLYPH_LIB	CV4	疌	走	疌	留人审
