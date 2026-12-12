@@ -4,7 +4,7 @@
  "by_reason": {
   "hard_pair": 42,
   "ref_lacuna": 32,
-  "lib_sparse_dissent": 30,
+  "lib_sparse_dissent": 29,
   "lib_missing": 24,
   "group_demoted": 20,
   "group_abstain": 14,
@@ -12,8 +12,8 @@
   "seg_defect": 10,
   "ref_ocr_diff": 10,
   "near_form_guard": 9,
+  "lib_unrecognized": 9,
   "ref_gap": 8,
-  "lib_unrecognized": 8,
   "occluded_with_ref": 7,
   "seg_col_unaligned": 6,
   "symbol_cell": 1,
