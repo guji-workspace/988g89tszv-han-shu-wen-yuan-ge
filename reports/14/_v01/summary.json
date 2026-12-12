@@ -1,0 +1,48 @@
+{
+ "book": "14",
+ "n": 118,
+ "by_reason": {
+  "seg_defect": 26,
+  "lib_missing": 20,
+  "hard_pair": 13,
+  "variant_pair": 11,
+  "ref_lacuna": 10,
+  "lib_sparse_dissent": 8,
+  "group_demoted": 8,
+  "ref_gap": 7,
+  "near_form_guard": 3,
+  "ref_final_diff": 3,
+  "garble_gate": 2,
+  "group_conflict": 2,
+  "symbol_cell": 2,
+  "lib_unrecognized": 2,
+  "seg_col_unaligned": 1
+ },
+ "algo": 19,
+ "algo_pages": {
+  "2": [
+   "14:2:1:1 seg_defect 讒",
+   "14:2:1:2 seg_defect 星",
+   "14:2:1:4 seg_defect 賊",
+   "14:2:1:5 seg_defect 鼻",
+   "14:2:1:6 seg_defect 鳳",
+   "14:2:2:2 seg_defect 泗",
+   "14:2:2:3 seg_defect 冀",
+   "14:2:2:4 seg_defect 𬃷",
+   "14:2:2:8 seg_defect 長",
+   "14:2:3:6 seg_defect 令",
+   "14:2:5:6 seg_defect 璽"
+  ],
+  "93": [
+   "14:93:8:1 seg_defect 昌",
+   "14:93:8:2 seg_defect 與",
+   "14:93:8:3 seg_defect 兮",
+   "14:93:8:5 seg_defect 十",
+   "14:93:8:6 seg_defect 月",
+   "14:93:8:8 seg_defect 半",
+   "14:93:8:9 seg_col_unaligned 乃",
+   "14:93:8:11 seg_defect 吐"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}

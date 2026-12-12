@@ -1,0 +1,179 @@
+cell	pending_reason	category	owner	detail	char	ref	去向
+30:2:1:1	seg_defect	Category.SEGMENTATION	CV2	bleed	發		算法再处理
+30:2:1:2	seg_defect	Category.SEGMENTATION	CV2	bleed	䑕		算法再处理
+30:2:1:3	seg_defect	Category.SEGMENTATION	CV2	bleed	書	書	算法再处理
+30:2:1:4	seg_defect	Category.SEGMENTATION	CV2	clipped	寶		算法再处理
+30:2:1:5	seg_col_unaligned	Category.SEGMENTATION	CV2	30:2:1	綝		算法再处理
+30:2:1:6	seg_col_unaligned	Category.SEGMENTATION	CV2	30:2:1	盟		算法再处理
+30:2:2:2	seg_defect	Category.SEGMENTATION	CV2	bleed	侍	前	算法再处理
+30:2:2:3	seg_defect	Category.SEGMENTATION	CV2	bleed	驥	漢	算法再处理
+30:2:2:4	seg_defect	Category.SEGMENTATION	CV2	bleed	奮	書	算法再处理
+30:2:2:5	seg_defect	Category.SEGMENTATION	CV2	bleed	究	卷	算法再处理
+30:2:2:6	lib_unrecognized	Category.GLYPH_LIB	CV3	lib_diff:四	索	四	留人审
+30:2:2:7	lib_sparse_dissent	Category.GLYPH_LIB	CV3	十>曰	曰	十	留人审
+30:2:2:8	lib_sparse_dissent	Category.GLYPH_LIB	CV3	九>蠻	蠻	九	留人审
+30:2:3:3	ref_gap	Category.REFERENCE	CV4		其		留人审
+30:2:3:6	seg_defect	Category.SEGMENTATION	CV2	clipped	干		算法再处理
+30:2:3:10	ref_gap	Category.REFERENCE	CV4		麗		留人审
+30:2:5:4	seg_defect	Category.SEGMENTATION	CV2	bleed	鼂	鼂	算法再处理
+30:6:1:13b	lib_missing	Category.GLYPH_LIB	CV4	睡	睦	睡	留人审
+30:6:1:21a	lib_missing	Category.GLYPH_LIB	CV4	睫	耿	睫	留人审
+30:7:8:19b	ref_lacuna	Category.REFERENCE	CV4	U+EBE4	撃		留人审
+30:8:2:5b	ref_gap	Category.REFERENCE	CV4		宗		留人审
+30:11:8:18b	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:14:8:1a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	反>及	及	反	留人审
+30:14:8:18	lib_missing	Category.GLYPH_LIB	CV4	盎	卷	盎	留人审
+30:16:5:21a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	凡>几	几	凡	留人审
+30:17:5:4	group_conflict	Category.GROUP	CV4	wj:review	問	問	留人审
+30:17:8:12	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+30:19:2:2	seg_defect	Category.SEGMENTATION	CV2	bleed	博	博	算法再处理
+30:21:5:9a	ref_lacuna	Category.REFERENCE	CV4	U+EBF7	甌		留人审
+30:21:5:2	ref_lacuna	Category.REFERENCE	CV4	U+EBF7	㣲		留人审
+30:21:8:7	variant_pair	Category.VARIANT	CV4	兹/茲	兹	茲	留人审
+30:25:1:2	lib_sparse_dissent	Category.GLYPH_LIB	CV3	當>曹	曹	當	留人审
+30:25:1:3	lib_sparse_dissent	Category.GLYPH_LIB	CV3	一>里	里	一	留人审
+30:27:4:17a	hard_pair	Category.HARD_PAIR	CV4	日/曰	日	曰	留人审
+30:30:1:6a	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:30:1:1	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:30:6:12	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:33:2:4a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:33:2:6a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>邢	邢	祁	留人审
+30:35:1:2a	ref_lacuna	Category.REFERENCE	CV4	U+EEAF	遮		留人审
+30:36:3:11a	near_form_guard	Category.NEAR_FORM	CV4	人/入	人	入	留人审
+30:36:5:1a	lib_missing	Category.GLYPH_LIB	CV4	贖	購	贖	留人审
+30:36:5:4b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	價>償	償	價	留人审
+30:36:5:8a	group_abstain	Category.GROUP	CV4	jys:lift	巳	上	留人审
+30:36:5:9b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	説>訓	訓	説	留人审
+30:38:1:1	variant_pair	Category.VARIANT	CV4	虚/虛	虚	虛	留人审
+30:38:7:11b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	果>梁	梁	果	留人审
+30:39:4:16	lib_missing	Category.GLYPH_LIB	CV4	𠋫	緱	𠋫	留人审
+30:40:2:8	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+30:40:5:4a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	意>吾	吾	意	留人审
+30:40:5:15b	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:40:5:17b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>鄴	鄴	祁	留人审
+30:40:7:1b	lib_missing	Category.GLYPH_LIB	CV4	𠋫	假	𠋫	留人审
+30:41:6:5	lib_sparse_dissent	Category.GLYPH_LIB	CV3	高>尚	尚	高	留人审
+30:41:8:5a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:41:8:10b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	爭>乎	乎	爭	留人审
+30:41:8:12b	ref_ocr_diff	Category.MISMATCH	CV4	下>卜	卜	下	留人审
+30:43:4:3	variant_pair	Category.VARIANT	CV4	隠/𨼆	𨼆	隠	留人审
+30:44:3:20b	ref_lacuna	Category.REFERENCE	CV4		等	〓	留人审
+30:44:7:9	lib_sparse_dissent	Category.GLYPH_LIB	CV3	高>尚	尚	高	留人审
+30:46:4:1	hard_pair	Category.HARD_PAIR	CV4	日	日	日	留人审
+30:46:4:19	lib_missing	Category.GLYPH_LIB	CV4	㓕	城	㓕	留人审
+30:47:4:19	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+30:49:8:4a	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+30:52:2:17	lib_sparse_dissent	Category.GLYPH_LIB	CV3	妄>妄	妄	妄	留人审
+30:52:4:7a	ref_gap	Category.REFERENCE	CV4		仲		留人审
+30:52:4:7b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	殺>假	假	殺	留人审
+30:53:7:5b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	關>閼	閼	關	留人审
+30:54:3:7b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	無>飯	飯	無	留人审
+30:54:6:10	near_form_guard	Category.NEAR_FORM	CV4	大/太	太	大	留人审
+30:56:2:6	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+30:56:7:3	lib_missing	Category.GLYPH_LIB	CV4	屮	歩	屮	留人审
+30:56:8:20	near_form_guard	Category.NEAR_FORM	CV4	大/太	太	大	留人审
+30:56:8:21	near_form_guard	Category.NEAR_FORM	CV4	夫	夫	夫	留人审
+30:58:4:9b	variant_pair	Category.VARIANT	CV4	邉/邊	邊	邉	留人审
+30:60:6:1a	ref_gap	Category.REFERENCE	CV4		乙		留人审
+30:62:5:20	group_demoted	Category.GROUP	CV4	yh:review	還	還	留人审
+30:65:8:3	lib_unrecognized	Category.GLYPH_LIB	CV3	clear:漢	漢	漢	留人审
+30:65:8:7	near_form_guard	Category.NEAR_FORM	CV4	十	十	十	留人审
+30:70:4:5	seg_defect	Category.SEGMENTATION	CV2	bleed	大	大	算法再处理
+30:70:6:13b	garble_gate	Category.GLYPH_LIB	CV4		青	音	留人审
+30:70:6:14b	lib_missing	Category.GLYPH_LIB	CV4	褚	借	褚	留人审
+30:70:6:16a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	音>昔	昔	音	留人审
+30:70:6:16b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	音>青	青	音	留人审
+30:70:6:21a	garble_gate	Category.GLYPH_LIB	CV4		阜	韋	留人审
+30:70:7:19a	variant_pair	Category.VARIANT	CV4	榖/穀	穀	榖	留人审
+30:70:8:3a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	郎>卽	卽	郎	留人审
+30:70:8:14b	ref_gap	Category.REFERENCE	CV4		灼		留人审
+30:70:8:17a	lib_missing	Category.GLYPH_LIB	CV4	調	洞	調	留人审
+30:70:8:18a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	選>隱	隱	選	留人审
+30:70:8:18b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>仲	仲	祁	留人审
+30:70:8:20a	ref_gap	Category.REFERENCE	CV4		丹		留人审
+30:70:8:21a	ref_gap	Category.REFERENCE	CV4		彼		留人审
+30:70:8:21b	ref_gap	Category.REFERENCE	CV4		胄		留人审
+30:71:2:12b	lib_missing	Category.GLYPH_LIB	CV4	逹	連	逹	留人审
+30:71:2:17a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:71:2:19a	ref_gap	Category.REFERENCE	CV4		卯		留人审
+30:71:6:10a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>神	神	祁	留人审
+30:71:7:16a	variant_pair	Category.VARIANT	CV4	圈/圏	圏	圈	留人审
+30:73:1:1b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	音>龠	龠	音	留人审
+30:73:1:2a	lib_missing	Category.GLYPH_LIB	CV4	亟	欒	亟	留人审
+30:73:1:3a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	急>忽	忽	急	留人审
+30:73:1:16a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	古>占	占	古	留人审
+30:73:1:17b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	文>丈	丈	文	留人审
+30:73:1:18a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	文>人	人	文	留人审
+30:73:6:14a	group_demoted	Category.GROUP	CV4	wj:review	問	問	留人审
+30:73:6:4	group_conflict	Category.GROUP	CV4	wj:review	問	問	留人审
+30:74:4:11	lib_sparse_dissent	Category.GLYPH_LIB	CV3	郎>即	即	郎	留人审
+30:75:3:19b	ref_ocr_diff	Category.MISMATCH	CV4	傳>傅	傅	傳	留人审
+30:75:5:5a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:77:2:1	group_abstain	Category.GROUP	CV4	dt:lift	太	大	留人审
+30:77:5:3a	group_abstain	Category.GROUP	CV4	wyu:lift	王	玉	留人审
+30:77:5:5a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	不>木	木	不	留人审
+30:77:8:1b	lib_missing	Category.GLYPH_LIB	CV4	抔	採	抔	留人审
+30:77:8:3b	ref_gap	Category.REFERENCE	CV4		枚		留人审
+30:77:8:4b	ref_gap	Category.REFERENCE	CV4		句		留人审
+30:78:3:6a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:79:3:5a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>仲	仲	祁	留人审
+30:79:3:5b	lib_missing	Category.GLYPH_LIB	CV4	跪	疏	跪	留人审
+30:79:3:10a	lib_missing	Category.GLYPH_LIB	CV4	韤	戰	韤	留人审
+30:79:3:16a	lib_missing	Category.GLYPH_LIB	CV4	跪	疏	跪	留人审
+30:79:3:18a	ref_gap	Category.REFERENCE	CV4		機		留人审
+30:80:3:4a	group_abstain	Category.GROUP	CV4	lang:lift	郞	郎	留人审
+30:80:4:1	lib_sparse_dissent	Category.GLYPH_LIB	CV3	高>尚	尚	高	留人审
+30:80:6:21b	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+30:80:6:19	hard_pair	Category.HARD_PAIR	CV4	己/已	已	已	留人审
+30:81:1:18b	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:81:4:1b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	祁>鄴	鄴	祁	留人审
+30:81:4:3a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	言>吉	吉	言	留人审
+30:81:4:8a	variant_pair	Category.VARIANT	CV4	傳/𫝊	𫝊	傳	留人审
+30:83:3:19a	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:83:3:8	group_abstain	Category.GROUP	CV4	men:lift	聞	開	留人审
+30:84:2:15	seg_defect	Category.SEGMENTATION	CV2	bleed	一	一	算法再处理
+30:85:7:14	group_conflict	Category.GROUP	CV4	yh:review	還	還	留人审
+30:86:1:4	group_conflict	Category.GROUP	CV4	yh:review	還	還	留人审
+30:87:8:7	variant_pair	Category.VARIANT	CV4	嘗/甞	嘗	甞	留人审
+30:89:4:14b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	厠>側	側	厠	留人审
+30:91:3:17	group_abstain	Category.GROUP	CV4	xian:lift	陷	䧟	留人审
+30:92:7:9	hard_pair	Category.HARD_PAIR	CV4	已	已	已	留人审
+30:94:7:20a	variant_pair	Category.VARIANT	CV4	䦨/闌	闌	䦨	留人审
+30:95:4:11	group_conflict	Category.GROUP	CV4	zh:review	會	會	留人审
+30:97:4:14b	variant_pair	Category.VARIANT	CV4	嵗/歲	歲	嵗	留人审
+30:97:4:19a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	凡>几	几	凡	留人审
+30:98:6:7b	group_unconfirmed	Category.GROUP	CV4	ry:lift	曰	曰	留人审
+30:98:6:8a	group_unconfirmed	Category.GROUP	CV4	ry:lift	曰	曰	留人审
+30:98:6:9a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	梁>梁	梁	梁	留人审
+30:98:6:21	lib_sparse_dissent	Category.GLYPH_LIB	CV3	梁>梁	梁	梁	留人审
+30:99:1:5b	symbol_cell	Category.GLYPH_LIB	GM2	○	○		留人审
+30:99:1:20b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	不>木	木	不	留人审
+30:99:7:16	near_form_guard	Category.NEAR_FORM	CV4	大/太	太	大	留人审
+30:101:3:15b	lib_missing	Category.GLYPH_LIB	CV4	賔	宥	賔	留人审
+30:102:1:19	group_abstain	Category.GROUP	CV4	tsh:lift	填	塡	留人审
+30:102:2:2b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	音>眚	眚	音	留人审
+30:102:2:13b	lib_sparse_dissent	Category.GLYPH_LIB	CV3	無>飯	飯	無	留人审
+30:102:2:15a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	言>業	業	言	留人审
+30:102:2:17a	lib_missing	Category.GLYPH_LIB	CV4	寂	寢	寂	留人审
+30:102:4:11	group_ref_dissent	Category.GROUP	CV4	yr:lift	二	一	留人审
+30:102:7:13	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:102:8:11a	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:102:8:12a	lib_sparse_dissent	Category.GLYPH_LIB	CV3	子>了	了	子	留人审
+30:102:8:14a	ref_lacuna	Category.REFERENCE	CV4	U+EF6E	揚		留人审
+30:103:1:7a	seg_defect	Category.SEGMENTATION	CV2	bleed	口		算法再处理
+30:103:1:7b	seg_defect	Category.SEGMENTATION	CV2	bleed	八		算法再处理
+30:103:1:11a	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	馮		算法再处理
+30:103:1:12a	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	虚		算法再处理
+30:103:1:13a	seg_defect	Category.SEGMENTATION	CV2	clipped	川		算法再处理
+30:103:1:14a	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	欲		算法再处理
+30:103:1:14b	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	丈		算法再处理
+30:103:1:15a	symbol_cell	Category.GLYPH_LIB	GM2	四	四		留人审
+30:103:1:15b	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	姒		算法再处理
+30:103:1:17a	seg_col_unaligned	Category.SEGMENTATION	CV2	30:103:1	魏		算法再处理
+30:103:1:1	seg_defect	Category.SEGMENTATION	CV2	bleed	登		算法再处理
+30:103:1:3	seg_defect	Category.SEGMENTATION	CV2	bleed	匪		算法再处理
+30:103:1:4	seg_defect	Category.SEGMENTATION	CV2	bleed	剛		算法再处理
+30:103:1:5	seg_defect	Category.SEGMENTATION	CV2	merged	鮒		算法再处理
+30:103:1:6	seg_defect	Category.SEGMENTATION	CV2	bleed	加		算法再处理
+30:105:4:4	lib_sparse_dissent	Category.GLYPH_LIB	CV3	郎>即	即	郎	留人审
+30:105:8:3	group_demoted	Category.GROUP	CV4	fc:review	傳	傳	留人审
