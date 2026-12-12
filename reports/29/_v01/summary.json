@@ -1,0 +1,44 @@
+{
+ "book": "29",
+ "n": 211,
+ "by_reason": {
+  "lib_missing": 30,
+  "hard_pair": 28,
+  "group_demoted": 21,
+  "ref_gap": 20,
+  "lib_unrecognized": 18,
+  "lib_sparse_dissent": 16,
+  "variant_pair": 14,
+  "seg_col_unaligned": 11,
+  "group_abstain": 9,
+  "seg_defect": 8,
+  "ref_ocr_diff": 7,
+  "occluded_with_ref": 6,
+  "symbol_cell": 6,
+  "ref_lacuna": 6,
+  "occluded_no_ref": 4,
+  "near_form_guard": 4,
+  "ref_final_diff": 1,
+  "group_conflict": 1,
+  "garble_gate": 1
+ },
+ "algo": 11,
+ "algo_pages": {
+  "67": [
+   "29:67:5:4b seg_col_unaligned 固",
+   "29:67:5:5b seg_col_unaligned 徑",
+   "29:67:5:6b seg_col_unaligned 搏",
+   "29:67:5:7b seg_col_unaligned 阮",
+   "29:67:5:8b seg_col_unaligned 再",
+   "29:67:5:20b seg_col_unaligned 歐"
+  ],
+  "93": [
+   "29:93:5:6a seg_col_unaligned 諱",
+   "29:93:5:9b seg_col_unaligned 辟",
+   "29:93:5:12b seg_col_unaligned 邦",
+   "29:93:5:14b seg_col_unaligned 折",
+   "29:93:5:16b seg_col_unaligned 帝"
+  ]
+ },
+ "lib_counts_from": "/root/.guji-data/main/988g89tszv/output/glyph_store/exemplars.jsonl"
+}
