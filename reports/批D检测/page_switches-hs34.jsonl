@@ -1,0 +1,3 @@
+{"book": "34", "step": "cell_shrink", "pages": ["2-10", 15, "18-21", 24, "30-34", "43-45", "49-51", 53, 54, "56-59", 62, 67, "72-79", "82-87", 89, 90, 92, 94, "96-102", 109, 110, 114, 116, 119, 120, "123-125", 131, 132, 134, 140, 142, 143, "147-155", 157, 162, 168], "set": {"patch_line_erase": {}}, "why": "patch_line_erase 检测器 affected_pages v1 cv0.11.29 汉书01线"}
+{"book": "34", "step": "row_segment", "pages": [129, 169], "set": {"no_table_raise_guard": true}, "why": "no_table_raise_guard 检测器 affected_pages v1 cv0.11.29 汉书01线"}
+{"book": "34", "step": "row_segment", "pages": [2, 39, 40, 43, 44, "79-82", 125, 126, 129, 130, 163, 164, 169], "set": {"roster_title_dp": true}, "why": "roster_title_dp 检测器 affected_pages v1 cv0.11.29 汉书01线"}

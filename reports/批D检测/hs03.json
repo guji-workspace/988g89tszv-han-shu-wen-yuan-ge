@@ -1,0 +1,42 @@
+{
+ "book": "03",
+ "n_pages_scanned": 123,
+ "switches": {
+  "cell_shrink": {
+   "patch_line_erase": [
+    2,
+    23,
+    24,
+    27,
+    31,
+    35,
+    53,
+    54,
+    55,
+    59,
+    63,
+    65,
+    74,
+    85,
+    94,
+    111,
+    114,
+    115,
+    119
+   ]
+  },
+  "row_segment": {
+   "no_table_raise_guard": [],
+   "roster_title_dp": [
+    2,
+    87,
+    88,
+    93,
+    94,
+    119,
+    120,
+    123
+   ]
+  }
+ }
+}
