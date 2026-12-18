@@ -1,0 +1,17 @@
+book	page	col	slot	sub	id	manual	reasons	prio	char	doubts	q_own	q_head	q_nb	basis	h	h_why	tile
+08	2	1	1		08:2:1:1	0	unadmit	A	欽	occluded	0.182	trunc	0.941	bbox	1.0	gate:0.17,cross:0.31,size:0.18	
+08	2	1	2		08:2:1:2	0	unadmit,cellq	A	定	occluded；seg_defect	0.941	split	0.941	bbox	1.0	gate:0.17,cross:0.31,size:0.09	
+08	2	1	3		08:2:1:3	0	unadmit	A	四	occluded	0.764	trunc	0.941	bbox	1.0	gate:0.17,cross:0.23	
+08	2	1	5		08:2:1:5	0	unadmit	A	全	occluded	0.446	trunc	0.982	bbox	1.0	gate:0.19,cross:0.16	
+08	2	3	4		08:2:3:4	0	unadmit,cellq	A	令	lane_seal；seg_defect	0.919	merge	0.919	bbox	1.0	size:0.63	
+08	2	7	12	b	08:2:7:12b	0	unadmit,cellq	A	功	lane_seal；seg_defect	0.99	split	0.99	bbox	1.0	cross:0.16	
+08	2	1	6		08:2:1:6	0	unadmit,cellq	A	書	occluded；seg_defect	0.982	merge	0.982	bbox	0.987	gate:0.19,cross:0.10,size:0.13	
+08	2	8	7	b	08:2:8:7b	0	unadmit,cellq	A	自	lane_seal；seg_defect	0.979	split	0.979	bbox	0.455	cross:0.05	
+08	2	1	4		08:2:1:4	0	unadmit	C	庫	occluded	0.541	trunc	0.764	bbox	1.0	gate:0.19,cross:0.26,size:0.12	
+08	2	7	7	a	08:2:7:7a	0	unadmit	C	天	occluded	0.039	foreign	0.435	bbox	0.39	cross:0.04	
+08	151	3	7		08:151:3:7	0	unadmit	C	隠	库 unsure(cov=0.975)；replace_align；variant_indirect；context_variant_form；ref_lib_variant	0.0	foreign	0.001	bbox	0.0		
+08	144	3	13		08:144:3:13	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.09)	0.0	foreign	0.0	bbox	0.0		
+08	150	1	4		08:150:1:4	0	unadmit	C	擇	库 unsure(cov=0.944)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		
+08	159	2	1		08:159:2:1	0	unadmit	C	軼	库 unsure(cov=0.962)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		
+08	159	3	5		08:159:3:5	0	unadmit	C	軼	库 unsure(cov=0.957)；上下文 margin 不足(0.02)	0.0	foreign	0.0	bbox	0.0		
+08	159	3	14		08:159:3:14	0	unadmit	C	軼	库 unsure(cov=0.956)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.0		

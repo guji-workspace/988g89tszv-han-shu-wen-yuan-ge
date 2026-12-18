@@ -1,0 +1,34 @@
+book	page	col	value	note
+03	2	1	clipped	1 boundary_ink
+03	20	3	clipped	20 boundary_ink
+03	20	5	bleed	20a edge_blob
+03	20	5	bleed	20b edge_blob
+03	37	2	clipped	9 seam_ink=33
+03	37	2	clipped	10 seam_ink=33
+03	40	1	bleed	20 edge_blob
+03	44	8	bleed	19a edge_blob
+03	44	8	bleed	19b edge_blob
+03	54	2	bleed	21 edge_blob
+03	55	5	bleed	2a edge_blob
+03	58	6	bleed	1 edge_blob
+03	59	1	bleed	21 edge_blob
+03	59	2	bleed	21a edge_blob
+03	59	2	bleed	21b edge_blob
+03	59	3	bleed	20a edge_blob
+03	59	3	bleed	20b edge_blob
+03	62	5	bleed	7 edge_blob
+03	73	1	clipped	1 boundary_ink
+03	73	3	clipped	1 同字墨高 0.59 宽 1.02（参照 45 个） 边线压墨 0.44
+03	73	4	clipped	1a boundary_ink
+03	73	4	clipped	1b boundary_ink
+03	83	8	bleed	18a edge_blob
+03	85	7	clipped	19 seam_ink=33
+03	85	7	clipped	20 seam_ink=33
+03	85	8	clipped	9 seam_ink=41
+03	85	8	clipped	10 seam_ink=41
+03	99	8	bleed	3 edge_blob
+03	108	8	merged	3b h=147/85 valley=40-55
+03	117	7	bleed	6a edge_blob
+03	117	7	bleed	6b edge_blob
+03	119	1	clipped	1 boundary_ink
+03	119	8	merged	1 h=192/88 超高无低谷

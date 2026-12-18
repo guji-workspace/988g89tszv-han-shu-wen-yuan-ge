@@ -1,0 +1,41 @@
+book	page	col	slot	sub	id	manual	reasons	prio	char	doubts	q_own	q_head	q_nb	basis	h	h_why	tile
+10	2	1	2		10:2:1:2	0	unadmit,cellq	A	定	lane_coord_fallback；seg_defect	0.993	split	0.993	bbox	1.0	gate:0.20,cross:0.25	
+10	2	1	3		10:2:1:3	0	unadmit	A	四	occluded	0.096	trunc	0.993	bbox	1.0	gate:0.20,cross:0.19	
+10	2	3	1		10:2:3:1	0	unadmit,cellq	A		occluded；seg_defect	0.989	split	0.989	bbox	1.0	cross:0.23	
+10	2	3	8		10:2:3:8	0	unadmit,cellq	A	盟	库 unsure(cov=0.866)；上下文 margin 不足(0.00)；replace_align	1.0	foreign	1.0	bbox	1.0	size:0.72	
+10	2	4	9		10:2:4:9	0	unadmit,cellq	A	苴	库 unsure(cov=0.915)；上下文 margin 不足(0.00)；seg_defect	0.997	merge	0.997	bbox	1.0	cross:0.08,size:0.38	
+10	209	5	1		10:209:5:1	0	unadmit,cellq	A	二	护栏:never_match；库 unsure(cov=0.998)；上下文 margin 不足(0.01)；iron_vs_coord	0.967	split	0.967	bbox	0.0		
+10	2	4	4		10:2:4:4	0	unadmit	A	議	库 unsure(cov=0.974)；上下文 margin 不足(0.01)；ref_hint_dissent	0.007	foreign	0.935	bbox	0.769	cross:0.08	
+10	2	4	5		10:2:4:5	0	unadmit,cellq	A	癸	库 unsure(cov=0.917)；上下文 margin 不足(0.00)	0.935	merge	0.935	bbox	0.745	cross:0.07,size:0.19	
+10	2	8	11	a	10:2:8:11a	0	unadmit,cellq	A	石	lane_seal；seg_defect	0.923	foreign	0.923	bbox	0.0		
+10	2	1	4		10:2:1:4	0	unadmit	C	庫	occluded	0.102	foreign	0.102	bbox	1.0	cross:0.25	
+10	2	4	11		10:2:4:11	0	unadmit	C		occluded；seg_defect	0.821	foreign	0.821	bbox	1.0	size:0.63	
+10	2	7	13	b	10:2:7:13b	0	unadmit	C	百	库 unsure(cov=0.919)；ctx_guard_ref；seg_defect	0.8	foreign	0.8	bbox	0.983	gate:0.20,cross:0.07	
+10	2	3	5		10:2:3:5	0	unadmit	C	令	lane_seal；seg_defect	0.844	foreign	0.844	bbox	0.896	cross:0.09,size:0.12	
+10	2	1	5		10:2:1:5	0	unadmit	C	全	occluded	0.048	foreign	0.102	bbox	0.795	cross:0.08	
+10	39	3	11	b	10:39:3:11b	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.04)；iron_vs_coord	0.0	foreign	0.005	bbox	0.687	size:0.17	
+10	206	6	3		10:206:6:3	0	unadmit	C	繩	库 unsure(cov=0.949)；上下文 margin 不足(0.00)；replace_align；ref_lib_variant	0.0	foreign	0.0	bbox	0.662	cross:0.07	
+10	8	1	20	b	10:8:1:20b	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.998)；上下文 margin 不足(0.11)	0.0	foreign	0.004	bbox	0.61	size:0.15	
+10	14	4	7	b	10:14:4:7b	0	unadmit	C	主	护栏:never_match；库 unsure(cov=0.999)；上下文 margin 不足(0.01)	0.0	foreign	0.001	bbox	0.6	size:0.15	
+10	6	4	18	b	10:6:4:18b	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.00)	0.0	foreign	0.001	bbox	0.557	size:0.14	
+10	2	4	2		10:2:4:2	0	unadmit	C	唐	库 unsure(cov=0.975)；上下文 margin 不足(0.01)；ref_hint_dissent	0.0	foreign	0.51	bbox	0.0		
+10	38	8	18	b	10:38:8:18b	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.00)；iron_vs_coord	0.0	foreign	0.0	bbox	0.497	size:0.12	
+10	2	4	3		10:2:4:3	0	unadmit	C	正	库 unsure(cov=0.987)；上下文 margin 不足(0.01)；ref_hint_dissent	0.0	foreign	0.007	bbox	0.354	size:0.09	
+10	2	1	6		10:2:1:6	0	unadmit	C	書	occluded	0.007	foreign	0.048	bbox	0.341	cross:0.03	
+10	49	2	20		10:49:2:20	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.00)	0.0	foreign	0.002	bbox	0.327	cross:0.03	
+10	47	6	6		10:47:6:6	0	unadmit	C	紛	库里没有这个字；ctx_garble_shape	0.097	foreign	0.097	bbox	0.199		
+10	7	4	16		10:7:4:16	0	unadmit	C	孤	库 unsure(cov=0.963)；上下文 margin 不足(0.01)	0.0	foreign	0.132	bbox	0.0		
+10	6	1	17	b	10:6:1:17b	0	unadmit	C	棘	库 unsure(cov=0.927)；上下文 margin 不足(0.39)	0.0	foreign	0.003	bbox	0.0		
+10	202	4	3		10:202:4:3	0	unadmit	C	敺	库 unsure(cov=0.964)；上下文 margin 不足(0.00)	0.0	foreign	0.003	bbox	0.0		
+10	5	8	3		10:5:8:3	0	unadmit	C	埀	库 unsure(cov=0.951)；上下文 margin 不足(0.00)	0.0	foreign	0.001	bbox	0.0		
+10	6	3	12		10:6:3:12	0	unadmit	C	䕫	库 unsure(cov=0.962)；上下文 margin 不足(0.46)；group_flow_abstain	0.001	foreign	0.001	bbox	0.0		
+10	29	6	1	a	10:29:6:1a	0	unadmit	C	揚	库 unsure(cov=0.981)；上下文 margin 不足(0.00)	0.0	foreign	0.001	bbox	0.0		
+10	35	5	3		10:35:5:3	0	unadmit	C	太	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.00)；near_form	0.0	foreign	0.001	bbox	0.0		
+10	6	1	1		10:6:1:1	0	unadmit	C	莽	库 unsure(cov=0.947)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.0		
+10	6	1	13	a	10:6:1:13a	0	unadmit	C	犇	库 unsure(cov=0.929)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		
+10	13	7	4		10:13:7:4	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.11)	0.0	foreign	0.0	bbox	0.0		
+10	16	2	18		10:16:2:18	0	unadmit	C	孤	库 unsure(cov=0.970)；上下文 margin 不足(0.21)	0.0	foreign	0.0	bbox	0.0		
+10	19	8	17		10:19:8:17	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.998)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.0		
+10	45	8	2		10:45:8:2	0	unadmit	C	前	库 unsure(cov=0.989)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.0		
+10	51	5	8		10:51:5:8	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		
+10	204	2	10		10:204:2:10	0	unadmit	C	歐	库 unsure(cov=0.949)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		

@@ -1,0 +1,12 @@
+book	page	col	slot	sub	id	manual	reasons	prio	char	doubts	q_own	q_head	q_nb	basis	h	h_why	tile
+11	2	4	8		11:2:4:8	0	unadmit,cellq	A	讐	库 unsure(cov=0.929)；上下文 margin 不足(0.01)	1.0	merge	1.0	bbox	1.0	cross:0.20,size:0.29	
+11	2	4	18		11:2:4:18	0	unadmit	A	鹽	库 unsure(cov=0.919)；上下文 margin 不足(0.13)；replace_align	0.687	merge	1.0	bbox	0.443	cross:0.04	
+11	2	4	19		11:2:4:19	0	unadmit,cellq	A	呈	库 unsure(cov=0.915)；上下文 margin 不足(0.06)；replace_align；seg_defect	1.0	trunc	1.0	bbox	1.0	cross:0.10	
+11	2	4	20		11:2:4:20	0	unadmit,cellq	A	二	库里没有这个字；replace_align；context_vs_ref	0.992	split	1.0	bbox	1.0	cross:0.10,size:0.35	
+11	2	1	1		11:2:1:1	0	cellq	B	欽		0.963	split	0.963	bbox	1.0	cross:0.23	
+11	2	3	13		11:2:3:13	0	cellq	B	令		0.999	merge	0.999	bbox	1.0	cross:0.20	
+11	175	3	12		11:175:3:12	0	cellq	B	一		0.998	merge	0.998	bbox	1.0	size:0.51	
+11	175	6	8		11:175:6:8	0	cellq	B	一		0.998	split	0.998	bbox	1.0	size:0.52	
+11	5	1	12	b	11:5:1:12b	0	unadmit	C	孤	库 unsure(cov=0.984)；上下文 margin 不足(0.03)	0.0	foreign	0.0	bbox	0.204		
+11	180	7	4		11:180:7:4	0	unadmit	C	走	库 unsure(cov=0.967)；上下文 margin 不足(0.01)	0.001	foreign	0.001	bbox	0.0		
+11	5	4	3	a	11:5:4:3a	0	unadmit	C	揚	库 unsure(cov=0.982)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		

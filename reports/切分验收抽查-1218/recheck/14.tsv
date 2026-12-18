@@ -1,0 +1,64 @@
+book	page	col	slot	sub	id	manual	reasons	prio	char	doubts	q_own	q_head	q_nb	basis	h	h_why	tile
+14	135	1	21	a	14:135:1:21a	0	unadmit,cellq	A	定	seg_defect	0.998	split	0.998	bbox	0.0		
+14	135	1	21	b	14:135:1:21b	0	unadmit,cellq	A	竒	lane_witness3；seg_defect	0.976	merge	0.998	bbox	0.0		
+14	103	5	1		14:103:5:1	0	unadmit,cellq	A	一	护栏:never_match；库 unsure(cov=1.000)；上下文 margin 不足(0.05)；replace_align；group_flow_ref_dissent；seg_defect	0.934	trunc	0.934	bbox	0.0		
+14	65	6	20	a	14:65:6:20a	0	cellq	B	曰	lane_witness3	1.0	merge	1.0	bbox	0.0		
+14	65	6	21	a	14:65:6:21a	0	cellq	B	音	lane_witness3	1.0	trunc	1.0	bbox	1.0	cross:0.96	
+14	90	8	17	a	14:90:8:17a	0	cellq	B	照	lane_witness3	1.0	split	1.0	bbox	0.0		
+14	91	8	2		14:91:8:2	0	cellq	B	是	lane_witness3	0.965	merge	1.0	bbox	0.341	size:0.09	
+14	91	8	3		14:91:8:3	0	cellq	B	亦	lane_witness3	1.0	foreign	1.0	bbox	1.0	size:0.29	
+14	6	5	4	a	14:6:5:4a	0	cellq	B	師		0.945	split	0.996	bbox	0.0		
+14	6	5	4	b	14:6:5:4b	0	cellq	B	即		0.996	split	0.996	bbox	0.0		
+14	100	5	6	a	14:100:5:6a	0	cellq	B	地	lane_witness3	0.996	split	0.996	bbox	0.087		
+14	52	6	8	b	14:52:6:8b	0	cellq	B	𨕖		0.991	merge	0.991	bbox	0.0		
+14	97	2	4	a	14:97:2:4a	0	cellq	B	韋		0.986	split	0.986	bbox	0.0		
+14	146	3	1	b	14:146:3:1b	0	cellq	B	失		0.916	foreign	0.916	bbox	0.0		
+14	5	8	2	b	14:5:8:2b	0	unadmit	C	日	库 unsure(cov=0.922)；上下文 margin 不足(0.04)；near_form	0.0	foreign	0.001	bbox	1.0	size:0.32	
+14	22	3	2	a	14:22:3:2a	0	unadmit	C	口	库 unsure(cov=0.963)；上下文 margin 不足(0.00)；near_form	0.0	foreign	0.0	bbox	1.0	size:0.30	
+14	29	6	5	a	14:29:6:5a	0	unadmit	C	○	库 unsure(cov=0.963)；上下文 margin 不足(0.00)；symbol	0.0	foreign	0.0	bbox	1.0	size:0.31	
+14	59	5	12		14:59:5:12	0	unadmit	C	䨇	库 unsure(cov=0.940)；上下文 margin 不足(0.35)；replace_align；ref_lib_variant	0.021	foreign	0.036	bbox	1.0	cross:0.19	
+14	93	8	8		14:93:8:8	1	unadmit	C	老	库 unsure(cov=0.985)；上下文 margin 不足(0.06)	0.736	trunc	0.791	pin	1.0	cross:0.14,size:0.58	
+14	93	8	9		14:93:8:9	1	unadmit	C	證	库 unsure(cov=0.964)；上下文 margin 不足(0.04)	0.791	foreign	0.791	pin	1.0	cross:0.21,size:0.77	
+14	98	8	6	b	14:98:8:6b	0	unadmit	C	一	护栏:never_match；库 unsure(cov=0.999)；上下文 margin 不足(0.29)；coord_conflict；ref_lib_coord_dissent	0.0	foreign	0.001	bbox	1.0	size:0.49	
+14	116	1	21	a	14:116:1:21a	0	unadmit	C	既	库 unsure(cov=0.935)；上下文 margin 不足(0.45)；replace_align；ref_lib_variant	0.004	foreign	0.004	bbox	1.0	cross:0.61	
+14	152	4	1		14:152:4:1	0	unadmit	C	翮	库 unsure(cov=0.872)；上下文 margin 不足(0.01)；replace_align	0.055	foreign	0.221	bbox	0.909	cross:0.09	
+14	152	4	2		14:152:4:2	0	unadmit	C	來	库 unsure(cov=0.870)；上下文 margin 不足(0.01)；replace_align	0.221	trunc	0.221	bbox	0.909	cross:0.09	
+14	30	8	21		14:30:8:21	0	unadmit	C	壽	库 unsure(cov=0.967)；上下文 margin 不足(0.10)	0.005	foreign	0.005	bbox	0.807	cross:0.08	
+14	133	1	1		14:133:1:1	0	unadmit	C	安	库 unsure(cov=0.851)；ctx_garble_shape；seg_defect	0.801	foreign	0.801	bbox	0.0		
+14	152	5	5		14:152:5:5	0	unadmit	C	麒	库里没有这个字；ctx_garble_shape	0.18	foreign	0.18	bbox	0.592	cross:0.06	
+14	152	4	4		14:152:4:4	0	unadmit	C	丑	库 unsure(cov=0.892)；ctx_garble_shape	0.184	foreign	0.184	bbox	0.584	cross:0.06	
+14	69	7	21	b	14:69:7:21b	0	unadmit	C	丞	库 unsure(cov=0.901)；上下文 margin 不足(0.00)；replace_align	0.572	foreign	0.572	bbox	0.0		
+14	14	2	8		14:14:2:8	0	unadmit	C	善	库 unsure(cov=0.933)；上下文 margin 不足(0.00)；replace_align；ref_lib_variant	0.0	foreign	0.0	bbox	0.5	cross:0.05	
+14	152	5	3		14:152:5:3	0	unadmit	C	披	库里没有这个字；ctx_garble_shape	0.381	trunc	0.381	bbox	0.395	cross:0.04	
+14	152	5	2		14:152:5:2	0	unadmit	C	囬	库 unsure(cov=0.909)；上下文 margin 不足(0.25)；near_form	0.018	trunc	0.381	bbox	0.39	cross:0.04	
+14	152	5	4		14:152:5:4	0	unadmit	C	勤	库 unsure(cov=0.855)；上下文 margin 不足(0.70)	0.18	trunc	0.381	bbox	0.196		
+14	15	1	21		14:15:1:21	0	unadmit	C	弦	库 unsure(cov=0.992)；上下文 margin 不足(0.02)	0.0	foreign	0.001	bbox	0.341	size:0.09	
+14	74	1	6		14:74:1:6	0	unadmit	C	太	护栏:never_match；库 unsure(cov=0.996)；上下文 margin 不足(0.24)；near_form；iron_confusable_ref	0.0	foreign	0.002	bbox	0.329	cross:0.03	
+14	9	8	21		14:9:8:21	0	unadmit	C	陰	库 unsure(cov=0.979)；上下文 margin 不足(0.22)	0.018	foreign	0.018	bbox	0.124		
+14	5	4	17		14:5:4:17	0	unadmit	C	弦	库 unsure(cov=0.987)；上下文 margin 不足(0.01)	0.0	foreign	0.096	bbox	0.0		
+14	19	3	10	a	14:19:3:10a	0	unadmit	C	豉	库 unsure(cov=0.973)；replace_align；context_vs_ref	0.0	foreign	0.0	bbox	0.083		
+14	16	3	11	a	14:16:3:11a	0	unadmit	C	歐	库 unsure(cov=0.964)；上下文 margin 不足(0.41)	0.0	foreign	0.0	bbox	0.059		
+14	37	7	16	a	14:37:7:16a	0	unadmit	C	孤	库 unsure(cov=0.972)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.035		
+14	100	1	1	a	14:100:1:1a	0	unadmit	C	已	库 unsure(cov=0.957)；上下文 margin 不足(0.00)；near_form	0.0	foreign	0.023	bbox	0.0		
+14	4	4	5	a	14:4:4:5a	0	unadmit	C	徂	库 unsure(cov=0.960)；上下文 margin 不足(0.00)；replace_align	0.0	foreign	0.0	bbox	0.021		
+14	63	7	2	b	14:63:7:2b	0	unadmit	C	螭	库 unsure(cov=0.904)；上下文 margin 不足(0.25)；replace_align	0.0	foreign	0.016	bbox	0.0		
+14	30	4	7		14:30:4:7	0	unadmit	C	弦	库 unsure(cov=0.987)；上下文 margin 不足(0.02)	0.0	foreign	0.014	bbox	0.0		
+14	117	2	18	a	14:117:2:18a	0	unadmit	C	太	护栏:conflict；库 unsure(cov=0.998)；上下文 margin 不足(0.28)；near_form	0.006	trunc	0.006	bbox	0.0		
+14	62	6	4	b	14:62:6:4b	0	unadmit	C	𨼆	库 unsure(cov=0.977)；上下文 margin 不足(0.63)；replace_align；variant_indirect；ref_lib_variant	0.004	foreign	0.004	bbox	0.0		
+14	18	5	4		14:18:5:4	0	unadmit	C	傳	库 unsure(cov=0.988)；上下文 margin 不足(0.26)	0.002	foreign	0.002	bbox	0.0		
+14	57	7	11	b	14:57:7:11b	0	unadmit	C	徭	库 unsure(cov=0.960)；上下文 margin 不足(0.20)；replace_align	0.0	foreign	0.002	bbox	0.0		
+14	68	1	20	b	14:68:1:20b	0	unadmit	C	歸	库 unsure(cov=0.979)；上下文 margin 不足(0.01)；coord_conflict；ref_lib_coord_dissent	0.0	foreign	0.002	bbox	0.0		
+14	72	4	20		14:72:4:20	0	unadmit	C	主	护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.14)	0.0	foreign	0.002	bbox	0.0		
+14	63	7	10	a	14:63:7:10a	0	unadmit	C	害	库 unsure(cov=0.979)；上下文 margin 不足(0.04)	0.0	foreign	0.001	bbox	0.0		
+14	78	6	13		14:78:6:13	0	unadmit	C	弦	库 unsure(cov=0.986)；上下文 margin 不足(0.15)	0.0	foreign	0.001	bbox	0.0		
+14	78	7	2	a	14:78:7:2a	0	unadmit	C	弦	库 unsure(cov=0.982)；上下文 margin 不足(0.01)	0.001	trunc	0.001	bbox	0.0		
+14	7	1	1		14:7:1:1	0	unadmit	C	圗	库 unsure(cov=0.966)；上下文 margin 不足(0.20)；near_form	0.0	foreign	0.0	bbox	0.0		
+14	22	1	18	a	14:22:1:18a	0	unadmit	C	太	护栏:conflict；库 unsure(cov=0.997)；上下文 margin 不足(0.25)；near_form；iron_confusable_ref	0.0	foreign	0.0	bbox	0.0		
+14	39	4	5	a	14:39:4:5a	0	unadmit	C	揚	库 unsure(cov=0.984)；上下文 margin 不足(0.00)	0.0	foreign	0.0	bbox	0.0		
+14	59	6	4	a	14:59:6:4a	0	unadmit	C	䨇	库 unsure(cov=0.929)；上下文 margin 不足(0.00)；replace_align；ref_lib_variant	0.0	foreign	0.0	bbox	0.0		
+14	63	7	3	a	14:63:7:3a	0	unadmit	C	漆	库 unsure(cov=0.931)；上下文 margin 不足(0.37)；replace_align	0.0	foreign	0.0	bbox	0.0		
+14	71	3	13	b	14:71:3:13b	0	unadmit	C	逵	库 unsure(cov=0.956)；near_form；replace_align；context_vs_ref	0.0	foreign	0.0	bbox	0.0		
+14	78	7	6	a	14:78:7:6a	0	unadmit	C	弦	库 unsure(cov=0.985)；上下文 margin 不足(0.01)	0.0	foreign	0.0	bbox	0.0		
+14	90	7	3		14:90:7:3	0	unadmit	C	傅	库 unsure(cov=0.988)；上下文 margin 不足(0.33)；replace_align	0.0	foreign	0.0	bbox	0.0		
+14	118	3	19	b	14:118:3:19b	0	unadmit	C	淫	库 unsure(cov=0.939)；上下文 margin 不足(0.05)	0.0	foreign	0.0	bbox	0.0		
+14	127	1	8	a	14:127:1:8a	0	unadmit	C	欽	库 unsure(cov=0.956)；上下文 margin 不足(0.18)；replace_align	0.0	foreign	0.0	bbox	0.0		

@@ -1,0 +1,141 @@
+book	page	col	value	note
+01	5	4	clipped	21 同字墨高 0.79 宽 0.96（参照 19 个） 边线压墨 0.21
+01	27	4	clipped	17 seam_ink=31
+01	27	4	clipped	18 seam_ink=31
+01	30	7	clipped	18 seam_ink=32
+01	30	7	clipped	19 seam_ink=32
+01	31	5	bleed	8 edge_blob
+01	33	1	bleed	21a edge_blob
+01	33	1	bleed	21b edge_blob
+01	37	8	clipped	1 boundary_ink
+01	37	8	clipped	3 seam_ink=58
+01	37	8	clipped	4 seam_ink=58
+01	38	1	bleed	5 edge_blob
+01	38	4	clipped	3 boundary_ink
+01	38	4	merged	10 h=182/100 超高无低谷
+01	39	1	merged	1 h=157/77 超高无低谷
+01	39	1	merged	2 h=145/77 超高无低谷
+01	39	2	merged	1 h=142/77 超高无低谷
+01	39	2	merged	3 h=154/77 超高无低谷
+01	39	4	merged	1 h=160/77 超高无低谷
+01	39	4	merged	2 h=141/77 超高无低谷
+01	39	4	merged	3 h=141/77 超高无低谷
+01	39	4	merged	4 h=139/77 超高无低谷
+01	39	5	merged	3 h=166/77 超高无低谷
+01	39	6	merged	1 h=149/77 超高无低谷
+01	39	7	merged	1 h=144/77 超高无低谷
+01	39	7	merged	2 h=140/77 超高无低谷
+01	39	7	merged	3 h=143/77 超高无低谷
+01	39	8	merged	1 h=144/77 超高无低谷
+01	39	8	merged	3 h=156/77 超高无低谷
+01	43	1	merged	1 h=149/74 超高无低谷
+01	43	1	merged	2 h=149/74 超高无低谷
+01	43	2	merged	1 h=146/74 超高无低谷
+01	43	2	merged	2 h=137/74 超高无低谷
+01	43	2	merged	3 h=140/74 超高无低谷
+01	43	3	merged	1 h=147/74 超高无低谷
+01	43	3	merged	3 h=146/74 超高无低谷
+01	43	3	merged	4 h=191/74 valley=132-155
+01	43	4	merged	1 h=137/74 超高无低谷
+01	43	4	merged	2 h=164/74 超高无低谷
+01	43	5	merged	1 h=148/74 超高无低谷
+01	43	6	merged	1 h=146/74 超高无低谷
+01	43	6	merged	3 h=156/74 超高无低谷
+01	43	7	merged	1 h=143/74 超高无低谷
+01	43	7	merged	2 h=148/74 超高无低谷
+01	43	8	merged	1 h=135/74 超高无低谷
+01	45	2	merged	1 h=153/73 超高无低谷
+01	45	2	merged	2 h=155/73 超高无低谷
+01	45	2	merged	3 h=143/73 超高无低谷
+01	45	3	merged	1 h=162/73 超高无低谷
+01	45	3	merged	2 h=145/73 超高无低谷
+01	45	4	merged	1 h=142/73 超高无低谷
+01	45	4	merged	5 h=136/73 超高无低谷
+01	45	5	merged	1 h=144/73 超高无低谷
+01	45	5	merged	3 h=152/73 超高无低谷
+01	45	6	merged	1 h=140/73 超高无低谷
+01	45	6	merged	2 h=147/73 超高无低谷
+01	45	7	merged	1 h=161/73 超高无低谷
+01	45	7	merged	4 h=150/73 valley=91-99
+01	45	8	merged	1 h=142/73 超高无低谷
+01	45	8	merged	2 h=137/73 超高无低谷
+01	45	8	merged	4 h=133/73 超高无低谷
+01	47	2	merged	1 h=153/82 超高无低谷
+01	47	5	merged	1 h=160/82 超高无低谷
+01	47	7	merged	1 h=149/82 超高无低谷
+01	55	7	merged	3 h=175/94 超高无低谷
+01	56	8	merged	3 h=175/88 超高无低谷
+01	66	2	merged	7 h=143/78 超高无低谷
+01	66	2	merged	9 h=145/78 超高无低谷
+01	66	3	merged	6 h=144/78 超高无低谷
+01	66	4	merged	6 h=159/78 超高无低谷
+01	66	5	merged	1 h=149/78 超高无低谷
+01	66	6	merged	1 h=146/78 超高无低谷
+01	66	6	merged	2 h=149/78 超高无低谷
+01	66	7	merged	2 h=148/78 超高无低谷
+01	66	7	merged	3 h=170/78 超高无低谷
+01	66	8	merged	2 h=167/78 超高无低谷
+01	66	8	merged	5 h=143/78 超高无低谷
+01	66	8	merged	6 h=150/78 超高无低谷
+01	84	1	merged	1 h=132/70 超高无低谷
+01	84	1	merged	2 h=141/70 超高无低谷
+01	84	1	merged	3 h=136/70 超高无低谷
+01	84	2	merged	1 h=147/70 超高无低谷
+01	84	3	merged	1 h=143/70 超高无低谷
+01	84	3	merged	2 h=134/70 超高无低谷
+01	84	3	merged	3 h=130/70 超高无低谷
+01	84	3	merged	4 h=132/70 超高无低谷
+01	84	4	merged	2 h=153/70 超高无低谷
+01	84	4	merged	3 h=151/70 超高无低谷
+01	84	5	merged	1 h=128/70 超高无低谷
+01	84	6	merged	2 h=139/70 超高无低谷
+01	84	6	merged	4 h=147/70 超高无低谷
+01	84	7	merged	2 h=142/70 超高无低谷
+01	84	7	merged	3 h=131/70 超高无低谷
+01	84	7	merged	5 h=144/70 超高无低谷
+01	84	8	merged	1 h=147/70 超高无低谷
+01	84	8	merged	3 h=139/70 超高无低谷
+01	85	1	merged	1 h=138/75 超高无低谷
+01	85	2	merged	5 h=163/75 超高无低谷
+01	85	3	merged	1 h=145/75 超高无低谷
+01	85	5	merged	1 h=158/75 超高无低谷
+01	85	5	merged	4 h=135/75 超高无低谷
+01	85	6	merged	1 h=145/75 超高无低谷
+01	85	7	merged	1 h=139/75 超高无低谷
+01	85	7	merged	2 h=149/75 超高无低谷
+01	85	8	merged	4 h=136/75 超高无低谷
+01	95	3	merged	3 h=164/86 超高无低谷
+01	95	4	merged	2 h=158/86 超高无低谷
+01	110	2	bleed	21a edge_blob
+01	110	2	bleed	21b edge_blob
+01	113	3	bleed	16 edge_blob
+01	113	8	bleed	6a edge_blob
+01	113	8	bleed	6b edge_blob
+01	113	8	bleed	10a edge_blob
+01	128	5	bleed	3a edge_blob
+01	128	5	bleed	3b edge_blob
+01	141	4	bleed	3 edge_blob
+01	142	2	clipped	5 seam_ink=60
+01	142	2	clipped	6 seam_ink=60
+01	144	3	bleed	13 edge_blob
+01	148	5	bleed	17 edge_blob
+01	152	1	bleed	18a edge_blob
+01	152	1	bleed	18b edge_blob
+01	153	5	clipped	7 seam_ink=35
+01	153	5	clipped	8 seam_ink=35
+01	153	5	bleed	11 edge_blob
+01	159	2	clipped	20 seam_ink=44
+01	159	2	clipped	21 seam_ink=44
+01	169	6	bleed	8a edge_blob
+01	169	6	bleed	8b edge_blob
+01	171	2	bleed	3a edge_blob
+01	171	2	bleed	3b edge_blob
+01	179	8	bleed	15a edge_blob
+01	179	8	bleed	15b edge_blob
+01	181	1	bleed	17 edge_blob
+01	183	6	clipped	9 seam_ink=31
+01	183	6	clipped	10 seam_ink=31
+01	194	3	bleed	18 edge_blob
+01	197	3	clipped	7 boundary_ink
+01	197	3	bleed	7 edge_blob
+01	198	3	bleed	20 edge_blob
