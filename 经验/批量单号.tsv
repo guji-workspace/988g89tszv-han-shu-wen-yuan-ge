@@ -411,3 +411,5 @@
 32	rejected-pgD	28571	2026-12-18T08:01:31Z	roster_title_dp 16页：geom 0变，放行→待审1，不落；32:2:4/32:121:2 开行后仍错→给CV2
 32	pgD-submit	28576	2026-12-18T08:11:54Z
 32	del-pins	32:2:4,32:121:2	2026-12-18T08:11:54Z	删两条旧 manual_cells 钉（备份 /tmp/manual-cells-items.backup.jsonl）后重放roster 16页
+32	roundcheck	28578	2026-12-18T08:33:01Z
+32	landed	69d2de-a2	2026-12-18T08:53:41Z	roster_title_dp 16页+删2旧钉；32:2:4 题署14格错字→对；--no-publish
