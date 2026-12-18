@@ -409,3 +409,5 @@
 32	roundcheck	28571	2026-12-18T07:41:18Z
 23	roundcheck	28574	2026-12-18T07:44:31Z
 32	rejected-pgD	28571	2026-12-18T08:01:31Z	roster_title_dp 16页：geom 0变，放行→待审1，不落；32:2:4/32:121:2 开行后仍错→给CV2
+32	pgD-submit	28576	2026-12-18T08:11:54Z
+32	del-pins	32:2:4,32:121:2	2026-12-18T08:11:54Z	删两条旧 manual_cells 钉（备份 /tmp/manual-cells-items.backup.jsonl）后重放roster 16页
