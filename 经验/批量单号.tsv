@@ -340,3 +340,15 @@
 24	hold-pgD	28397	2026-12-17T23:47:04Z	premain命中3
 24	hold-pgD	28397	2026-12-17T23:50:46Z	premain3列看图(2:4 为已知旧缺陷)，手动落
 24	landed-pgD	28397	2026-12-17T23:51:57Z
+17	nochange-pgD	28392	2026-12-17T23:53:06Z	无净收益不落(cells/geom/text/state=0/0/0/0)：几何零变=开关无效果；判字零变=仅框微移
+14	hold-pgD	28404	2026-12-17T23:53:07Z	premain命中2
+20	roundcheck	28429	2026-12-17T23:53:52Z
+20	roundcheck-pgD	28429	2026-12-17T23:53:52Z
+14	hold-pgD	28404	2026-12-17T23:55:13Z	premain2列看图无害，手动落
+22	nochange-pgD	28412	2026-12-17T23:55:51Z	无净收益不落(cells/geom/text/state=0/0/4/0)：几何零变=开关无效果；判字零变=仅框微移
+14	landed-pgD	28404	2026-12-17T23:56:48Z
+31	hold-pgD	28415	2026-12-18T00:01:09Z	premain命中3;放行字变 2
+31	hold-pgD	28415	2026-12-18T00:03:21Z	premain2列看图(旧缺陷)+放行字变2归一类，手动落
+16	hold-pgD	28405	2026-12-18T00:03:42Z	premain命中1;放行字变 1
+27	nochange-pgD	28413	2026-12-18T00:03:45Z	无净收益不落(cells/geom/text/state=0/0/2/1)：几何零变=开关无效果；判字零变=仅框微移
+31	landed-pgD	28415	2026-12-18T00:05:05Z
