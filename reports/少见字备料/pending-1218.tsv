@@ -1,0 +1,2666 @@
+vol	cell	reason	detail	cause	ref	top	near	u
+01	10:5:21a	seg_defect	clipped	C		翳	0	30938
+01	23:1:2	recheck					1	2583
+01	23:1:5	recheck					1	2586
+01	23:1:10	recheck					1	2591
+01	23:8:15	recheck					1	2743
+01	27:4:17	recheck					1	3333
+01	27:4:18	recheck					1	3334
+01	37:8:6	recheck					1	30758
+01	38:4:9	occluded_no_ref		D		鬬	1	30808
+01	38:4:10	occluded_no_ref		D		鑿	0	30810
+01	38:4:11	occluded_no_ref		D		難	1	30811
+01	43:3:4	recheck					1	5366
+01	43:6:5	recheck					1	5376
+01	46:6:8	seg_defect	clipped	A1		因	0	30871
+01	48:6:4	recheck					1	5560
+01	51:1:1	recheck					1	5645
+01	51:3:9	recheck					1	5659
+01	51:3:10	recheck					1	5660
+01	51:6:9	recheck					1	5677
+01	51:6:10	recheck					1	5678
+01	53:5:2	recheck					1	30966
+01	54:3:2	recheck					1	5774
+01	58:3:5	recheck					1	5934
+01	63:1:8	recheck					1	6119
+01	64:4:4	recheck					1	6173
+01	65:4:3	recheck					0	6218
+01	67:4:5b	ref_gap		A9		食	1	6345
+01	67:4:6	ref_gap		A9		其	1	6346
+01	67:4:14a	ref_gap		A9		次	0	6356
+01	67:4:15a	ref_gap		A9		公	1	6357
+01	67:7:2	recheck					1	6375
+01	69:7:6	recheck					1	6474
+01	70:2:4	recheck					0	6497
+01	70:6:4	recheck					1	6518
+01	71:1:5	group_demoted	guang:review	C	廣	廣	0	6543
+01	71:6:2	recheck					1	6574
+01	71:6:4	recheck					1	6576
+01	73:1:5	recheck					1	6639
+01	74:3:2	recheck					1	6694
+01	74:5:2	ref_gap		A9		婦	1	6708
+01	74:5:3	ref_gap		A9		室	0	6709
+01	74:5:4	seg_defect	clipped	A9		酉	0	30905
+01	75:4:4	recheck					1	6750
+01	75:7:5	group_demoted	guang:review	C	廣	廣	0	6769
+01	76:5:7	ref_ocr_diff	也>師	E	也	師	0	6813
+01	76:6:3	recheck					1	6816
+01	78:1:4	recheck					0	6882
+01	78:5:5	recheck					1	6906
+01	80:2:8	seg_defect	clipped	C		王	1	6978
+01	80:2:9	ref_gap		A3		遠	0	6979
+01	82:5:4	recheck					1	7097
+01	83:8:3	ref_gap		A9		妾	0	7155
+01	83:8:4	seg_defect	clipped	C		日	1	30908
+01	88:1:2	group_demoted	guang:review	C	廣	廣	0	30909
+01	89:1:5	recheck					0	7354
+01	89:4:2	recheck					1	7365
+01	90:2:4	recheck					1	7398
+01	90:6:1	recheck					1	7414
+01	92:3:5	recheck					1	7485
+01	96:6:3	ref_gap		A6		尉	1	7693
+01	97:5:12	recheck					1	7808
+01	97:5:16	variant_pair	參/叅	B	叅	參	0	7812
+01	105:5:17	recheck					0	9168
+01	105:5:19	group_abstain	men:lift	C		閭	1	9170
+01	106:2:6a	ref_gap		A9		裔	0	9270
+01	106:2:9	ref_gap		A9		錫	0	9273
+01	108:4:16	recheck					1	9437
+01	112:1:14a	recheck					1	10424
+01	112:1:15	ref_ocr_diff	高>尚	G	高	尚	0	10435
+01	112:2:9b	ref_ocr_diff	傜>係	C	傜	係	0	10471
+01	113:1:18a	ref_lacuna	U+EBA6	I		忍	1	10696
+01	113:3:12a	recheck					1	10764
+01	113:3:13	ref_ocr_diff	高>尚	G	高	尚	0	10773
+01	113:5:13a	variant_pair	㕘/叅	B	㕘	叅	0	10827
+01	114:5:11b	recheck					1	11071
+01	117:4:1	ref_ocr_diff	吕>㠯	G	吕	㠯	0	11794
+01	120:3:9a	ref_lacuna	U+ED05	I		厭	0	12519
+01	120:7:19b	recheck					1	12671
+01	123:5:13	lib_missing	師	F	師	齮	0	13269
+01	123:5:16a	ref_gap		A9		夋	0	13275
+01	123:5:16b	ref_gap		A9		矛	0	30915
+01	123:5:21	ref_gap		A6		訟	0	13280
+01	123:5:22	ref_final_diff	家>豕	I	家	豕	1	30916
+01	135:1:5	recheck					1	16127
+01	143:2:20b	ref_gap		A9		素	1	18133
+01	147:6:2b	recheck					1	19236
+01	148:7:7a	recheck					1	19460
+01	149:4:2a	seg_defect	clipped	C		○	0	19597
+01	149:6:5	recheck					1	19671
+01	149:8:2a	ref_gap		A6		口	0	19718
+01	153:1:12	variant_pair	壽/夀	B	壽	夀	0	20398
+01	162:3:10a	recheck					1	22479
+01	165:3:8a	ref_gap		A9		徭	1	23140
+01	169:4:16	near_form_guard	睢/雎	I	雎	睢	1	24159
+01	171:4:9a	ref_gap		A6		言	0	24615
+01	172:8:17a	ref_gap		A6		扈	0	25034
+01	173:5:16a	recheck					1	25180
+01	179:8:4b	variant_pair	逹/達	B	逹	達	1	26493
+01	180:6:20	recheck					1	26675
+01	181:2:16	near_form_guard	睢/雎	I	睢	雎	1	26784
+01	181:3:12	manual_cells_remapped		C		曲	0	26801
+01	181:3:13	manual_cells_remapped		C		日	1	26802
+01	181:7:4	group_demoted	guang:review	C	廣	廣	0	26902
+01	181:8:16	recheck					1	26935
+01	181:8:17	recheck					1	26936
+01	182:7:14b	group_demoted	guang:review	C	廣	廣	0	27137
+01	184:6:5b	group_demoted	guang:review	C	廣	廣	0	27537
+01	186:4:3	group_demoted	guang:review	C	廣	廣	0	27884
+01	188:4:2b	recheck					1	28328
+01	197:3:7	ref_gap		A6		户	1	29811
+02	2:1:1	seg_defect	bleed	D	欽	證	0	42128
+02	2:1:2	seg_defect	bleed	D	定	駰	0	42129
+02	2:1:3	occluded_with_ref		D	四	驢	1	42130
+02	2:1:4	seg_defect	merged	D	庫	給	0	42131
+02	2:1:5	seg_defect	merged	D	全	士	1	42132
+02	2:1:6	seg_defect	bleed	D	書	憎	0	42201
+02	2:2:2	recheck					1	42149
+02	2:2:6	recheck					1	42153
+02	2:3:9	occluded_with_ref		D	臺	堂	0	9
+02	2:8:1a	manual_cells_remapped		D		蠻	1	104
+02	2:8:2a	manual_cells_remapped		D		鑿	0	106
+02	2:8:3a	manual_cells_remapped		D		嚮	0	108
+02	2:8:4a	manual_cells_remapped		D		圗	0	110
+02	2:8:5a	manual_cells_remapped		D		𦉩	1	112
+02	2:8:6a	manual_cells_remapped		D		酈	0	114
+02	2:8:8a	manual_cells_remapped		D		輕	0	118
+02	2:8:9a	manual_cells_remapped		D		器	0	120
+02	2:8:9b	manual_cells_remapped		D		鄉	1	121
+02	2:8:10b	manual_cells_remapped		D		到	1	123
+02	2:8:11a	manual_cells_remapped		D		隰	0	124
+02	2:8:13a	manual_cells_remapped		D		灌	1	128
+02	8:4:6	recheck					1	1320
+02	8:4:7a	recheck					1	1321
+02	8:4:7b	recheck					1	1332
+02	13:5:8	group_conflict	zh:review	C	曾	曾	1	2497
+02	23:7:16b	lib_sparse_dissent	郯>郊	G	郯	郊	1	4997
+02	29:6:20a	variant_pair	髪/髮	B	髮	髪	1	6334
+02	34:1:5	near_form_guard	關/𮤚	E	關	𮤚	0	7364
+02	39:1:10b	symbol_cell	○	C		○	1	8558
+02	43:1:8a	ref_lacuna		A2	〓	鄘	1	9415
+02	43:1:14a	ref_lacuna		A2	〓	鄜	0	9421
+02	43:2:20b	ref_lacuna		A2	〓	鄜	0	9490
+02	43:7:3a	ref_lacuna	U+EF3D	A2		國	1	9630
+02	44:6:9a	recheck					1	9822
+02	46:7:3a	ref_lacuna		A2	〓	壅	0	10277
+02	46:7:12b	ref_lacuna		A2	〓	壅	0	10307
+02	46:8:1b	ref_lacuna		A2	〓	壅	0	10327
+02	47:8:5a	ref_gap		A6		焉	0	10545
+02	48:1:18a	recheck					1	10583
+02	54:5:1	hard_pair	日/曰	C	曰	日	1	12059
+02	56:6:5b	variant_pair	滎/熒	B	熒	滎	1	12532
+02	63:8:7	manual_cells_remapped		A5		見	0	14200
+02	74:7:21a	recheck					1	15983
+02	74:7:21b	recheck					1	15990
+02	75:2:11a	group_abstain	zy:joint	C		于	1	16085
+02	77:2:8a	group_conflict	zh:review	C	曾	曾	1	16666
+02	77:4:14b	group_conflict	zh:review	C	曾	曾	1	16777
+02	77:4:21a	group_conflict	zh:review	C	曾	曾	1	16763
+02	77:6:20	recheck					1	16855
+02	82:8:3b	seg_defect	bleed	G	自	朗	1	18094
+02	84:2:2a	lib_unrecognized	doubt_blocked:翟	H	翟	翟	1	18372
+02	84:2:3a	ref_final_diff	翟>瞿	I	翟	瞿	1	18373
+02	94:6:21b	recheck					1	20387
+02	100:7:5b	variant_pair	滎/熒	B	熒	滎	1	21779
+02	102:4:2a	ref_gap		A9		銖	1	22118
+02	107:8:2	group_abstain	xjz:lift	C	前	前	1	23255
+02	109:2:21	recheck					1	23469
+02	112:6:19b	recheck					1	24002
+02	118:3:9a	variant_pair	穎/頴	B	頴	穎	1	25243
+02	121:3:17	variant_pair	賴/頼	B	頼	賴	1	25966
+02	137:6:11b	symbol_cell	○	C		○	1	29621
+02	141:5:3a	variant_pair	穎/頴	B	頴	穎	1	30485
+02	142:2:11a	lib_sparse_dissent	肻>骨	G	肻	骨	1	30649
+02	143:1:7a	near_form_guard	傅/傳	G	傳	傅	1	30845
+02	144:7:5	recheck					1	31216
+02	153:5:3	recheck					1	33055
+02	153:5:4	recheck					1	33056
+02	155:1:3b	ref_lacuna		A2	〓	幢	0	33436
+02	155:1:9b	ref_lacuna		A2	〓	幢	0	33442
+02	161:1:1a	hard_pair	日/曰	C	曰	日	1	34875
+02	163:8:6	near_form_guard	四	H	四	四	1	35401
+02	170:8:6	garble_gate		G	𫉬	獲	1	36648
+02	175:6:1b	recheck					1	37700
+02	180:6:8b	lib_unrecognized	doubt_blocked:三	H	三	三	1	38844
+02	181:1:1a	variant_pair	鳯/鳳	B	鳯	鳳	0	38931
+02	183:2:12	recheck					1	39434
+02	185:7:19a	variant_pair	䨇/雙	B	雙	䨇	0	40005
+02	189:3:20	ref_lacuna	U+EE36	A2		輦	0	40813
+02	195:8:6	lib_unrecognized	clear:五	H	五	五	1	42112
+03	2:1:1	occluded_with_ref		D	欽	翳	0	1
+03	2:1:2	occluded_with_ref		D	定	耀	0	2
+03	2:1:3	occluded_with_ref		D	四	泗	0	3
+03	2:1:4	seg_defect	merged	D	庫	𦉩	1	4
+03	2:1:5	seg_defect	merged	D	全	全	0	5
+03	2:4:10	ruling_conflict	human_unbound:少>監	H	監	監	1	75
+03	9:3:2a	near_form_guard	傅/傳	G	傳	傅	1	1668
+03	20:3:6	near_form_guard	闔/闥	G	闔	闥	0	4234
+03	20:3:16a	near_form_guard	闔/闥	G	闔	闥	1	4244
+03	20:3:18b	near_form_guard	閣/闔	G	闔	閣	0	4254
+03	20:3:20	ref_gap		A6		年	0	4248
+03	20:3:21	ref_gap		A9		疋	0	4256
+03	23:6:11a	ref_lacuna	U+EE67	A2		負	1	5047
+03	31:4:12	ref_lacuna	U+EB25	A2		孤	1	6750
+03	31:8:12	ref_lacuna	U+EB25	A2		孤	1	6857
+03	38:1:10a	lib_missing	all_zero:𮪍	G	𮪍	騎	1	8290
+03	38:7:9b	variant_pair	穎/頴	B	頴	穎	1	8495
+03	43:1:15a	lib_unrecognized	doubt_blocked:師	H	師	師	1	9492
+03	43:2:13	group_demoted	zy:review	C	子	子	1	9515
+03	47:1:11b	ref_ocr_diff	逸>還	C	逸	還	1	10486
+03	48:7:21a	symbol_cell	口	C		口	0	10938
+03	48:8:19b	lib_missing	own_zero_borrow_has:驃	G	驃	驪	0	10999
+03	51:6:17b	ref_lacuna	U+EA39	A2		垂	1	11678
+03	54:1:5b	ref_lacuna	U+EA7B	A2		冡	1	12185
+03	54:3:18a	variant_pair	穎/頴	B	頴	穎	1	12239
+03	57:1:2a	lib_sparse_dissent	況>沇	C	況	沇	1	13001
+03	57:8:5	ref_lacuna	U+EB25	A2		孤	1	13223
+03	58:6:1	seg_defect	bleed	G	二	一	1	13382
+03	58:8:15	ref_lacuna	U+EE67	A2		負	1	13453
+03	59:1:9	ref_lacuna	U+EB25	A2		孤	1	13468
+03	61:1:1a	seg_defect	bleed	H	抵	氐	0	13970
+03	61:3:2a	ref_lacuna		A2	〓	脱	0	14025
+03	61:4:9a	ref_lacuna		A2	〓	臚	0	14074
+03	63:3:13a	variant_pair	穎/頴	B	頴	穎	1	14515
+03	63:6:10a	ref_gap		A9		峯	1	14620
+03	63:7:14b	variant_pair	穎/頴	B	頴	穎	1	14681
+03	65:3:17	ref_lacuna	U+EB25	A2		孤	1	15059
+03	65:8:13	ref_lacuna	U+EE67	A2		負	0	15199
+03	68:1:11a	ref_lacuna	U+EE06	A2		蓬	0	15691
+03	69:8:17b	lib_sparse_dissent	盍>蓋	B	盍	蓋	0	16203
+03	73:1:1	seg_defect	bleed	C	屯	七	0	16907
+03	73:2:2	seg_defect	bleed	G	年	千	1	16929
+03	73:2:8	group_demoted	yh:review	C	還	還	0	16935
+03	73:4:1a	seg_defect	bleed	G	即	印	1	16980
+03	73:4:1b	lib_unrecognized	doubt_blocked:祁	H	祁	祁	0	16992
+03	73:7:5a	variant_pair	穎/頴	B	頴	穎	1	17058
+03	79:1:1	variant_pair	嵗/歲	B	嵗	歲	1	18287
+03	81:5:7b	variant_pair	氂/𣯛	B	𣯛	氂	1	18847
+03	81:5:11a	ref_gap		A9		又	1	18842
+03	83:1:5a	variant_pair	氂/釐	B	氂	釐	1	19129
+03	88:8:11	ref_lacuna	U+EBF7	A2		敺	1	20158
+03	90:5:6	variant_pair	䍐/罕	B	䍐	罕	0	20426
+03	96:5:14a	variant_pair	穎/頴	B	頴	穎	1	21507
+03	97:4:18a	variant_pair	嵗/歲	C	嵗	歲	1	21721
+03	97:8:8b	ref_gap		A9		律	1	21843
+03	97:8:18b	lib_missing	all_zero:牁	G	牁	阿	0	21853
+03	99:7:19	ref_lacuna	U+EE38	A2		蠶	1	22254
+03	102:5:16a	group_demoted	fc:review	C	傅	傅	1	22816
+03	102:6:3a	group_demoted	fc:review	C	傅	傅	1	22837
+03	102:8:11	ref_gap		A9		古	1	22923
+03	102:8:12	ref_gap		C		向	1	22924
+03	102:8:13	near_form_guard	第	H	第	第	1	22925
+03	102:8:14	ref_gap		A9		急	0	22926
+03	106:7:16a	lib_sparse_dissent	頟>頡	G	頟	頡	0	23850
+03	108:8:2	seg_defect	bleed	H	書	書	1	24301
+03	108:8:3a	seg_defect	bleed	G	服	蔽	1	24302
+03	108:8:3b	seg_defect	bleed	G	師	婦	1	24320
+03	109:2:15a	seg_defect	bleed	G	如	寡	0	24373
+03	112:5:21a	ref_gap		A1		請	1	25129
+03	119:1:1	seg_defect	bleed	A9		子	1	26575
+03	119:1:6	ref_gap		C		木	1	26580
+03	119:1:9	ref_gap		A9		平	1	26583
+03	119:1:10	seg_defect	clipped	A6		驥	0	26584
+03	122:7:14	lib_missing	all_zero:禕	G	禕	楫	1	27161
+04	2:1:1	occluded_with_ref		D	欽	繖	0	1
+04	2:1:2	occluded_with_ref		D	定	鑿	1	2
+04	2:1:3	occluded_with_ref		D	四	繡	0	3
+04	2:1:4	occluded_with_ref		D	庫	離	0	4
+04	2:7:8b	occluded_with_ref		D	充	克	1	164
+04	5:3:9a	lib_missing	all_zero:褻	C	褻	褏	1	813
+04	5:4:6	group_conflict	zh:review	C	曾	曾	1	849
+04	6:1:20b	seg_defect	bleed	G	練	陳	1	1006
+04	6:4:8	group_demoted	guang:review	C	廣	廣	0	1100
+04	8:4:9	hard_pair	已	C	已	已	1	1570
+04	9:6:21	ref_lacuna	U+EB25	A2		孤	1	1870
+04	11:5:14	group_demoted	guang:review	C	廣	廣	0	2262
+04	13:6:20	near_form_guard	主/王	I	王	主	1	2771
+04	15:1:4a	ref_lacuna	U+EB09	A2		瓠	1	3082
+04	16:7:10	garble_gate		B	護	䕶	1	3466
+04	17:2:12a	group_demoted	guang:review	C	廣	廣	0	3531
+04	19:5:9	near_form_guard	主/王	I	王	主	1	4002
+04	23:3:18	ref_lacuna	U+EB25	A2		孤	1	4829
+04	23:5:6	ref_lacuna	U+EB25	A2		孤	1	4863
+04	27:6:9	near_form_guard	主/王	I	王	主	1	5732
+04	28:2:19	ref_lacuna	U+EF6E	A2		揚	1	5873
+04	28:6:6	group_demoted	guang:review	C	廣	廣	0	5965
+04	32:7:18	ref_lacuna	U+EB25	A2		孤	1	6951
+04	33:1:12b	group_demoted	guang:review	C	廣	廣	0	6999
+04	33:5:15	near_form_guard	主/王	I	王	主	1	7095
+04	34:4:19a	ref_final_diff	劉>○	C	劉	○	1	7304
+04	34:4:20a	lib_unrecognized	doubt_blocked:劉	H	劉	劉	1	7305
+04	34:5:7b	near_form_guard	主/王	E	王	主	1	7355
+04	35:1:18	ref_lacuna	U+EB25	A2		孤	1	7478
+04	37:1:8	ref_lacuna	U+EB25	A2		孤	1	7855
+04	40:2:14	ref_lacuna	U+EB25	A2		孤	1	8487
+04	42:3:6	ref_lacuna	U+EB25	A2		孤	1	8969
+04	43:3:18	ref_lacuna	U+EB25	A2		孤	1	9289
+04	43:5:13a	ref_lacuna	U+EB25	A2		孤	1	9349
+04	44:3:6	near_form_guard	主/王	I	王	主	1	9495
+04	45:1:2b	ref_lacuna		A2	〓	酺	0	9644
+04	45:3:8a	variant_pair	克/𠑽	B	𠑽	克	1	9713
+04	45:3:13b	ref_gap		A9		酺	1	9739
+04	45:4:17	hard_pair	日	C	日	日	1	9768
+04	47:6:9	ref_lacuna	U+EB25	A2		孤	1	10267
+04	51:5:9	near_form_guard	主/王	I	王	主	1	11069
+04	51:8:17	ref_ocr_diff	遬>遫	G	遬	遫	0	11162
+04	53:4:5	ref_lacuna	U+EB25	A2		孤	1	11451
+04	55:3:13	near_form_guard	主/王	I	王	主	1	11818
+04	57:4:5	near_form_guard	主/王	I	王	主	1	12281
+04	58:1:10b	ref_lacuna		A2	〓	稱	1	12415
+04	58:1:14a	ref_lacuna		A2	〓	稱	0	12404
+04	59:7:9	ref_lacuna	U+EB25	A2		孤	1	12778
+04	63:1:8	near_form_guard	主/王	I	王	主	1	13507
+04	67:3:3	group_demoted	guang:review	C	廣	廣	0	14350
+04	67:6:13	group_demoted	guang:review	C	廣	廣	0	14423
+04	67:8:18	group_demoted	guang:review	C	廣	廣	0	14470
+04	73:6:13b	variant_pair	䋲/繩	B	䋲	繩	0	15499
+04	74:1:17	near_form_guard	主/王	I	王	主	1	15579
+04	74:3:7	seg_defect	merged	A2		睦	1	15614
+04	74:3:14a	ref_lacuna	U+ED3F	A2		睦	1	15621
+04	74:5:10	near_form_guard	主/王	I	王	主	1	15668
+04	74:6:13	near_form_guard	主/王	I	王	主	1	15692
+04	75:5:18	near_form_guard	主/王	I	王	主	1	15869
+04	76:2:6	ref_gap		A9		執	0	15981
+04	76:2:7	ref_gap		A9		暁	0	15982
+04	76:5:17	ref_lacuna	U+EB25	A2		孤	1	16074
+04	77:2:19	near_form_guard	榖/縠	G	榖	縠	1	16206
+04	77:6:7	ref_lacuna	U+EB25	A2		孤	1	16284
+04	83:3:15	ref_lacuna	U+F847	A2		湯	1	17419
+04	83:3:16	near_form_guard	主/王	I	王	主	1	17420
+04	83:4:2a	ref_lacuna	U+F847	A2		陽	0	17428
+04	85:2:17a	variant_pair	穎/頴	B	頴	穎	1	17781
+04	85:8:21	lib_sparse_dissent	匍>匍	C	匍	匍	1	17955
+04	86:7:2b	seg_col_unaligned	04:86:7	A9		索	0	18181
+04	86:7:3a	seg_col_unaligned	04:86:7	A9		蒙	1	18168
+04	86:7:5a	lib_missing	all_zero:紈	G	紈	執	0	18170
+04	86:7:11a	seg_col_unaligned	04:86:7	A9		輕	0	18176
+04	86:7:11b	seg_col_unaligned	04:86:7	C		齊	1	18190
+04	86:7:12a	seg_col_unaligned	04:86:7	A9		銷	1	18177
+04	86:7:21b	ref_ocr_diff	賃>貨	G	賃	貨	0	18203
+04	87:1:1b	symbol_cell	○	C		○	1	18259
+04	89:3:1b	near_form_guard	主/王	E	王	主	1	18765
+04	90:5:21b	lib_missing	all_zero:爛	G	爛	䦨	0	19097
+04	94:1:12b	near_form_guard	主/王	I	王	主	1	19765
+04	95:4:7	near_form_guard	主/王	I	王	主	1	20017
+04	95:5:3	ref_lacuna	U+ED3F	A2		貤	1	20038
+04	95:5:14a	ref_lacuna	U+ED3F	A2		睦	1	20049
+04	99:1:9a	lib_missing	all_zero:蛾	G	蛾	城	1	20807
+04	99:6:10	near_form_guard	主/王	I	王	主	1	20936
+04	101:2:19b	ref_ocr_diff	無>俱	G	無	俱	0	21302
+04	101:8:20	ref_lacuna	U+EB25	A2		孤	1	21455
+04	102:5:11	near_form_guard	主/王	I	王	主	1	21561
+04	105:3:9a	variant_pair	穎/頴	B	頴	穎	1	22170
+04	115:3:18a	variant_pair	穎/頴	B	頴	穎	1	24107
+04	115:8:9b	ref_gap		A9		主	1	24242
+04	115:8:21a	near_form_guard	主/王	I	主	主	1	24240
+04	116:1:1a	near_form_guard	主/王	I	王	主	1	24255
+04	116:2:19	ref_lacuna	U+EB25	A2		孤	1	24298
+04	116:6:3b	ref_lacuna	U+EEB2	A2		遭	1	24402
+04	116:6:6a	hard_pair	已	C	已	已	1	24388
+04	120:1:7a	variant_pair	穎/頴	B	頴	穎	1	25153
+04	123:8:1a	seg_defect	bleed	C	地	己	0	26034
+04	126:5:5a	variant_pair	穎/頴	B	頴	穎	1	26557
+04	127:3:3	near_form_guard	主/王	I	王	主	1	26730
+04	128:2:15b	near_form_guard	放/教	G	教	放	0	26965
+04	128:5:9	near_form_guard	關/𮤚	E	關	𮤚	1	27032
+04	128:6:10b	near_form_guard	關/𮤚	G	關	𮤚	0	27067
+04	129:7:11b	near_form_guard	主/王	I	王	主	1	27301
+04	132:5:8a	near_form_guard	主/王	I	王	主	1	27908
+04	132:8:13	ref_lacuna	U+EB25	A2		孤	1	27996
+04	133:8:9a	near_form_guard	傅/𫝊	G	𫝊	傅	1	28218
+04	135:1:18	ref_lacuna	U+EA7B	A2		冡	1	28459
+04	135:2:19	near_form_guard	主/王	I	王	主	1	28485
+04	136:2:21	ref_lacuna	U+EA2E	A2		憂	1	28668
+04	139:1:15	near_form_guard	主/王	I	王	主	1	29260
+04	142:1:1	near_form_guard	三/二	E	三	二	1	29854
+04	146:6:14	near_form_guard	大/太	C	大	太	1	30760
+04	147:3:9	near_form_guard	主/王	I	王	主	1	30884
+04	147:6:5	group_demoted	guang:review	C	廣	廣	0	30947
+04	150:3:1	near_form_guard	三/二	I	三	二	1	31491
+04	150:4:21a	variant_pair	穎/頴	B	頴	穎	1	31532
+04	150:6:1	near_form_guard	大/太	C	大	太	1	31557
+04	150:8:2	near_form_guard	主/王	I	王	主	1	31613
+04	159:1:20	near_form_guard	主/王	I	王	主	1	33127
+04	159:2:8	near_form_guard	主/王	I	王	主	1	33136
+04	159:5:11	near_form_guard	主/王	I	王	主	1	33205
+04	163:7:18	near_form_guard	汎/況	G	況	汎	1	34126
+04	165:1:11	ref_lacuna	U+EA7B	A2		冢	1	34355
+04	165:1:12	lib_missing	all_zero:塋	I	塋	榮	1	34356
+04	165:1:18b	ref_lacuna	U+EA7B	A2		冢	1	34366
+04	168:5:5b	ref_ocr_diff	䜟>識	G	䜟	識	1	35131
+04	168:7:17b	near_form_guard	傅/傳	G	傳	傅	1	35215
+04	170:6:9	near_form_guard	主/王	I	王	主	1	35593
+04	170:8:19a	near_form_guard	主/王	I	王	主	1	35650
+04	186:7:11	ref_lacuna	U+EA7B	A2		冢	1	38742
+04	187:7:7	near_form_guard	大/太	C	大	太	1	38981
+04	187:8:21b	group_abstain	fc:lift	C		傅	1	39021
+04	189:6:16a	hard_pair	日	C	日	日	1	39393
+04	191:2:5a	near_form_guard	主/王	I	王	主	1	39690
+04	191:2:15a	near_form_guard	主/王	E	王	主	1	39700
+04	193:2:3a	ref_ocr_diff	役>𭛠	G	役	𭛠	1	40137
+04	197:7:9	near_form_guard	主/王	I	王	主	1	41170
+04	199:4:2b	near_form_guard	主/王	I	王	主	1	41534
+04	201:7:13	near_form_guard	大/太	C	大	太	1	42088
+04	204:3:14	near_form_guard	主/王	I	王	主	1	42557
+04	205:8:6	variant_pair	煇/輝	B	輝	煇	1	42822
+05	2:1:1	seg_defect	bleed	D	欽	激	0	1
+05	2:1:2	seg_defect	bleed	D	定	豫	0	3
+05	2:1:3	seg_defect	bleed	D	四	泗	0	5
+05	2:1:4	seg_defect	bleed	D	庫	雞	1	7940
+05	2:1:5	seg_defect	bleed	D	全	怪	0	10
+05	2:1:6	seg_defect	bleed	D	書	書	1	7941
+05	2:8:1a	seg_defect	bleed	D	已	戀	0	162
+05	2:8:1b	seg_defect	bleed	D	心	吐	0	165
+05	2:8:2a	seg_defect	bleed	D	合	喜	0	163
+05	2:8:3a	seg_defect	bleed	D	天	榮	0	164
+05	5:3:17b	lib_missing	all_zero:惨	G	惨	怪	0	834
+05	44:4:10	lib_unrecognized	doubt_blocked:少	H	少	少	0	3179
+05	45:6:8b	ref_ocr_diff	单>单	G	单	卑	0	3472
+05	45:6:10b	ref_ocr_diff	单>单	G	单	革	0	3474
+05	46:7:10a	variant_pair	隠/𨼆	B	隠	𨼆	0	3754
+05	48:1:2	near_form_guard	匹/四	G	匹	四	0	4056
+05	50:6:8a	ref_lacuna	U+EB25	A2		孤	1	4693
+05	51:2:6	ref_lacuna	U+EB25	A2		孤	1	4791
+05	51:2:18b	ref_lacuna	U+EB25	A2		孤	1	4811
+05	51:3:3a	ref_lacuna	U+EB25	A2		孤	1	4817
+05	53:7:18	near_form_guard	主/王	I	王	王	0	5424
+05	53:7:21	ref_lacuna		A2	〓	酣	0	5427
+05	54:1:16b	ref_lacuna		A2	〓	餔	1	5505
+05	101:3:7	near_form_guard	主/王	I	王	王	0	7484
+05	101:8:3	near_form_guard	主/王	I	王	王	0	7585
+05	102:1:3	lib_unrecognized	clear:及	H	及	及	1	7606
+05	102:1:7	lib_unrecognized	clear:訛	H	訛	訛	1	7610
+05	103:8:7	lib_unrecognized	clear:四	C	四	四	0	7925
+07	2:1:1	seg_defect	bleed	I	欽	謹	0	150
+07	2:1:2	seg_defect	bleed	I	定	驪	0	151
+07	2:1:3	seg_defect	bleed	I	四	纛	0	152
+07	2:1:4	garble_gate		F	庫	傅	1	153
+07	2:1:5	seg_defect	bleed	F	全	驪	1	154
+07	2:1:6	seg_defect	bleed	C	書	曰	1	155
+07	2:2:2	seg_defect	bleed	A4		鬻	0	156
+07	2:2:3	seg_defect	bleed	C		羣	0	157
+07	2:2:4	seg_defect	bleed	A4		裏	0	158
+07	2:2:5	seg_col_unaligned	07:2:2	A4		豊	1	159
+07	2:2:7	seg_defect	clipped	A4		善	1	161
+07	2:2:8	seg_defect	bleed	A6		繼	0	162
+07	2:3:4	seg_defect	bleed	A6		酈	1	163
+07	2:3:9	seg_defect	clipped	A9		軍	0	168
+07	2:3:10	ref_gap		A9		臺	1	169
+07	2:3:11	ref_gap		A9		麗	0	170
+07	2:4:2	seg_defect	bleed	A6		綱	1	171
+07	2:4:3	lib_unrecognized	doubt_blocked:唐	H	唐	唐	1	172
+07	2:4:4	seg_col_unaligned	07:2:4	A9		告	0	173
+07	2:4:5	seg_col_unaligned	07:2:4	A9		識	1	174
+07	2:4:6	seg_defect	bleed	A9		柰	1	175
+07	2:4:7	seg_defect	bleed	A9		徐	1	176
+07	2:5:2	seg_defect	bleed	G	王	全	1	191
+07	2:6:16	seg_defect	bleed	A9		非	1	215
+07	2:6:17	ref_gap		A6		弧	1	216
+07	118:5:8	lib_sparse_dissent	緁>㨗	I	緁	㨗	0	5060
+07	118:5:13	ref_lacuna		A2	〓	纑	0	5065
+07	118:8:3	ref_lacuna	U+F847	A2		湯	1	5118
+07	118:8:4	near_form_guard	侯/候	C	侯	候	1	5119
+08	2:1:1	seg_defect	merged	D	欽	臘	1	1
+08	2:1:2	seg_defect	bleed	D	定	鑿	1	2
+08	2:1:3	seg_defect	merged	D	四	泗	1	3
+08	2:1:4	occluded_with_ref		D	庫	驢	1	4
+08	2:1:5	seg_defect	merged	D	全	隆	1	5
+08	2:1:6	seg_defect	bleed	D	書	檮	0	6
+08	2:3:4	seg_defect	bleed	D	令	舉	1	54
+08	2:7:7a	occluded_with_ref		D	天	夫	1	135
+08	2:7:12b	seg_defect	bleed	D	功	𦉩	1	152
+08	2:8:7b	seg_defect	bleed	D	自	酬	0	174
+08	144:3:13	near_form_guard	主/王	I	王	主	1	4885
+08	150:1:4	ref_lacuna		A2	〓	擇	1	5837
+08	151:3:7	variant_pair	隠/𨼆	B	𨼆	隠	0	6050
+08	159:2:1	ref_lacuna	U+EE8B	A2		軼	1	7367
+08	159:3:5	ref_lacuna	U+EE8B	A2		軼	1	7392
+08	159:3:14	ref_lacuna	U+EE8B	A2		軼	1	7401
+09	2:1:1	occluded_with_ref		D	欽	歡	1	1
+09	2:1:2	occluded_with_ref		D	定	謹	0	2
+09	2:1:3	occluded_with_ref		D	四	泗	0	3
+09	2:1:4	seg_defect	merged	D	庫	煇	1	4
+09	2:3:4	seg_defect	bleed	D	令	薊	1	53
+09	2:4:4	seg_defect	bleed	D	大	奪	1	69
+09	2:4:9	occluded_with_ref		D	少	少	0	74
+09	2:6:8b	occluded_no_ref		D		釋	1	126
+09	2:6:12	seg_defect	bleed	D		繼	0	118
+09	2:6:13a	ref_gap		C		運	1	119
+09	2:7:5b	seg_defect	bleed	D	俫	檥	0	161
+09	2:8:1b	seg_defect	bleed	D	古	古	1	181
+09	2:8:2b	occluded_with_ref		D	来	来	0	182
+09	2:8:3a	seg_defect	bleed	D	俫	緣	0	180
+09	69:8:7	near_form_guard	七	C	七	七	1	2535
+09	72:4:4	ref_lacuna		A2	〓	㸃	0	2938
+09	75:8:7	lib_unrecognized	clear:七	C	七	七	1	3529
+09	77:5:20a	ref_lacuna	U+EA7B	A2		冡	1	3810
+09	78:6:11a	symbol_cell	口	C		口	1	4061
+09	78:6:12a	symbol_cell	口	C		口	1	4062
+09	78:6:12b	group_abstain	ss:lift	C		十	1	4076
+09	78:6:13b	seg_defect	bleed	C		巨	0	4077
+10	2:1:2	seg_defect	bleed	H	定	缻	0	2
+10	2:1:3	occluded_with_ref		D	四	豳	0	3
+10	2:1:4	seg_defect	merged	D	庫	渾	0	4
+10	2:1:5	seg_defect	merged	D	全	全	0	5
+10	2:1:6	occluded_with_ref		D	書	諸	0	6
+10	2:3:1	seg_defect	bleed	D		𦉩	0	18270
+10	2:3:5	seg_defect	bleed	D	令	𦉩	0	54
+10	2:3:8	ref_ocr_diff	固>盟	G	固	盟	0	61
+10	2:4:2	lib_unrecognized	doubt_blocked:唐	H	唐	唐	0	68
+10	2:4:3	lib_unrecognized	doubt_blocked:正	H	正	正	1	18271
+10	2:4:4	lib_unrecognized	doubt_blocked:議	H	議	議	0	69
+10	2:4:5	ref_gap		A9		癸	0	71
+10	2:4:9	seg_defect	bleed	A9		苴	1	75
+10	2:4:11	seg_defect	bleed	D		鑿	0	78
+10	2:7:13b	seg_defect	bleed	H	百	㫖	0	177
+10	2:8:11a	seg_defect	bleed	D	石	臨	1	196
+10	5:8:3	ref_lacuna	U+EA39	A2		埀	0	1040
+10	6:1:1	ref_lacuna		A2	〓	莽	0	1070
+10	6:1:13a	ref_lacuna		A2	〓	犇	1	1082
+10	6:1:17b	ref_lacuna		A2	〓	棘	0	1098
+10	6:3:12	group_abstain	kui:lift	C		䕫	0	1158
+10	6:4:18b	near_form_guard	主/王	I	王	主	1	1201
+10	7:4:16	ref_lacuna	U+EB25	A2		孤	1	1433
+10	8:1:20b	near_form_guard	主/王	I	王	主	1	1564
+10	13:7:4	near_form_guard	主/王	I	王	主	1	2675
+10	14:4:7b	near_form_guard	主/王	I	王	主	1	2835
+10	16:2:18	ref_lacuna	U+EB25	A2		孤	1	3172
+10	19:8:17	near_form_guard	主/王	I	王	主	1	4069
+10	29:6:1a	ref_lacuna	U+EF6E	A2		揚	1	6213
+10	35:5:3	near_form_guard	大/太	C	大	太	1	7588
+10	38:8:18b	near_form_guard	主/王	E	王	主	1	8385
+10	39:3:11b	near_form_guard	主/王	E	王	主	1	8492
+10	45:8:2	lib_unrecognized	clear:前	H	前	前	0	9758
+10	47:6:6	seg_defect	merged	A6		紛	0	10043
+10	49:2:20	near_form_guard	主/王	I	王	主	1	10309
+10	51:5:8	near_form_guard	主/王	I	王	主	1	10696
+10	202:4:3	ref_lacuna	U+EBF7	A2		敺	1	16655
+10	204:2:10	ref_lacuna	U+EBF7	A2		歐	1	16956
+10	206:6:3	variant_pair	䋲/繩	B	䋲	繩	0	17369
+10	209:5:1	near_form_guard	三/二	E	三	二	1	17850
+11	2:4:8	ref_final_diff	書>讐	I	書	讐	1	244
+11	2:4:18	ref_ocr_diff	師>鹽	G	師	鹽	1	254
+11	2:4:19	seg_defect	bleed	G	古	呈	0	255
+11	2:4:20	ref_ocr_diff	注>二	F	注	二	1	256
+11	5:1:12b	ref_lacuna	U+EB25	A2		孤	1	847
+11	5:4:3a	ref_lacuna	U+EF6E	A2		揚	1	943
+11	180:7:4	lib_missing	all_zero:疌	I	疌	走	1	29028
+12	2:1:2	occluded_with_ref		D	定	莢	0	166
+12	2:1:3	occluded_with_ref		D	四	灅	0	167
+12	2:1:4	seg_defect	merged	D	庫	悼	1	168
+12	2:4:3	seg_defect	bleed	D		馬	1	231
+12	2:4:4	seg_defect	bleed	A6		奚	0	232
+12	2:4:5	seg_col_unaligned	12:2:4	A3		作	1	233
+12	2:4:8	seg_defect	bleed	D		露	0	236
+12	2:4:9	occluded_no_ref		D		血	0	237
+12	2:4:10	occluded_no_ref		D		擊	0	238
+12	2:4:11	seg_defect	merged	D		綱	1	239
+12	2:4:12	seg_defect	merged	D		㣲	1	240
+12	2:4:19	seg_col_unaligned	12:2:4	A3		斥	1	247
+12	4:1:1a	garble_gate		F	此		0	16570
+12	4:1:1b	ref_gap					0	580
+12	4:6:10a	ref_gap					0	704
+12	4:6:11a	ref_gap					0	705
+12	4:7:9	ref_gap					0	738
+12	4:8:4b	ref_ocr_diff	也>已	C	也	九	1	16617
+12	5:7:13b	recheck					1	960
+12	6:1:19	seg_defect	merged	F	探	據	1	1025
+12	6:1:20	seg_defect	merged	F0	賾	碓	1	1026
+12	6:2:1	variant_pair	隐/隠	B	隠	隐	0	1028
+12	7:3:3b	ref_gap		A9		弧	0	1259
+12	7:3:6a	ref_gap		A9		馳	1	1254
+12	7:3:7a	ref_gap		A9		瓠	0	1255
+12	7:5:15	ref_lacuna	U+EDAB	A2		絃	1	1351
+12	7:8:5b	group_abstain	dt:lift	C	大	大	0	1427
+12	12:1:6	seg_defect	merged	G	洗	規	0	2258
+12	12:1:20	seg_defect	merged	A3		奉	0	2277
+12	12:1:21	seg_defect	merged	A3		往	0	2278
+12	12:5:20	ref_gap		A3		隂	0	2319
+12	12:5:21a	seg_defect	clipped	C			1	2320
+12	12:6:13	seg_defect	merged	G	楙	林	0	2342
+12	12:6:19	seg_defect	merged	A3		權	1	2348
+12	12:6:20a	ref_gap		A3		物	0	2349
+12	12:6:21a	ref_gap		A3		種	0	2350
+12	12:7:3	seg_defect	merged	F	反	歸	1	2353
+12	14:5:17a	ref_gap		A9		瞽	1	2707
+12	18:7:16b	hard_pair	日/曰	C	曰	曰	0	3576
+12	20:5:15	hard_pair	己/巳	C	巳	己	1	3906
+12	20:8:1	seg_defect	bleed	C		一	0	3966
+12	20:8:2	seg_defect	bleed	A9			0	16644
+12	20:8:15	hard_pair	己/已	C	己	卜	1	16657
+12	20:8:16	ref_ocr_diff	斂>收	G	斂	曰	1	16658
+12	20:8:18	lib_unrecognized	doubt_blocked:癸	H	癸	癸	1	16660
+12	20:8:19	ref_gap		A9		善	0	3983
+12	20:8:20	ref_final_diff	新>折	I	新	斤	1	3985
+12	21:3:7b	seg_defect	bleed	G	天	天	1	4050
+12	22:2:4b	variant_pair	垓/該	B	該	核	0	4281
+12	22:8:3	seg_col_unaligned	12:22:8	A9		古	1	4461
+12	22:8:4	seg_col_unaligned	12:22:8	A9		己	0	4462
+12	22:8:18	seg_defect	bleed	A6			0	16672
+12	22:8:19	seg_defect	bleed	A6		土	1	4477
+12	22:8:22	seg_defect	clipped	A6			0	16674
+12	28:8:1b	seg_page_unaligned	12:28	A9		𢎞	1	5733
+12	28:8:2b	ref_final_diff	也>已	C	也	付	0	5734
+12	28:8:3b	seg_page_unaligned	12:28	A9		騁	1	5735
+12	28:8:4b	seg_page_unaligned	12:28	A9		漯	1	5736
+12	28:8:5b	ref_final_diff	垂>妄	I	垂	川	0	5737
+12	28:8:7b	lib_unrecognized	clear:又	C	又	身	0	5739
+12	28:8:8b	seg_page_unaligned	12:28	A9		非	0	5740
+12	28:8:9b	seg_page_unaligned	12:28	A9		曰	0	5741
+12	28:8:10b	seg_page_unaligned	12:28	A9		二	1	5742
+12	28:8:11b	symbol_cell	○	C		百	1	16675
+12	28:8:12b	seg_page_unaligned	12:28	C		淵	0	5744
+12	28:8:13b	seg_page_unaligned	12:28	A9		臮	0	16443
+12	28:8:16b	seg_page_unaligned	12:28	A6		類	1	5748
+12	28:8:17b	seg_page_unaligned	12:28	A9		汴	0	5749
+12	28:8:19b	seg_page_unaligned	12:28	A9		對	1	16446
+12	28:8:21b	seg_page_unaligned	12:28	A9		道	1	16679
+12	29:1:1a	ref_final_diff	肉>曰	C	肉	曰	1	5754
+12	29:8:21b	variant_pair	節/莭	B	節	莭	1	5948
+12	33:1:16	ref_gap		A9		錯	1	6490
+12	33:1:17	ref_gap		A6		于	1	6491
+12	35:8:21b	hard_pair	日/曰	C	曰	曰	0	7110
+12	36:1:1b	near_form_guard	夫/失	C	失	夫	0	7121
+12	36:1:5b	seg_defect	merged	G	建	兆	0	7125
+12	36:1:12	seg_defect	merged	F0	陬	郎	0	7132
+12	36:1:13	seg_defect	merged	I	殄	殄	0	7133
+12	36:1:15b	seg_defect	merged	E	陬	解	0	7142
+12	36:1:17b	ref_ocr_diff	紀>妃	G	紀	妃	0	7144
+12	36:8:1b	seg_defect	clipped	C			0	16680
+12	36:8:3b	seg_page_unaligned	12:36	A9			1	16451
+12	36:8:4b	seg_page_unaligned	12:36	A6			1	16681
+12	36:8:6b	seg_page_unaligned	12:36	A9			1	16683
+12	36:8:7b	seg_page_unaligned	12:36	A6			1	16684
+12	36:8:9b	seg_page_unaligned	12:36				0	16456
+12	36:8:11b	seg_defect	clipped	A6			0	16686
+12	36:8:12b	group_abstain	rm:lift	C	日	户	0	16687
+12	36:8:13b	seg_page_unaligned	12:36	C		四	0	7371
+12	36:8:15b	seg_page_unaligned	12:36	A6		晉	0	7373
+12	36:8:16b	seg_page_unaligned	12:36	A9		圖	1	7374
+12	36:8:17b	seg_page_unaligned	12:36	A9		黥	1	7375
+12	36:8:20a	seg_page_unaligned	12:36				0	7357
+12	36:8:21b	seg_page_unaligned	12:36	A9			1	16462
+12	38:4:12	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	7675
+12	39:3:10	garble_gate		G	𤼵	發	1	7790
+12	40:7:21b	group_abstain	qi:lift	C	竒	竒	0	8174
+12	41:2:19	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	8244
+12	41:6:13b	variant_pair	嵗/歳	B	嵗	歲	0	8365
+12	44:1:1	seg_defect	merged	I	曰	西	1	8880
+12	44:3:19	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	8940
+12	44:6:21	garble_gate		I	張	葢	1	9027
+12	45:2:18	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	9066
+12	46:8:21	ref_gap		A6		却	1	9346
+12	49:3:13b	variant_pair	嵗/歲	B	嵗	歲	0	9811
+12	50:5:18a	variant_pair	厎/底	B	厎	底	0	10096
+12	51:3:8b	variant_pair	統/綂	B	綂	統	0	10262
+12	52:5:21b	variant_pair	陰/隂	B	隂	隂	0	10567
+12	53:5:1a	variant_pair	陰/隂	B	隂	陰	1	10761
+12	53:6:3	recheck					1	10790
+12	55:8:-1	seg_defect	clipped	A1		田	1	11253
+12	56:3:10b	variant_pair	嵗/歲	B	嵗	歲	0	11352
+12	58:2:3a	near_form_guard	冇/有	I	冇	有	1	11717
+12	58:4:6b	ref_ocr_diff	嵗>牧	G	嵗	牧	0	11807
+12	58:5:6b	variant_pair	嵗/歲	B	嵗	歲	1	11839
+12	59:1:14a	near_form_guard	除/隂	G	隂	隂	0	11990
+12	62:1:9	variant_pair	統/綂	B	綂	統	0	12669
+12	62:4:8	recheck					1	12760
+12	63:7:15	variant_pair	統/綂	B	綂	統	0	13027
+12	65:5:1	seg_defect	bleed	H	㑹	㑹	1	13313
+12	65:5:2	lib_sparse_dissent	爲>闗	I	爲	關	1	13314
+12	65:5:5	seg_defect	merged	C	八	巡	0	13317
+12	65:6:1	seg_defect	bleed	F	二	萴	1	13334
+12	65:6:2	garble_gate		F	千	證	1	13335
+12	65:6:3	lib_unrecognized	lib_other:三	H	三	乖	1	13336
+12	65:6:4	garble_gate		I	百	讙	0	13337
+12	65:6:5	ref_final_diff	六>地	I	六	地	1	13338
+12	74:7:2	variant_pair	參/叅	B	叅	參	0	14855
+12	78:7:18	variant_pair	嵗/歲	B	嵗	歲	0	15543
+12	79:1:14	variant_pair	嵗/歳	B	嵗	歲	0	15581
+12	79:3:12	hard_pair	日	C	日	日	1	15621
+12	80:1:14	symbol_cell	○	A6		曰	0	15749
+13	2:3:19	seg_defect	bleed	A9		一	0	19
+13	2:4:2	seg_defect	clipped	D		豳	0	25
+13	2:4:5	seg_defect	bleed	A9		夀	1	28
+13	2:5:2	seg_defect	bleed	D		雞	1	47
+13	2:5:3	seg_defect	merged	D		信	1	48
+13	2:5:5	seg_defect	bleed	D		契	1	50
+13	2:5:6	seg_defect	clipped	D		心	1	51
+13	2:6:1	seg_defect	merged	D		哉	1	67
+13	2:6:2a	occluded_no_ref		D		乾	0	15246
+13	2:6:2b	seg_defect	clipped	D		萊	1	15247
+13	2:7:1	seg_defect	bleed	D		猶	1	91
+13	2:7:3	seg_defect	merged	D		牛	1	93
+13	2:7:5	seg_defect	merged	D		世	1	95
+13	2:7:9b	occluded_no_ref		D		總	0	108
+13	2:7:10b	seg_defect	bleed	D		巡	1	109
+13	2:7:11b	occluded_no_ref		D		蠻	0	110
+13	2:7:14	recheck					1	104
+13	2:7:16	variant_pair	黃/黄	B	黄	黄	0	115
+13	2:7:17	seg_defect	bleed	A6		註	0	116
+13	2:7:18	seg_col_unaligned	13:2:7	A9		鍾	0	117
+13	3:1:1	variant_pair	閏/閠	B	閠	閏	0	121
+13	5:2:1	recheck					1	478
+13	5:4:16	recheck					1	535
+13	10:5:7	recheck					1	1390
+13	11:8:21	variant_pair	嵗/歲	B	嵗	歲	0	1636
+13	14:6:5	variant_pair	嵗/歳	B	嵗	歲	0	2083
+13	16:7:1a	seg_defect	bleed	G	計		1	2444
+13	17:7:10b	ref_gap		A3		宜	1	15269
+13	17:7:11	seg_defect	merged	A6		尉	1	2609
+13	17:7:14a	ref_gap		A3		音	0	2612
+13	17:7:15	seg_defect	merged	F	此	懈	1	2613
+13	24:1:1	seg_defect	merged	A3		㪚	0	3678
+13	25:6:9	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	3917
+13	25:7:1	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	3930
+13	26:7:13b	group_abstain	yr:lift	C		一	1	4088
+13	26:7:14b	group_demoted	zy:review	C		十	1	4089
+13	26:8:1	ref_ocr_diff	加>如	F	加	如	0	4097
+13	26:8:6b	lib_missing	own_zero_borrow_has:顚	G	顚	頭	1	15277
+13	26:8:9	seg_defect	clipped	A6		母	1	4105
+13	26:8:10	seg_defect	merged	A6		祕	1	4106
+13	27:5:14	variant_pair	統/綂	B	綂	統	0	4220
+13	29:2:13b	group_abstain	dt:lift	C	大	大	0	4498
+13	32:8:18	seg_defect	merged	A6		歸	0	5090
+13	32:8:19	seg_defect	merged	A6		辨	1	5091
+13	33:2:1	seg_defect	bleed	A6		童	0	5094
+13	33:2:12	ref_gap		A6		亳	1	5105
+13	33:6:21	ref_ocr_diff	乘>來	G	乘	來	0	5198
+13	33:8:16	ref_ocr_diff	乘>来	G	乘	来	0	5235
+13	40:1:2	variant_pair	嵗/歲	B	嵗	歲	0	6337
+13	51:1:2a	ref_lacuna		A2	〓	舉	1	8295
+13	51:1:7b	ref_lacuna		A2	〓	舉	1	8314
+13	52:3:7	ref_lacuna		A2	〓	卷	1	8549
+13	52:6:5	ref_lacuna		A2	〓	譽	1	8610
+13	53:1:5	ref_lacuna		A2	〓	卷	1	8673
+13	55:6:6	variant_pair	嵗/歳	B	嵗	歲	0	9163
+13	56:7:18	variant_pair	嵗/歲	B	嵗	歲	0	9368
+13	57:1:21	recheck					1	9413
+13	57:4:4	variant_pair	嵗/歳	B	嵗	歲	0	9459
+13	59:7:11	variant_pair	嵗/歳	B	嵗	歲	0	9893
+13	60:6:12	variant_pair	嵗/歳	B	嵗	歲	0	10054
+13	66:4:8	variant_pair	統/綂	B	綂	統	0	11112
+13	67:2:20	near_form_guard	傅/傳	G	傳	傳	0	11264
+13	67:8:18	variant_pair	嵗/歳	B	嵗	嵗	0	11431
+13	69:2:19	variant_pair	嵗/歳	B	嵗	歲	0	11646
+13	70:1:1	near_form_guard	三/二	I	三	二	1	11775
+13	70:3:1	variant_pair	嵗/歲	B	嵗	歲	1	11817
+13	71:7:18	variant_pair	嵗/歳	B	嵗	歲	0	12106
+13	75:1:15	variant_pair	嵗/歳	B	嵗	歲	0	12660
+13	75:1:16	variant_pair	嵗/歳	B	嵗	歲	0	12661
+13	76:6:5	variant_pair	嵗/歲	B	嵗	歲	0	12923
+13	77:4:6	variant_pair	嵗/歳	B	嵗	歲	0	13053
+13	80:5:16	recheck					1	13575
+13	80:8:5	garble_gate		I	巛	以	0	13627
+13	87:1:7	variant_pair	嵗/歳	B	嵗	歲	0	14658
+13	87:7:20	variant_pair	嵗/歳	B	嵗	歲	0	14797
+13	89:8:1	seg_defect	merged	A5		公	1	15135
+13	89:8:3	seg_col_unaligned	13:89:8	A5		十	1	15137
+13	89:8:7	seg_defect	merged	A5		卜	1	15141
+13	89:8:8	seg_col_unaligned	13:89:8	A5		妾	1	15142
+13	89:8:9	seg_col_unaligned	13:89:8	A5		乃	1	15143
+13	89:8:10	seg_defect	merged	A5		證	1	15144
+14	4:4:5a	ref_ocr_diff	祖>徂	B	祖	徂	0	554
+14	5:4:17	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	764
+14	5:8:2b	symbol_cell	○	C		日	0	870
+14	7:1:1	lib_sparse_dissent	圄>圗	C	圄	圗	1	1100
+14	9:8:21	variant_pair	陰/隂	B	隂	陰	0	1759
+14	14:2:8	variant_pair	善/譱	B	譱	善	0	2547
+14	15:1:21	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	2741
+14	16:3:11a	ref_lacuna		A2	〓	歐	1	2984
+14	18:5:4	variant_pair	傳/𫝊	B	𫝊	傳	1	3482
+14	19:3:10a	variant_pair	䜴/豉	B	䜴	豉	0	3628
+14	22:1:18a	near_form_guard	大/太	C	大	太	1	4252
+14	22:3:2a	symbol_cell	○	C		口	0	4293
+14	29:6:5a	symbol_cell	○	A9		○	0	6064
+14	30:4:7	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	6233
+14	30:8:21	variant_pair	壽/夀	B	夀	壽	1	6352
+14	37:7:16a	ref_lacuna	U+EB25	A2		孤	1	7942
+14	39:4:5a	ref_lacuna	U+EF6E	A2		揚	1	8338
+14	57:7:11b	ref_ocr_diff	揺>徭	G	揺	徭	1	12965
+14	59:5:12	variant_pair	䨇/雙	B	雙	䨇	0	13413
+14	59:6:4a	variant_pair	䨇/雙	B	雙	䨇	0	13432
+14	62:6:4b	variant_pair	隠/𨼆	B	隠	𨼆	0	14238
+14	63:7:2b	lib_missing	all_zero:蠵	G	蠵	螭	0	14565
+14	63:7:3a	lib_missing	all_zero:潦	G	潦	漆	1	14556
+14	63:7:10a	ref_gap		A9		害	0	14563
+14	68:1:20b	lib_unrecognized	doubt_blocked:歸	H	歸	歸	1	15627
+14	69:7:21b	ref_ocr_diff	泉>丞	G	泉	丞	0	16088
+14	71:3:13b	lib_missing	all_zero:逶	C	逶	逵	1	16461
+14	72:4:20	near_form_guard	主/王	I	王	主	1	16684
+14	74:1:6	near_form_guard	大/太	C	大	太	1	17039
+14	78:6:13	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	17951
+14	78:7:2a	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	17963
+14	78:7:6a	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	17967
+14	90:7:3	near_form_guard	傅/𫝊	G	𫝊	傅	1	20079
+14	93:8:8	ref_final_diff	考>老	I	考	半	0	20441
+14	93:8:9	lib_unrecognized	clear:證	H	證	巧	0	20443
+14	98:8:6b	near_form_guard	一	H	一	一	1	21519
+14	100:1:1a	ref_final_diff	也>已	C	也	已	1	21742
+14	103:5:1	seg_defect	bleed	G	二	一	1	22500
+14	116:1:21a	variant_pair	既/旣	B	旣	既	0	25300
+14	117:2:18a	near_form_guard	大/太	C	大	太	1	25576
+14	118:3:19b	ref_lacuna	U+EC93	A2		淫	1	25851
+14	133:1:1	seg_defect	bleed	I	宣	安	1	29025
+14	135:1:21a	seg_defect	bleed	H	定	定	1	29455
+14	135:1:21b	seg_defect	bleed	G	竒	躬	0	29473
+14	152:4:1	seg_defect	merged	G	可	翮	0	32819
+14	152:4:2	ref_ocr_diff	及>來	G	及	來	0	32820
+14	152:4:4	seg_defect	merged	I	云	丑	1	32822
+14	152:5:2	ref_final_diff	曰>囬	C	曰	囬	1	32849
+14	152:5:3	seg_defect	merged	F	立	披	0	32850
+14	152:5:4	ref_final_diff	功>勤	I	功	勤	0	32851
+14	152:5:5	garble_gate		F	立	麒	1	32852
+15	4:1:5b	ref_ocr_diff	姚>如	G	姚	如	0	392
+15	8:8:7	ref_lacuna	U+EB09	A2		瓠	0	1433
+15	9:7:15	ref_gap		A9		岸	0	1645
+15	15:2:2a	seg_defect	bleed	H	孟	孟	1	2871
+15	16:1:20	seg_defect	bleed	I	傷	私	0	3086
+15	16:1:21	ref_gap		A1		陽	1	3087
+15	20:5:7a	ref_gap		A9		醇	1	4040
+15	20:5:10b	ref_gap		A9		醇	1	4056
+15	23:2:4	variant_pair	既/旣	B	旣	既	0	4621
+15	24:1:11b	ref_ocr_diff	五>辰	F	五	辰	0	4844
+15	24:1:14b	symbol_cell	○	A9		○	0	4847
+15	24:1:18a	lib_missing	all_zero:齩	G	齩	蔽	1	4840
+15	24:1:18b	ref_ocr_diff	姚>妙	G	姚	妙	0	4851
+15	24:1:19a	lib_sparse_dissent	齧>薪	E	齧	薪	1	4841
+15	24:1:21a	ref_ocr_diff	音>賁	G	音	賁	1	4843
+15	24:1:21b	lib_missing	all_zero:齩	G	齩	較	1	4854
+15	24:6:6b	garble_gate		I	安	皮	1	4962
+15	24:6:7b	garble_gate		F	也	刺	1	4963
+15	24:6:19b	lib_sparse_dissent	毆>殷	G	毆	殷	1	4978
+15	24:6:21b	seg_defect	bleed	E	驅	蘓	1	4980
+15	25:1:1	garble_gate		F	下	利	1	5030
+15	25:1:11b	ref_ocr_diff	畜>貪	E	畜	貪	0	5053
+15	25:1:13b	ref_ocr_diff	則>曠	G	則	曠	1	5055
+15	25:1:20b	ref_ocr_diff	不>狀	F	不	狀	0	5062
+15	26:1:3a	ref_ocr_diff	避>遐	G	避	遐	0	5258
+15	26:1:7a	symbol_cell	○	C		○	0	5262
+15	26:1:11b	ruling_conflict	human_unbound:加>也	H	也	也	0	5277
+15	40:7:11	seg_defect	bleed	H	一	一	0	8270
+15	45:8:1	seg_defect	bleed	G	二	江	1	9311
+15	52:2:8	near_form_guard	来/耒	C	耒	来	1	10551
+15	52:8:8	variant_pair	舍/舎	B	舍	舎	0	10677
+15	54:1:17	lib_missing	all_zero:凟	G	凟	殰	0	10875
+15	55:2:15	ref_lacuna	U+EC81	A2		淺	1	11062
+15	57:5:10	variant_pair	捜/搜	B	搜	捜	1	11456
+15	57:5:14	ref_lacuna		A2	〓	挾	1	11460
+15	61:8:2	group_abstain	xjz:lift	C	前	前	1	12176
+15	65:1:1	ref_gap		A9		儼	1	12780
+15	66:2:4b	near_form_guard	未/末	C	末	未	1	13081
+15	79:4:3b	lib_sparse_dissent	價>候	C	價	候	1	16174
+15	104:6:14b	variant_pair	捜/搜	B	搜	捜	1	21712
+15	108:6:7	seg_defect	bleed	G	販	鑒	1	22454
+15	121:1:1	ref_gap		A9		翼	0	25149
+15	121:1:10b	ref_ocr_diff	以>減	F	以	減	1	25161
+15	121:3:1	seg_defect	bleed	H	炭	仄	0	25194
+15	126:6:21	lib_missing	all_zero:𦭼	G	𦭼	艾	0	26299
+15	132:2:19	ref_lacuna	U+EB09	A2		瓠	0	27252
+15	137:8:1	group_abstain	xjz:lift	C	前	卷	1	28240
+15	137:8:2	lib_unrecognized	clear:漢	H	漢	四	0	28241
+15	137:8:7	lib_unrecognized	clear:四	C	四	一	1	28205
+16	2:1:2	occluded_with_ref		D	定	疑	0	2
+16	2:1:3	seg_defect	bleed	D	四	泗	1	3
+16	2:1:4	occluded_with_ref		D	庫	疆	0	4
+16	2:1:6	occluded_with_ref		D	書	牆	0	6
+16	4:1:1b	seg_defect	bleed	G	非	扑	1	457
+16	6:6:16	hard_pair	日/曰	C	日	曰	1	1118
+16	8:7:3	hard_pair	己/已	C	已	己	1	1609
+16	8:8:2a	hard_pair	己/已	C	已	己	1	1636
+16	17:2:15a	ref_lacuna		A2	〓	鶴	0	3599
+16	20:6:1	seg_defect	bleed	I	二	一	1	4501
+16	21:7:9a	symbol_cell	○	A9		○	0	4770
+16	23:8:5b	ref_gap		A9		倦	0	5241
+16	23:8:9a	ref_gap		A9		僊	0	5227
+16	25:8:13b	ref_ocr_diff	滅>減	G	滅	減	1	5705
+16	26:2:17	ref_lacuna		A2	〓	僊	0	5755
+16	27:3:21	ref_lacuna		A2	〓	僊	0	6047
+16	31:2:13	ref_lacuna	U+EA7B	A2		冢	1	6845
+16	31:5:8b	ref_lacuna	U+EA7B	A2		冡	1	6961
+16	32:3:3	ref_lacuna	U+EA7B	A2		冢	1	7148
+16	42:4:17a	group_abstain	yz:lift	C	子	予	1	9387
+16	42:4:19a	lib_unrecognized	doubt_blocked:三	H	三	三	1	9389
+16	42:8:6b	ref_lacuna	U+EA7B	A2		冢	1	9503
+16	49:3:14	variant_pair	嘗/甞	B	甞	嘗	1	10815
+16	69:7:4	ref_lacuna	U+EA7B	A2		冢	1	15281
+16	69:7:10b	ref_lacuna	U+EA7B	A2		冢	1	15291
+16	74:3:15b	lib_missing	all_zero:鏠	G	鏠	縫	0	16307
+16	75:7:3	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	16557
+16	76:3:21	ref_lacuna	U+EA7B	A2		冢	1	16679
+16	83:8:14	ref_lacuna	U+EB09	A2		瓠	1	18196
+16	104:8:8a	symbol_cell	○	A9		○	0	21855
+16	107:2:11	near_form_guard	大/太	C	大	太	1	22336
+16	107:3:13b	lib_missing	all_zero:瀐	G	瀐	纎	1	22378
+16	107:3:15b	ref_gap		A9		纎	1	22380
+16	107:3:17b	ref_gap		A9		没	1	22382
+16	107:8:13a	near_form_guard	天/夭	C	天	夭	1	22520
+16	111:1:15	near_form_guard	大/太	C	大	太	1	23203
+16	113:1:18	near_form_guard	大/太	C	大	太	1	23573
+16	114:1:14	group_abstain	dt:lift	C	大	太	1	23740
+16	115:2:18a	symbol_cell	○	C		○	1	23965
+16	115:7:2a	symbol_cell	○	A9		○	0	24100
+16	115:7:9	variant_pair	參/叄	B	叄	參	0	24111
+16	116:8:12	near_form_guard	大/太	C	大	太	1	24357
+16	118:3:16	near_form_guard	尸/戸	C	尸	戸	0	24641
+16	118:5:13	near_form_guard	尸/戸	C	尸	戸	0	24705
+16	118:6:1	ref_lacuna	U+EF6E	A2		揚	1	24714
+16	118:7:21	near_form_guard	大/太	C	大	太	1	24763
+16	119:4:19	group_abstain	dt:lift	C	大	太	1	24890
+16	123:2:6	group_abstain	dt:lift	C	大	太	1	25575
+16	125:5:4	group_abstain	dt:lift	C	大	太	1	26026
+16	126:4:13	group_abstain	dt:lift	C	大	太	1	26197
+16	127:1:1a	garble_gate		F	也	遏	0	26344
+16	128:1:21a	near_form_guard	大/太	C	大	太	1	26571
+16	128:4:12	group_abstain	dt:lift	C	大	太	1	26650
+16	132:1:2	near_form_guard	祇/祗	G	祇	祗	1	27328
+16	137:8:12	near_form_guard	大/太	C	大	太	1	28536
+16	140:2:15	near_form_guard	大/太	C	大	太	1	29068
+16	140:6:3a	near_form_guard	天/夭	I	天	夭	1	29152
+16	143:2:20	near_form_guard	大/太	C	大	太	1	29654
+16	145:6:17	near_form_guard	大/太	C	大	太	1	30092
+16	146:4:9b	group_abstain	dt:lift	C	大	太	1	30249
+16	148:4:13	ref_ocr_diff	墬>墮	G	墬	墮	0	30656
+16	149:8:16b	near_form_guard	天/夭	C	天	夭	1	30998
+16	151:1:1a	ref_final_diff	曰>白	C	曰	白	0	31178
+16	151:8:11	near_form_guard	大/太	C	大	太	1	31398
+16	153:7:12	ref_lacuna	U+EA7B	A2		冢	1	31728
+16	155:2:14	ref_lacuna		A2	〓	體	1	32060
+16	155:3:12a	ref_gap		A9		體	0	32079
+16	155:3:14a	lib_missing	all_zero:髓	G	髓	體	0	32081
+16	155:3:20b	ref_gap		A9		贍	1	32105
+16	155:4:3a	ref_lacuna		A2	〓	體	1	32109
+16	156:6:14a	near_form_guard	傅/傳	G	傳	傅	1	32343
+16	159:7:10	lib_missing	all_zero:圈	C	圈	圗	1	32899
+16	163:5:5	variant_pair	阨/阸	B	阸	阨	0	33524
+16	165:6:4	ref_lacuna		A2	〓	體	1	33880
+16	165:6:6	ref_lacuna		A2	〓	體	0	33882
+16	165:6:10	ref_lacuna		A2	〓	體	0	33886
+17	2:1:1	occluded_with_ref		D	欽	繖	1	172
+17	2:1:2	occluded_with_ref		D	定	鑿	0	173
+17	2:1:3	occluded_with_ref		D	四	聰	1	174
+17	2:1:4	occluded_with_ref		D	庫	悼	1	175
+17	2:1:5	occluded_with_ref		D	全	隆	0	176
+17	2:1:6	occluded_with_ref		D	書	檮	0	177
+17	2:3:4	seg_defect	bleed	D	令	裴	1	226
+17	3:6:10b	ref_lacuna		A2	〓	虧	0	561
+17	18:8:13	variant_pair	偃/匽	B	匽	偃	0	3574
+17	31:2:21	ref_lacuna	U+EF6E	A2		揚	1	5864
+17	37:8:21	near_form_guard	尸/戸	C	尸	戸	0	7019
+17	44:7:14	hard_pair	日	C	日	日	1	8317
+17	45:8:5b	hard_pair	日/曰	C	日	曰	1	8553
+17	52:3:16	ref_lacuna	U+EF6C	A2		場	1	9669
+17	54:8:9	hard_pair	日	C	日	日	1	10136
+17	74:6:14	variant_pair	㣲/微	B	微	㣲	1	13657
+17	100:1:17b	lib_missing	all_zero:雙	H	雙	斐	0	18249
+17	115:4:14b	group_demoted	js:review	C	申	申	1	21659
+17	125:7:5	ref_lacuna	U+EF6E	A2		揚	1	23576
+17	125:7:9b	ref_lacuna	U+EF6E	A2		揚	1	23585
+17	125:7:11a	ref_lacuna	U+EF6E	A2		揚	1	23582
+17	129:1:10	ref_lacuna		A2	〓	禮	1	24184
+17	129:1:16a	ref_lacuna		A2	〓	被	1	24190
+17	140:8:1b	near_form_guard	傅/傳	G	傳	傅	1	26441
+17	145:8:4b	ref_ocr_diff	殺>菽	G	殺	菽	1	27392
+17	152:8:20b	variant_pair	傳/𫝊	B	傳	𫝊	1	28962
+17	153:6:1	ref_final_diff	舊>齒	I	舊	齒	1	29073
+17	153:6:2	ref_final_diff	祀>祖	I	祀	祖	1	29074
+17	153:6:3	garble_gate		I	凡	購	0	29075
+17	153:6:4	seg_defect	merged	I	六	刋	1	29076
+17	154:3:7	near_form_guard	傅/傳	G	傳	傅	1	29171
+17	154:8:16	ref_ocr_diff	栖>柄	G	栖	柄	0	29285
+17	155:5:21	group_ref_dissent	yr:lift	G	二	一	1	29795
+17	157:3:10	variant_pair	苖/苗	B	苗	苖	0	29678
+17	157:3:12	variant_pair	苖/苗	B	苗	苖	1	29680
+18	2:3:4	seg_defect	bleed	D	令	長	1	56
+18	2:5:3	seg_defect	bleed	A9		土	1	88
+18	2:5:4	seg_defect	bleed	A9		心	1	89
+18	2:6:10	occluded_no_ref		D		貌	0	118
+18	2:6:11	seg_defect	merged	D		長	0	119
+18	2:6:13	ref_gap		A9		亡	0	121
+18	2:6:14	seg_defect	clipped	A9		吕	0	122
+18	2:6:15	near_form_guard	二	H	二	二	0	123
+18	2:8:14a	ref_final_diff	乂>又	C	乂	又	1	169
+18	3:2:19b	lib_unrecognized	doubt_blocked:之	H	之	之	1	248
+18	4:7:2	variant_pair	貌/貎	B	貎	貌	0	608
+18	7:2:20	seg_defect	clipped	C		人	0	1041
+18	7:5:7	near_form_guard	傅/傳	G	傳	傅	1	1103
+18	10:1:6	near_form_guard	傅/傳	G	傳	傅	1	1609
+18	19:6:16	group_abstain	zy:joint	C	子	于	1	3763
+18	24:2:14a	lib_missing	own_zero_borrow_has:𠂻	G	𠂻	哀	1	4671
+18	29:8:21b	group_abstain	men:lift	C	閔	閉	1	5982
+18	33:6:18	seg_defect	bleed	G	書	士	1	6758
+18	35:1:7	near_form_guard	傅/傳	G	傳	傅	1	6994
+18	38:1:2a	group_abstain	xjz:lift	C	齊	齋	0	7630
+18	45:5:9	ref_lacuna	U+EF6E	A2		揚	1	9138
+18	60:7:4	seg_defect	bleed	G	楚	禁	1	12486
+18	60:7:5b	seg_defect	bleed	H	魚	魚	0	12501
+18	68:8:21b	ref_final_diff	屯>七	C	屯	七	0	14326
+18	69:4:15b	group_demoted	guang:review	C	廣	廣	0	14453
+18	70:1:1	seg_defect	bleed	H	年	十	1	14581
+18	71:2:2	variant_pair	嵗/歳	B	嵗	歳	1	14834
+18	84:4:1	seg_defect	bleed	H	澤	澤	1	17424
+18	89:6:16	near_form_guard	傅/傳	G	傳	傅	1	18345
+18	92:4:4	seg_col_unaligned	18:92:4	A9		臺	1	18780
+18	92:4:5	seg_col_unaligned	18:92:4	A9		擊	0	18781
+18	92:4:10	seg_col_unaligned	18:92:4	A9		省	1	18786
+18	92:4:11	seg_defect	bleed	A9		敢	1	18787
+18	92:4:15	seg_col_unaligned	18:92:4	A9		學	0	18791
+18	95:7:5	near_form_guard	傅/傳	G	傳	傅	1	19440
+18	101:2:6	near_form_guard	利/剥	G	剥	利	0	20658
+18	102:5:14b	group_demoted	wxs:review	C	戊	戊	1	20977
+18	103:4:11	hard_pair	己/已	C	已	己	1	21169
+18	106:5:13	hard_pair	已	C	已	已	1	21791
+18	106:8:3	seg_defect	bleed	H	以	以	1	21844
+18	107:2:5	hard_pair	己/已	C	已	己	1	21888
+18	107:2:9	near_form_guard	傅/傳	G	傳	傅	1	21892
+18	112:2:3	variant_pair	墮/墯	B	墯	墮	0	22880
+18	117:8:15	near_form_guard	傅/傳	G	傳	傅	1	23995
+18	121:8:6	near_form_guard	尸/戸	C	尸	戸	0	24856
+18	123:4:7	lib_unrecognized	doubt_blocked:之	H	之	之	1	25112
+18	128:4:8	variant_pair	嵗/歳	B	嵗	歳	1	26044
+18	129:4:3	seg_defect	bleed	G	王	吾	0	26225
+18	130:1:1a	seg_defect	bleed	H	恭	辰	1	26343
+18	132:6:17	near_form_guard	傅/傳	G	傳	傅	1	26903
+18	138:1:4	ref_lacuna	U+EF6E	A2		揚	1	27945
+18	139:1:1	variant_pair	嵗/歲	B	嵗	歲	1	28115
+18	140:8:21	variant_pair	嵗/歲	B	嵗	歲	1	28543
+18	144:1:21a	near_form_guard	東/車	I	車	東	1	29242
+18	146:8:13b	ref_lacuna	U+E3D0	A2		免	1	29863
+18	147:4:11a	group_demoted	guang:review	C	廣	廣	1	29949
+18	150:5:21a	symbol_cell	口	C		口	1	30612
+18	150:5:21b	ref_ocr_diff	如>女	B	如	女	1	31626
+18	152:6:19	near_form_guard	傅/傳	G	傳	傅	1	31071
+18	154:5:9	symbol_cell	○	A1		○	0	31381
+19	2:1:1	occluded_with_ref		D	欽	歡	0	1
+19	2:4:5	seg_defect	bleed	G	夫	吞	0	69
+19	2:4:11	seg_defect	bleed	D	琅	琅	1	75
+19	3:8:13	lib_unrecognized	lib_other:心	H	心	空	0	348
+19	6:1:11	ref_gap		A9		毐	0	725
+19	6:1:12	seg_defect	bleed	A9		因	0	726
+19	17:2:13	near_form_guard	傅/傳	G	傳	傅	1	2975
+19	20:1:1a	variant_pair	陰/隂	B	陰	隂	0	3561
+19	26:8:17	variant_pair	榖/穀	H	榖	穀	1	5162
+19	26:8:19	near_form_guard	傅/傳	G	傳	傅	1	5164
+19	36:1:19	near_form_guard	傅/傳	G	傳	傅	1	6880
+19	36:4:13	variant_pair	䨇/雙	B	雙	䨇	0	6947
+19	44:5:10b	ref_lacuna		A2	〓	輯	1	8605
+19	45:1:1a	near_form_guard	章/韋	I	章	韋	1	8695
+19	48:8:5a	near_form_guard	傅/傳	G	傳	傅	1	9529
+19	49:4:13	near_form_guard	傅/傳	G	傳	傅	1	9652
+19	55:2:15	near_form_guard	傅/傳	G	傳	傅	1	10801
+19	56:8:21	variant_pair	嵗/歲	B	嵗	歲	1	11182
+19	59:7:11	near_form_guard	傅/𫝊	G	𫝊	傅	1	11727
+19	61:4:15	ref_lacuna	U+EA7B	A2		冢	1	12030
+19	65:5:8	group_abstain	zy:joint	C	予	于	1	12842
+19	65:7:19	ref_ocr_diff	衰>哀	G	衰	哀	1	12903
+19	70:4:19	ref_gap		A9		卽	1	13682
+19	70:4:20	ref_gap		A9		産	0	13683
+19	78:5:17	hard_pair	曰	C	曰	曰	1	15410
+19	80:2:16	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	15748
+19	80:2:21b	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	15758
+19	80:3:1a	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	15759
+19	95:5:13b	ref_lacuna		A2	〓	僞	0	19268
+19	95:6:14b	ref_lacuna		A2	〓	捕	1	19311
+19	95:8:2b	ref_lacuna		A2	〓	徧	1	19373
+19	100:2:16	hard_pair	日	C	日	日	1	20241
+19	102:5:8b	ref_lacuna		A2	〓	潰	1	20755
+19	106:8:7	hard_pair	日	C	日	日	1	21563
+19	112:7:1b	seg_defect	bleed	G	耽	先	0	22593
+19	116:1:12	near_form_guard	傅/傳	G	傳	傅	1	23202
+19	116:4:21	ref_lacuna		A2	〓	誓	1	23280
+19	118:1:3	ref_ocr_diff	毁>般	G	毁	般	1	23568
+19	119:3:4	hard_pair	己/已	C	已	己	1	23796
+19	125:3:9a	lib_unrecognized	doubt_blocked:師	H	師	師	1	25071
+19	125:6:1a	seg_defect	bleed	G	楚	足	0	25156
+19	125:6:1b	seg_defect	bleed	G	于	丁	1	25171
+19	125:7:1a	group_ref_dissent	yr:lift	G	二	一	1	25194
+19	128:3:21b	seg_defect	bleed	H	姊	姊	0	25733
+19	139:1:7	ref_lacuna	U+1007CA	A2	􀟊	沮	1	27786
+19	139:2:15b	ref_lacuna	U+1007CA	A2	􀟊	𢎞	0	27842
+19	139:2:17a	ref_lacuna	U+1007CA	A2	􀟊	溷	1	27823
+19	139:2:18b	ref_lacuna	U+1007CA	A2	􀟊	沮	1	27845
+19	141:5:1	group_ref_dissent	yr:lift	E	二	一	1	28286
+19	147:8:5	ref_gap		A6		登	1	29397
+21	2:1:1	seg_defect	bleed	D	欽	鑿	0	1
+21	2:1:2	seg_defect	bleed	D	定	參	1	2
+21	2:1:3	occluded_with_ref		D	四	聰	0	3
+21	2:1:4	occluded_with_ref		D	庫	婢	0	4
+21	2:1:5	occluded_with_ref		D	全	全	1	5
+21	2:1:6	occluded_with_ref		D	書	君	0	6
+21	2:2:10	seg_defect	bleed	D	下	躡	1	31
+21	2:3:12	seg_defect	bleed	D	令	繼	1	56
+21	2:4:4	seg_defect	bleed	A9		臺	0	69
+21	2:4:5	seg_defect	bleed	A9		哭	0	70
+21	2:4:10	seg_defect	merged	D		藍	1	75
+21	2:8:1a	seg_defect	bleed	D	氐	幾	0	163
+21	3:3:20a	ref_lacuna	U+EF6E	A2			1	300
+21	5:7:8b	lib_missing	all_zero:礫	G	礫	磔	1	992
+21	6:7:13	ref_ocr_diff	开>开	G	开	升	1	1260
+21	6:7:19b	ref_ocr_diff	开>开	G	开	丹	0	1274
+21	8:1:15	lib_missing	all_zero:𠟼	G	𠟼	剽	1	1597
+21	9:1:1	seg_defect	merged	A9		螭	0	1841
+21	11:6:14a	ref_ocr_diff	开>开	G	开	升	1	2581
+21	11:7:17a	ref_ocr_diff	开>开	G	开	升	1	2613
+21	12:4:4b	near_form_guard	日/田	C	日	田	1	2794
+21	13:4:18	ref_ocr_diff	回>固	C	回	固	1	3067
+21	13:7:12	ref_lacuna		A2	〓	曼	0	3161
+21	13:7:16a	ref_lacuna		A2	〓	曼	1	3165
+21	15:1:12a	ref_ocr_diff	㸐>難	G	㸐	難	1	3475
+21	15:1:12b	ref_ocr_diff	㸐>難	G	㸐	難	1	3483
+21	15:1:16	ref_gap		A6		解	0	3487
+21	15:1:17	ref_gap		A9		上	1	3488
+21	16:2:17a	ref_lacuna	U+ED3F	A2		弦	1	3761
+21	16:2:19b	ref_lacuna	U+ED3F	A2		肱	1	3772
+21	16:4:6b	ref_gap		A9		西	1	3814
+21	16:4:10b	ref_ocr_diff	饒>繞	G	饒	繞	1	3819
+21	20:5:1	ref_gap		A9		𪶁	0	4815
+21	20:5:4b	ref_gap		A9		𪶁	0	4826
+21	20:8:4b	near_form_guard	關/𮤚	G	關	𮤚	1	4939
+21	21:1:7	seg_defect	bleed	G	萬	苖	0	4963
+21	21:1:8	seg_defect	bleed	G	八	只	0	4964
+21	24:3:21b	lib_missing	all_zero:㶟	G	㶟	潔	1	5836
+21	28:7:21	ref_lacuna		A2	〓	臚	1	7004
+21	31:8:21a	near_form_guard	關/𮤚	G	關	𮤚	0	7753
+21	32:6:1	hard_pair	日	C	日	日	1	7895
+21	35:8:21b	variant_pair	陰/隂	B	陰	隂	0	8764
+21	36:5:15b	ref_ocr_diff	二>干	G	二	干	1	8942
+21	42:2:8	hard_pair	己/已	C	己	已	1	10360
+21	42:2:10b	hard_pair	己/已	C	已	己	1	10364
+21	44:1:11b	near_form_guard	一	H	一	一	1	10865
+21	44:2:21	group_demoted	fc:review	C	傅	傅	1	10904
+21	49:6:20	near_form_guard	關/𮤚	E	關	𮤚	0	12121
+21	50:1:4	lib_missing	all_zero:牂	B	牂	將	1	12168
+21	53:7:17b	variant_pair	邉/邊	C	邉	邊	1	13002
+21	53:8:1a	seg_defect	bleed	G	音	言	1	13007
+21	55:1:15b	ref_lacuna	U+EA60	A2		傾	0	13282
+21	55:3:2a	lib_missing	all_zero:獢	G	獢	橋	1	13332
+21	55:3:5b	lib_missing	all_zero:軜	G	軜	輔	1	13352
+21	55:3:13a	lib_missing	all_zero:馵	G	馵	弄	0	13343
+21	59:8:14a	ref_final_diff	禄>			祿	0	14258
+21	62:1:9b	variant_pair	参/參	B	參	参	0	14712
+21	70:6:10b	variant_pair	夲/本	B	本	夲	0	16533
+21	73:6:17	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	17129
+21	79:4:2b	lib_missing	all_zero:冇	E	冇	有	0	18343
+21	82:5:1	evict_recheck	evict_review	H	足	足	1	19029
+21	82:5:2	evict_recheck	evict_review	H	智	智	0	19030
+21	82:5:3	evict_recheck	evict_review	H	其	其	1	19031
+21	82:5:4	evict_recheck	evict_review	H	失	失	1	19032
+21	82:5:5	evict_recheck	evict_review	H	夸	夸	1	19033
+21	82:5:6	evict_recheck	evict_review	G	奢	著	1	19034
+21	82:5:7	evict_recheck	evict_review	H	朋	朋	1	19035
+21	82:5:8	evict_recheck	evict_review	H	黨	黨	1	19036
+21	82:5:9	evict_recheck	evict_review	H	言	言	1	19037
+21	82:5:10	evict_recheck	evict_review	H	與	與	1	19038
+21	82:5:11	evict_recheck	evict_review	H	行	行	0	19039
+21	82:5:12	evict_recheck	evict_review	H	繆	繆	0	19040
+21	82:5:13	evict_recheck	evict_review	G	虚	虛	1	19041
+21	82:5:14	evict_recheck	evict_review	H	詐	詐	1	19042
+21	82:5:15	evict_recheck	evict_review	H	不	不	0	19043
+21	82:5:16	evict_recheck	evict_review	H	情	情	1	19044
+21	82:5:17a	evict_recheck	evict_review	H	師	師	1	19045
+21	82:5:17b	evict_recheck	evict_review	H	可	可	0	19049
+21	82:5:18a	evict_recheck	evict_review	H	古	古	1	19046
+21	82:5:18b	evict_recheck	evict_review	H	得	得	0	19050
+21	82:5:19a	evict_recheck	evict_review	H	曰	曰	1	19047
+21	82:5:19b	evict_recheck	evict_review	H	其	其	1	19051
+21	82:5:20a	evict_recheck	evict_review	H	不	不	0	19048
+21	82:5:20b	evict_recheck	evict_review	H	情	情	1	19052
+21	82:5:21	evict_recheck	evict_review	H	急	急	1	19053
+21	86:8:16b	ref_lacuna	U+EA7B	A2		冢	1	19901
+21	90:3:6	variant_pair	濅/𡫏	B	濅	𡫏	1	20518
+21	90:3:10b	variant_pair	濅/𡫏	B	濅	𡫏	1	20525
+21	90:7:20b	near_form_guard	閣/閤	C	閤	閣	1	20635
+21	90:8:1b	near_form_guard	圃/圓	C	圓	圃	1	20639
+21	90:8:18b	hard_pair	己/已	C	已	己	1	20665
+21	95:1:9a	ref_lacuna	U+EF6E	A2		揚	1	21466
+21	95:2:16b	ref_lacuna	U+EF6E	A2		揚	1	21536
+21	100:3:4	seg_defect	bleed	H	人	外	1	22636
+21	100:4:2	seg_defect	merged	G	大	吠	1	22660
+21	100:4:4	ref_ocr_diff	至>筆	F	至	筆	1	22662
+21	100:7:5	hard_pair	己/已	C	已	己	1	22730
+21	104:2:16	hard_pair	日	C	日	日	1	23295
+21	109:5:4	lib_missing	all_zero:觽	G	觽	觴	0	24186
+21	111:4:17	near_form_guard	傅/傳	G	傳	傅	1	24514
+22	2:1:1	occluded_with_ref		D	欽	繖	1	1
+22	2:1:2	seg_defect	bleed	D	定	懐	1	2
+22	2:1:3	occluded_with_ref		D	四	禱	1	3
+22	2:1:4	seg_defect	merged	D	庫	韓	1	4
+22	2:1:5	seg_defect	merged	D	全	全	0	5
+22	2:1:6	occluded_with_ref		D	書	檮	0	6
+22	8:5:10	ref_lacuna	U+EB09	A2		瓠	1	1479
+22	10:5:7	variant_pair	嵗/歳	B	嵗	歳	1	1897
+22	36:2:21	near_form_guard	大/太	C	大	太	1	7256
+22	38:2:15a	variant_pair	沒/没	B	沒	没	1	7618
+22	43:1:17	ref_ocr_diff	濅>變	G	濅	變	0	8560
+22	43:2:14a	ref_ocr_diff	濅>變	G	濅	變	0	8578
+22	45:1:1	lib_unrecognized	clear:備	H	備	備	1	8960
+22	52:4:6	ref_final_diff	朞>春	I	朞	春	0	10190
+22	53:8:10	lib_unrecognized	doubt_blocked:證	H	證	證	1	10446
+22	57:6:6b	near_form_guard	主/王	I	王	主	1	11164
+22	68:5:7b	variant_pair	夲/本	B	本	夲	0	13323
+22	70:8:15a	variant_pair	扵/於	B	於	扵	1	13807
+22	74:6:3	near_form_guard	傅/傳	G	傳	傅	1	14564
+22	74:7:3	near_form_guard	傅/傳	G	傳	傅	1	14590
+22	84:8:14	near_form_guard	傅/傳	G	傳	傅	1	16522
+22	86:3:5a	ref_lacuna	U+EF6E	A2		揚	1	16829
+22	86:3:6a	variant_pair	䧺/雄	B	雄	䧺	1	16830
+22	86:6:1	ref_lacuna	U+EF6E	A2		揚	1	16889
+22	87:1:11a	ref_lacuna	U+EF6E	A2		揚	1	16962
+22	90:8:5	ref_lacuna	U+EF6E	A2		揚	1	17803
+22	91:1:17	ref_lacuna	U+EF6E	A2		揚	1	17836
+22	97:6:9a	ref_final_diff	宋>○	C	宋	○	0	19233
+22	97:6:10a	lib_unrecognized	doubt_blocked:宋	C	宋	宋	1	19234
+22	100:5:1	ref_lacuna	U+EF6E	A2			1	19762
+22	100:6:14a	ref_lacuna	U+EF6E	A2		揚	1	19802
+22	100:6:15a	variant_pair	䧺/雄	B	雄	䧺	1	19803
+22	101:5:14	ref_lacuna	U+EF6E	A2			1	19991
+22	103:4:1	near_form_guard	關/𮤚	E	關	𮤚	0	20385
+22	107:3:16b	lib_missing	own_zero_borrow_has:嗛	G	嗛	喋	0	21207
+22	118:4:16b	near_form_guard	人/入	C	人	入	1	23505
+22	119:1:18b	ref_gap		A9		𢁰	0	23648
+22	120:1:1	manual_cells_remapped		F		𦵏	0	23844
+22	120:1:8b	manual_cells_remapped		A9		者	0	23862
+22	120:1:9b	manual_cells_remapped		C	說	説	1	23863
+22	120:3:7a	ref_ocr_diff	篇>髙	G	篇	髙	0	23903
+22	120:3:7b	ref_gap		C		曰	0	23913
+22	120:3:13b	ref_gap		A6		董	1	23919
+22	120:3:17	ref_gap		A9		孫	1	23922
+22	120:4:11a	near_form_guard	主/王	I	王	主	1	23938
+22	120:4:13a	ref_final_diff	成>			成	1	23940
+22	121:3:8b	near_form_guard	主/王	I	王	主	1	24110
+22	121:6:11	seg_defect	bleed	A6		丑	0	24183
+22	121:6:12	ref_gap		A9		汩	1	38031
+22	121:6:13	lib_unrecognized	doubt_blocked:之	H	之	之	1	24184
+22	121:6:14	lib_unrecognized	doubt_blocked:無	H	無	無	0	24186
+22	121:6:15	lib_unrecognized	doubt_blocked:不	C	不	不	0	24187
+22	121:6:16a	seg_defect	bleed	G	貫	才	0	24189
+22	121:6:16b	seg_defect	bleed	E	之	言	1	38035
+22	121:6:20a	near_form_guard	主/王	E	王	主	1	38033
+22	121:7:3	lib_sparse_dissent	綜>虹	F	綜	虹	1	24203
+22	122:1:1	seg_defect	bleed	I	神	百	1	24247
+22	122:6:1	seg_defect	bleed	C	尹	曰	0	24388
+22	123:1:2b	variant_pair	劒/劔	B	劔	劒	0	24480
+22	125:6:10b	ref_ocr_diff	養>一	F	養	一	0	25025
+22	125:6:11b	ref_ocr_diff	生>董	F	生	董	1	25026
+22	125:6:19	ref_gap		A9		養	0	25033
+22	125:8:13b	ref_final_diff	車>			車	1	25084
+22	127:1:1	seg_defect	bleed	C	也	曰	1	25334
+22	127:2:1	seg_defect	bleed	G	此	言	0	25356
+22	127:3:1	seg_defect	bleed	G	凡	曰	0	25378
+22	127:5:1	seg_defect	bleed	G	力	曰	1	25424
+22	127:8:1a	seg_defect	bleed	G	讀	言	1	25499
+22	127:8:1b	seg_defect	bleed	G	譬	棄	1	25501
+22	128:3:1	seg_defect	clipped	A9		圜	0	25566
+22	128:3:4a	ref_ocr_diff	流>充	G	流	充	1	25570
+22	128:3:4b	seg_col_unaligned	22:128:3	A6		流	1	25580
+22	128:3:5a	lib_sparse_dissent	裔>青	G	裔	青	0	25571
+22	128:3:5b	seg_col_unaligned	22:128:3	A9		在	0	25581
+22	128:3:19	seg_col_unaligned	22:128:3	A9		曲	0	25595
+22	128:3:20	seg_col_unaligned	22:128:3	C		迫	1	37976
+22	128:4:1	seg_defect	clipped	C		圖	1	25597
+22	128:5:1	seg_defect	clipped	C		田	0	25622
+22	128:5:5a	ref_ocr_diff	諸>首	G	諸	首	0	25627
+22	128:5:5b	ref_gap		A9		商	1	25636
+22	128:5:6a	ref_ocr_diff	野>子	G	野	子	1	25628
+22	128:5:6b	ref_gap		A9		男	1	25637
+22	128:5:19	ref_final_diff	聖>			聖	1	25650
+22	128:7:4a	ref_final_diff	愈>			愈	0	25679
+22	128:7:5	ref_final_diff	若>			若	1	25684
+22	129:1:10a	near_form_guard	主/王	I	王	主	1	25735
+22	133:2:8	seg_defect	clipped	A9		睦	0	26477
+22	133:2:9	ref_gap		A9		扁	1	26478
+22	135:5:11b	ref_lacuna		A2	〓	聼	1	26938
+22	135:5:13a	ref_lacuna		A2	〓	職	0	26935
+22	137:3:7	near_form_guard	主/王	I	王	主	1	27243
+22	143:5:15a	ref_lacuna	U+EF6E	A2		揚	1	28338
+22	144:8:2	ref_lacuna	U+EF6E	A2		揚	1	28584
+22	147:4:1a	lib_unrecognized	doubt_blocked:通	H	通	通	0	29070
+22	150:5:6b	symbol_cell	○	C		口	0	29662
+22	150:6:11b	lib_sparse_dissent	㬰>史	G	㬰	史	0	29695
+22	152:5:8b	group_demoted	feng:review	C	逢	逢	1	30022
+22	152:7:9b	group_demoted	guang:review	C	廣	廣	1	30068
+22	154:5:5a	lib_missing	all_zero:𩌽	G	𩌽	輓	0	30395
+22	156:1:4a	seg_defect	clipped	C		曰	0	30707
+22	165:7:3	ref_lacuna	U+EB25	A2		孤	1	32408
+22	165:7:4	variant_pair	虚/虛	B	虚	虛	1	32409
+22	174:1:20b	near_form_guard	千/干	I	干	千	1	33961
+22	174:4:8b	ref_ocr_diff	𦘕>晝	G	𦘕	晝	1	34070
+22	182:7:10	near_form_guard	主/王	I	王	主	1	35625
+22	184:5:17	ref_lacuna	U+EF6A	A2		楊	1	35943
+22	184:7:5	near_form_guard	主/王	I	王	主	1	35978
+22	185:1:7a	symbol_cell	○	C		口	0	36037
+22	185:6:9	near_form_guard	主/王	I	王	主	1	36218
+22	185:8:3b	group_abstain	hou:lift	C	𠋫	候	1	36269
+22	188:4:21	seg_defect	bleed	G	使	時	0	36700
+22	188:5:21	seg_defect	bleed	G	事	童	0	36721
+22	188:7:21	seg_defect	bleed	C	正	罷	0	36763
+22	190:7:8	ref_lacuna	U+EBEB	A2		擔	1	37087
+22	190:7:18	near_form_guard	即/郎	I	即	郎	1	37097
+22	193:2:13	ref_final_diff	揚>	I	揚		1	37491
+23	2:2:3	ref_gap		A6		繫	1	8
+23	2:2:4	ref_gap		A4		養	0	9
+23	2:2:7	ref_gap		A4		撫	1	12
+23	2:2:8	ref_gap		A6		繼	0	13
+23	2:8:8b	garble_gate		I	志	忘	1	137
+23	2:8:9b	ref_final_diff	屬>騑	I	屬	騑	0	138
+23	2:8:11a	garble_gate		I	地	施	1	135
+23	2:8:12a	garble_gate		F	理	驩	1	136
+23	2:8:21b	ref_final_diff	古>占	I	古	占	1	151
+23	5:3:9a	ref_ocr_diff	為>母	F	為	母	0	16518
+23	5:3:15	hard_pair	日/曰	C	曰	日	1	682
+23	5:4:12a	ref_gap		A9		斤	1	728
+23	5:4:12b	ref_gap		A9		戸	0	16520
+23	5:4:13	ref_gap		A9		督	1	729
+23	5:4:20a	ref_ocr_diff	罾>會	C	罾	會	0	736
+23	5:4:21b	ref_gap		A6		伊	0	16524
+23	5:5:1b	seg_defect	merged	A6		襌	0	738
+23	5:5:2b	seg_defect	merged	F	維	維	1	16464
+23	5:5:4b	ref_ocr_diff	曾>纓	F	曾	纓	0	741
+23	5:5:17b	seg_col_unaligned	23:5:5	A9		愷	0	760
+23	5:5:18b	seg_defect	clipped	C		田	1	16466
+23	5:5:19a	seg_defect	clipped	A9		古	1	757
+23	5:5:20a	seg_defect	clipped	A9		丁	1	16465
+23	5:5:21a	seg_col_unaligned	23:5:5	C		乙	0	758
+23	5:6:9b	seg_col_unaligned	23:5:6	C		曰	0	16527
+23	5:6:15	seg_col_unaligned	23:5:6	A9		旁	0	782
+23	5:6:17a	seg_col_unaligned	23:5:6	A9		冓	1	784
+23	5:6:17b	seg_col_unaligned	23:5:6	C		曰	0	16529
+23	5:6:20a	seg_col_unaligned	23:5:6	A9		鳥	1	787
+23	5:6:20b	seg_col_unaligned	23:5:6	C		曰	1	16530
+23	5:7:12b	ref_gap		A6		善	0	809
+23	5:7:16b	variant_pair	慿/憑	B	慿	憑	1	16532
+23	6:3:5a	ref_gap		A9		乎	0	848
+23	6:3:5b	ref_gap		A9		井	1	16540
+23	6:3:6a	ref_gap		A9		寸	0	849
+23	6:3:6b	ref_gap		A9		奈	0	16541
+23	6:3:16a	near_form_guard	木/本	E	本	木	0	874
+23	6:4:4a	seg_col_unaligned	23:6:4	A9		寸	1	883
+23	6:4:4b	seg_col_unaligned	23:6:4	A9		原	0	16542
+23	6:4:13a	seg_col_unaligned	23:6:4	A9		寸	0	892
+23	6:4:13b	seg_col_unaligned	23:6:4	A9		屬	0	16543
+23	6:4:17a	seg_col_unaligned	23:6:4	A9		寸	0	895
+23	6:4:17b	seg_col_unaligned	23:6:4	A9		房	0	16544
+23	6:4:18	seg_col_unaligned	23:6:4	A9		劎	1	906
+23	6:4:19	seg_col_unaligned	23:6:4	A9		援	1	907
+23	6:5:4a	ref_ocr_diff	尉>寸	G	尉	寸	0	913
+23	6:5:4b	ref_gap		A9		原	0	16545
+23	6:5:19a	ref_gap		A9		寸	1	928
+23	6:5:19b	ref_gap		A9		屈	0	16551
+23	6:6:14a	ref_gap		A9		音	0	952
+23	6:6:14b	ref_gap		C		曰	1	16552
+23	7:2:9b	seg_defect	clipped	A6		多	1	1055
+23	7:2:19b	ref_gap		A9		月	1	16560
+23	7:3:2a	symbol_cell	日	C		日	0	1069
+23	7:3:2b	seg_col_unaligned	23:7:3	A9		貝	1	16561
+23	7:3:3	hard_pair	己/已	C	已	己	1	1070
+23	7:3:5a	seg_col_unaligned	23:7:3	A9		忖	0	1072
+23	7:3:5b	seg_col_unaligned	23:7:3	A9		貝	1	16562
+23	7:3:12a	seg_col_unaligned	23:7:3	A9		呼	1	1087
+23	7:3:12b	seg_col_unaligned	23:7:3	A9		月	1	16563
+23	7:3:13a	seg_col_unaligned	23:7:3	C		目	1	1088
+23	7:3:13b	seg_col_unaligned	23:7:3	C		曰	1	16564
+23	7:3:16a	seg_col_unaligned	23:7:3	A9		重	1	1091
+23	7:3:16b	seg_col_unaligned	23:7:3	C		才	0	16565
+23	7:3:21b	ref_ocr_diff	得>魏	F	得	魏	1	16568
+23	7:4:11a	ref_gap		A9		乍	1	1107
+23	7:4:11b	ref_gap		A9		言	1	16569
+23	7:6:1a	seg_col_unaligned	23:7:6	A6		楚	0	1145
+23	7:6:1b	seg_col_unaligned	23:7:6	A6		翼	0	16574
+23	7:6:2a	seg_col_unaligned	23:7:6	A9		寸	0	1146
+23	7:6:2b	seg_col_unaligned	23:7:6	A9		序	1	16575
+23	7:6:10a	seg_col_unaligned	23:7:6	A9		豢	0	1154
+23	7:6:10b	ref_ocr_diff	勝>月	G	勝	月	1	16578
+23	7:6:14a	seg_col_unaligned	23:7:6	A9		守	0	1158
+23	7:6:14b	seg_col_unaligned	23:7:6	A9		井	1	16579
+23	7:6:18a	seg_col_unaligned	23:7:6	A9		邘	0	1171
+23	7:6:18b	seg_col_unaligned	23:7:6	A9		考	1	16580
+23	7:6:19a	seg_col_unaligned	23:7:6	A6		苛	1	1172
+23	7:6:19b	seg_col_unaligned	23:7:6	A9		㞕	1	16581
+23	7:7:2a	seg_col_unaligned	23:7:7	A9		郎	0	1176
+23	7:7:2b	seg_col_unaligned	23:7:7	A6		綴	1	16582
+23	7:7:5a	seg_col_unaligned	23:7:7	A9		文	1	1179
+23	7:7:5b	seg_col_unaligned	23:7:7	C		才	1	16583
+23	7:7:9	ref_ocr_diff	蘄>漸	G	蘄	漸	1	1183
+23	7:7:12b	seg_col_unaligned	23:7:7	A6		多	1	16584
+23	7:7:19a	seg_col_unaligned	23:7:7	A9		乎	0	1199
+23	7:7:19b	seg_col_unaligned	23:7:7	A9		井	1	16585
+23	7:7:21a	seg_col_unaligned	23:7:7	A9		句	1	1201
+23	7:7:21b	seg_col_unaligned	23:7:7	A6		弟	0	16586
+23	8:7:15a	ref_ocr_diff	譙>誰	G	譙	誰	0	1418
+23	15:3:20a	ref_ocr_diff	章>音	G	章	音	1	2764
+23	20:3:1	ref_lacuna	U+EA7B	A2		冢	1	3786
+23	20:7:14	variant_pair	劒/劔	B	劔	劒	1	3908
+23	48:7:16a	ref_ocr_diff	衡>衝	G	衡	衝	0	9548
+23	52:4:3	near_form_guard	傅/傳	G	傳	傅	1	10258
+23	52:8:21	group_abstain	men:lift	C	閒	聞	1	10370
+23	62:4:3	ref_lacuna	U+EDDB	A2		舩	0	12198
+23	62:4:9b	ref_lacuna	U+EDDB	A2		船	0	12214
+23	62:6:1	ref_lacuna	U+EDDB	A2		船	0	12247
+23	63:1:15	variant_pair	嵗/歳	B	嵗	歳	1	12324
+23	72:3:8a	ref_ocr_diff	圍>園	C	圍	園	1	14398
+23	72:3:9a	near_form_guard	末/束	C	束	末	1	14399
+23	74:2:7a	ref_ocr_diff	祁>邪	G	祁	邪	1	14807
+23	78:1:2	variant_pair	陰/隂	B	隂	陰	0	15450
+23	78:5:9	ref_lacuna	U+EB87	A2		廻	1	15541
+23	80:8:2	hard_pair	己/已	C	已	己	1	15933
+24	2:1:1	ref_final_diff	欽>歡	I	欽	歡	1	1
+24	2:1:2	ref_final_diff	定>鑿	I	定	鑿	1	25956
+24	2:1:3	ref_final_diff	四>泗	I	四	泗	0	2
+24	2:1:5	ref_ocr_diff	全>怪	G	全	怪	0	3
+24	2:1:6	ref_ocr_diff	書>繣	G	書	繣	1	25958
+24	2:4:9	seg_defect	bleed	C		曰	1	25963
+24	2:4:13	seg_defect	bleed	A9		纛	0	34
+24	2:7:3b	ref_ocr_diff	尚>過	C	尚	過	0	89
+24	2:7:12	seg_defect	merged	A6		墮	0	25960
+24	2:8:1a	ref_ocr_diff	也>陋	G	也	陋	0	110
+24	2:8:2a	ref_ocr_diff	凡>𣏌	G	凡	𣏌	0	111
+24	2:8:4a	ref_ocr_diff	亡>下	G	亡	下	1	113
+24	2:8:5a	ref_ocr_diff	命>論	C	命	論	0	114
+24	2:8:8a	ref_ocr_diff	其>帯	F	其	帯	1	117
+24	2:8:11a	ref_ocr_diff	而>圃	E	而	圃	0	120
+24	2:8:12a	ref_ocr_diff	逃>繼	C	逃	繼	0	121
+24	13:2:13	seg_defect	bleed	G	之	亥	1	2212
+24	13:4:13	seg_defect	bleed	G	得	可	0	2254
+24	13:5:13b	seg_defect	bleed	G	客	竇	1	2279
+24	13:7:12	seg_defect	bleed	G	王	上	0	2334
+24	13:8:1b	ref_ocr_diff	舊>儋	G	舊	儋	1	2358
+24	13:8:13	seg_defect	merged	G	擊	事	0	2369
+24	14:8:4	lib_sparse_dissent	肻>骨	G	肻	骨	0	2544
+24	14:8:20	near_form_guard	一	H	一	一	1	2563
+24	22:1:7a	ref_ocr_diff	壁>殿	G	壁	殿	0	4007
+24	22:1:13a	symbol_cell	○	A9		○	0	4013
+24	22:1:19b	ref_gap		A9		猴	1	4039
+24	22:1:20a	ref_ocr_diff	之>夕	G	之	夕	1	4020
+24	25:5:21	seg_defect	bleed	G	田	甲	1	4821
+24	33:6:20b	group_abstain	fc:lift	C	傳	傅	1	6195
+24	37:2:17	ref_ocr_diff	角>用	G	角	用	0	6864
+24	38:4:18	ref_ocr_diff	角>用	G	角	用	0	7165
+24	38:7:2	seg_defect	bleed	G	矣	至	1	7228
+24	49:7:13	group_abstain	xjz:lift	C	冐	冒	1	9414
+24	49:7:20b	ref_ocr_diff	而>酌	G	而	酌	0	9425
+24	50:8:8	lib_missing	all_zero:戹	G	戹	尼	0	9651
+24	50:8:17a	symbol_cell	○	C		○	0	9660
+24	50:8:19a	near_form_guard	祁/邛	G	祁	邛	1	9662
+24	51:2:13a	ref_gap		A9		伏	0	9703
+24	54:3:20a	ref_ocr_diff	酎>剛	G	酎	剛	0	10396
+24	58:8:4	lib_missing	all_zero:隝	G	隝	鳴	1	11361
+24	58:8:20	variant_pair	横/橫	B	橫	横	1	11377
+24	58:8:21	garble_gate		F	島	節	0	11378
+24	68:8:21	variant_pair	覇/霸	B	覇	霸	1	13223
+24	72:2:7	near_form_guard	主/王	I	王	主	1	13888
+24	72:3:4	near_form_guard	主/王	I	王	主	1	13906
+24	78:4:5b	lib_sparse_dissent	練>緣	C	練	緣	1	15174
+24	78:4:12a	lib_missing	all_zero:𨞬	G	𨞬	酈	0	15162
+24	83:6:7	variant_pair	鬬/鬭	B	鬬	鬭	1	16202
+24	84:6:17b	ref_ocr_diff	縣>辯	G	縣	辯	0	16424
+24	84:8:3a	symbol_cell	○	A9		○	0	16452
+24	85:4:5	near_form_guard	主/王	I	王	主	1	16552
+24	85:7:13	near_form_guard	主/王	I	王	主	1	16635
+24	85:8:16	near_form_guard	主/王	I	王	主	1	16662
+24	86:3:11	lib_sparse_dissent	爲>烏	G	爲	烏	0	16720
+24	90:4:17a	symbol_cell	○	C		○	0	17521
+24	93:7:8a	ref_ocr_diff	放>枚	G	放	枚	1	18176
+24	96:8:13a	symbol_cell	○	C		○	0	18768
+24	96:8:18a	ref_ocr_diff	王>五	G	王	五	1	18773
+24	97:1:15	near_form_guard	主/王	E	王	主	1	18800
+24	97:4:11	near_form_guard	主/王	I	王	主	1	18859
+24	97:5:10	near_form_guard	主/王	E	王	主	1	18882
+24	97:6:6	near_form_guard	主/王	I	王	主	1	18899
+24	99:1:17a	symbol_cell	○	C		○	1	19175
+24	100:7:14a	symbol_cell	○	C		○	1	19511
+24	100:7:18a	ref_ocr_diff	軍>卜	G	軍	卜	1	19515
+24	100:8:12	near_form_guard	主/王	I	王	主	1	19534
+24	100:8:21a	symbol_cell	○	A1		○	0	19543
+24	102:7:3a	symbol_cell	○	C		○	0	19869
+24	102:7:18a	ref_ocr_diff	又>人	C	又	人	1	19884
+24	106:7:7a	ref_ocr_diff	九>几	G	九	几	1	20769
+24	106:7:12a	ref_ocr_diff	羽>月	C	羽	月	1	20774
+24	106:7:21a	ref_ocr_diff	是>足	G	是	足	1	20783
+24	108:8:12b	ref_ocr_diff	月>具	G	月	具	1	21209
+24	108:8:15a	ref_ocr_diff	上>懸	F	上	懸	1	21195
+24	112:7:8a	near_form_guard	㣲/徵	G	徵	㣲	1	21966
+24	115:5:18a	ref_ocr_diff	上>匡	F	上	匡	1	22479
+24	116:5:15	ref_lacuna		A2	〓	樂	1	22724
+24	116:5:18b	ref_lacuna		A2	〓	漢	1	22733
+24	118:1:6b	ref_gap		A9		喜	0	23032
+24	119:1:3a	lib_missing	all_zero:觖	G	觖	愀	0	23212
+24	119:1:5a	variant_pair	望/朢	B	望	朢	1	23214
+24	119:8:4a	symbol_cell	○	A9		○	0	23383
+24	119:8:13b	ref_ocr_diff	夏>九	G	夏	九	0	23410
+24	119:8:18a	ref_ocr_diff	臣>性	F	臣	性	1	23397
+24	119:8:19b	ref_ocr_diff	爾>兩	G	爾	兩	1	23416
+24	119:8:21a	ref_ocr_diff	著>省	E	著	省	1	23400
+24	128:2:3	near_form_guard	傅/傳	G	傳	傅	1	24967
+25	8:6:8a	ref_ocr_diff	益>孟	G	益	孟	1	1306
+25	10:8:20b	ref_gap		A9		仆	1	1791
+25	12:1:4a	lib_unrecognized	lib_other:曰	H	曰	卜	1	2017
+25	12:1:7a	lib_unrecognized	lib_other:豫	H	豫	于	1	2020
+25	14:2:20b	ref_ocr_diff	淳>序	G	淳	序	0	2520
+25	16:6:21b	near_form_guard	几/凡	G	凡	几	1	3005
+25	20:1:16	lib_unrecognized	doubt_blocked:川	H	川	川	0	3683
+25	27:4:14a	ref_ocr_diff	两>岡	G	两	岡	0	5135
+25	31:6:21a	ref_gap		A1		邪	1	5982
+25	37:1:7a	symbol_cell	○	C		○	0	6989
+25	38:3:11b	symbol_cell	○	C		○	0	7238
+25	38:3:13a	ref_ocr_diff	産>庭	G	産	庭	0	7219
+25	38:6:19a	symbol_cell	○	A9		○	0	7333
+25	38:7:7a	symbol_cell	○	A9		○	0	7363
+25	38:7:19a	ref_ocr_diff	先>并	G	先	并	1	7375
+25	39:1:18a	ref_ocr_diff	字>乎	G	字	乎	1	7456
+25	44:1:2	lib_unrecognized	clear:泗	H	泗	泗	1	8285
+25	44:1:3	lib_unrecognized	clear:口	C	口	口	1	8286
+25	48:4:17b	ref_lacuna	U+EA7B	A2		冢	1	9040
+25	49:2:1a	lib_sparse_dissent	羮>姜	G	羮	姜	1	9179
+25	49:6:17b	ref_ocr_diff	綴>縕	G	綴	縕	1	9301
+25	51:6:16a	near_form_guard	繁/繋	G	繋	繁	1	9730
+25	52:6:4b	ref_ocr_diff	縃>解	G	縃	解	0	9947
+25	52:6:5b	lib_missing	all_zero:縻	G	縻	庶	0	9948
+25	55:5:16a	ref_lacuna	U+EA7B	A2		冡	1	10540
+25	55:6:8	group_conflict	zh:review	C	曾	曾	1	10562
+25	57:3:14	ref_gap		A9		衞	1	10887
+25	58:2:2	ref_lacuna	U+EEAF	A2		逋	1	11061
+25	60:2:16b	variant_pair	慿/憑	B	慿	憑	0	11519
+25	60:5:1b	ref_gap		A9		方	0	11585
+25	61:1:3	variant_pair	祕/袐	B	袐	祕	1	11694
+25	61:1:11a	variant_pair	祕/袐	B	袐	祕	1	11702
+25	61:1:13a	ref_ocr_diff	並>註	G	並	註	0	11704
+25	61:8:3	variant_pair	繋/繫	B	繋	繫	1	11904
+25	62:3:21b	lib_unrecognized	lib_diff:三	F	三	三	1	12014
+25	71:2:3b	lib_missing	all_zero:𪍓	G	𪍓	釁	0	13834
+25	74:1:1a	ref_gap		A9		項	1	14549
+25	75:5:20b	near_form_guard	傅/傳	G	傳	傅	1	14964
+25	79:2:16b	group_demoted	mb:review	C	木	木	1	16070
+25	80:2:3b	variant_pair	隠/隱	B	隠	隱	0	16371
+25	81:6:17b	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	16872
+25	83:2:1b	ref_ocr_diff	楚>疐	E	楚	疐	0	17313
+25	83:2:13b	ref_ocr_diff	伐>錢	G	伐	錢	1	17325
+25	84:5:5	group_abstain	ci:lift	C	剌	刺	1	17644
+25	88:1:20	seg_defect	bleed	G	堯	鬼	0	18425
+25	90:1:12a	seg_defect	bleed	G	詩	計	1	18832
+25	90:3:8	near_form_guard	傅/傳	G	傳	傅	1	18888
+25	100:6:16b	ref_ocr_diff	不>本	G	不	本	1	21011
+25	101:5:17	lib_missing	all_zero:愴	G	愴	搶	0	21196
+25	103:5:21b	ref_ocr_diff	西>兩	G	西	兩	1	21704
+25	107:3:18	ref_gap		A9		燎	0	22562
+25	107:3:19	ref_gap		A9		濁	1	22563
+25	108:3:6a	seg_defect	bleed	G	師	飾	1	22778
+25	108:3:6b	seg_defect	bleed	G	冢	象	1	22785
+25	109:1:15	group_abstain	zy:lift	C	干	千	1	22923
+25	109:8:21a	ref_ocr_diff	古>阡	E	古	阡	1	23132
+25	109:8:21b	garble_gate		I	埤	壯	0	23134
+25	112:2:5b	variant_pair	婕/媫	B	媫	婕	1	23560
+25	112:8:3	ref_ocr_diff	𣹰>漫	G	𣹰	漫	1	23691
+25	116:2:17a	ref_ocr_diff	宜>有	G	宜	有	1	24418
+25	116:2:19a	ref_gap		A9		芥	1	24420
+25	118:7:5	ref_ocr_diff	之>夕	G	之	夕	1	24973
+25	118:7:15b	ref_gap		A9		作	1	24987
+25	118:7:16b	group_abstain	zheng:lift	C		徴	1	24988
+25	119:3:15b	lib_missing	own_zero_borrow_has:臿	G	臿	市	1	25106
+25	119:3:18b	ref_gap		A9		缶	0	25109
+25	120:6:9	near_form_guard	主/王	I	王	主	1	25374
+25	124:1:8a	seg_defect	bleed	G	四	匹	0	26028
+25	126:1:10	near_form_guard	主/王	I	王	主	1	26473
+25	126:2:3a	hard_pair	日	C	日	日	1	26493
+25	126:8:21b	variant_pair	圖/圗	C	圖	圗	0	26667
+25	130:4:17a	seg_defect	bleed	G	人	本	1	27312
+25	131:7:3b	lib_missing	all_zero:籩	C	籩	遵	1	27576
+25	131:7:8b	lib_missing	all_zero:籩	G	籩	鑄	0	27581
+25	133:6:12b	near_form_guard	直/眞	G	眞	直	0	27942
+25	135:7:21	ref_lacuna	U+EF6E	A2		揚	1	28350
+25	140:5:1	ref_final_diff	星>悝	I	星	悝	0	29241
+25	140:5:2	garble_gate		F	之	㜕	0	29242
+25	140:5:3	variant_pair	度/渡	B	度	渡	0	29243
+25	140:5:4	garble_gate		F	有	斯	0	29244
+25	140:5:5	ref_final_diff	意>臆	I	意	臆	1	29245
+25	141:8:8	near_form_guard	六	C	六	六	1	29507
+25	144:6:11	variant_pair	曽/曾	B	曾	曽	0	29959
+25	145:2:13	ref_lacuna		A2	〓	臿	0	30045
+25	145:3:5	ref_lacuna		A2	〓	出	0	30058
+25	145:3:12	ref_lacuna		A2	〓	臿	0	30065
+25	145:4:15	ref_lacuna		A2	〓	臿	0	30089
+25	146:8:21	garble_gate		I	逸	遼	1	30347
+25	147:2:17	ref_gap		C		曰	1	30385
+25	147:3:15	near_form_guard	傅/傳	G	傳	傅	1	30404
+25	148:1:2	near_form_guard	二	H	二	二	1	30517
+25	148:1:5	lib_unrecognized	clear:宿	H	宿	宿	0	30520
+25	149:8:2	group_abstain	xjz:lift	C	前	前	0	30827
+27	2:1:1	ref_final_diff	欽>歐	I	欽	歐	1	1
+27	2:1:2	ref_final_diff	定>愛	I	定	愛	0	24151
+27	2:1:3	garble_gate		F	四	陋	0	2
+27	2:1:4	ref_final_diff	庫>康	I	庫	康	1	24152
+27	2:5:2	seg_defect	clipped	F		句	1	42
+27	2:5:5	seg_defect	bleed	A6		費	0	45
+27	2:5:12	ref_ocr_diff	一>覆	F	一	覆	0	52
+27	4:3:20	group_demoted	wj:review	C	間	間	1	461
+27	5:2:6	near_form_guard	尸/戸	C	尸	戸	0	644
+27	9:3:11b	variant_pair	朐/胊	B	胊	朐	0	1568
+27	17:3:5a	symbol_cell	○	A9		○	0	3113
+27	17:3:7a	ref_ocr_diff	祁>卯	G	祁	卯	0	3115
+27	18:8:13	group_demoted	feng:review	C	逄	逄	1	3416
+27	25:1:13a	seg_defect	bleed	G	者	煑	0	4704
+27	25:2:11	group_demoted	yh:review	C	還	還	1	4727
+27	25:3:18	near_form_guard	大/太	C	大	太	1	4755
+27	35:8:12a	symbol_cell	○	C		○	0	6803
+27	42:4:16b	variant_pair	刧/刼	B	刼	刧	1	8103
+27	45:3:18a	seg_defect	bleed	G	南	了	1	8580
+27	47:8:14a	seg_defect	bleed	G	句	日	1	9017
+27	50:4:6	seg_defect	bleed	G	大	美	1	9385
+27	53:1:3a	ref_ocr_diff	祁>邢	G	祁	邢	1	9906
+27	64:7:4a	symbol_cell	○	C		○	0	12262
+27	69:8:6	lib_unrecognized	clear:四	H	四	四	0	13257
+27	72:5:16a	seg_defect	bleed	G	南	丁	1	13695
+27	73:8:6	near_form_guard	四	H	四	四	0	13919
+27	86:6:9	ref_lacuna	U+EA7B	A2		冡	1	16398
+27	89:2:17a	near_form_guard	主/王	I	王	主	1	16913
+27	94:8:3	variant_pair	貣/貸	B	貣	貸	1	18141
+27	98:3:8a	variant_pair	洛/𠗂	B	𠗂	洛	0	18816
+27	98:3:14a	ref_lacuna	U+EEAF	A2		遮	1	18822
+27	98:4:4b	ref_simplified	删/剛	G	删	剛	1	18861
+27	103:8:2	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	19939
+27	105:2:6a	symbol_cell	○	A6		○	0	20186
+27	110:4:5b	ref_gap		A9		半	1	21237
+27	110:4:15b	lib_sparse_dissent	㧞>援	G	㧞	援	0	21251
+27	113:5:14a	ref_gap		A6		乙	0	21922
+27	119:5:1	variant_pair	彊/疆	B	彊	疆	1	23239
+27	119:5:2	garble_gate		F	社	闢	1	23240
+27	119:5:4	garble_gate		I	身	非	0	23242
+27	119:5:5	seg_defect	merged	I	名	獸	1	23243
+27	119:6:2	seg_defect	bleed	A3		卜	1	23261
+27	119:6:4	seg_defect	bleed	C		日	1	23263
+27	123:2:15	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	23848
+27	125:8:6	near_form_guard	四	H	四	四	0	24133
+28	2:1:2	seg_defect	bleed	D	欽	褒	0	1
+28	2:1:3	seg_defect	bleed	D	定	泗	0	3
+28	2:1:4	seg_defect	bleed	D	四	渾	0	5
+28	2:1:5	seg_defect	bleed	D	庫	證	1	7
+28	2:1:6	seg_defect	bleed	D	全	隆	0	9
+28	2:1:7	seg_defect	bleed	F	書		0	11
+28	2:2:2	seg_defect	bleed	D	前	箭	0	22
+28	2:2:3	seg_defect	bleed	D	漢	漢	0	24
+28	2:2:4	seg_defect	bleed	D	書	贐	0	26
+28	2:2:5	seg_defect	bleed	D	卷	譽	0	20795
+28	2:2:6	seg_defect	bleed	D	四	魚	0	29
+28	2:2:7	seg_defect	bleed	D	十	指	0	32
+28	2:2:8	seg_defect	bleed	F	四	寶	1	33
+28	2:3:2	seg_defect	bleed	D	漢	濮	0	43
+28	2:3:3	seg_defect	bleed	D	蘭		0	45
+28	2:3:4	seg_defect	bleed	D	臺		0	47
+28	2:3:5	seg_defect	bleed	D	令	纛	0	50
+28	2:3:7	garble_gate		F	班		0	55
+28	2:3:8	ref_final_diff	固>盎	I	固		0	58
+28	2:3:9	ref_final_diff	撰>盟	I	撰	爵	0	61
+28	2:4:5	seg_defect	bleed	D	大	謚	0	70
+28	2:5:2	seg_defect	bleed	D		淮	0	86
+28	2:5:6	seg_defect	bleed	A6		濟	0	91
+28	2:5:7	seg_defect	bleed	A6		北	0	92
+28	2:5:8	seg_col_unaligned	28:2:5	A4		王	0	93
+28	2:5:10	seg_col_unaligned	28:2:5	A4		第	0	95
+28	2:7:1	seg_defect	bleed	D	八	發	0	128
+28	8:5:4a	ref_lacuna	U+EA7B	A2		冢	1	1244
+28	17:8:21	ref_lacuna	U+EA7B	A2		冡	1	3231
+28	22:1:1a	hard_pair	日/曰	C	曰	曰	0	4012
+28	32:2:15	group_conflict	zh:review	C	會	㑹	0	6024
+28	44:4:13a	seg_defect	bleed	G	臣	至	0	8330
+28	44:4:15a	seg_defect	bleed	G	南	于	1	8332
+28	57:2:16a	ref_ocr_diff	祁>叩	G	祁	仰	1	10654
+28	59:1:21b	recheck					1	11046
+28	59:3:19a	lib_sparse_dissent	蠚>蠚	H	蠚	蘇	0	11086
+28	64:5:16b	variant_pair	夲/本	B	本	本	0	12083
+28	66:4:7b	ref_ocr_diff	知>如	G	知	如	1	12454
+28	68:5:1a	ref_final_diff	説>			説	0	12885
+28	68:8:21	near_form_guard	潁/穎	I	潁	穎	0	13019
+28	74:5:15	ref_lacuna	U+EF6E	A2		揚	1	14135
+28	78:2:18b	garble_gate		I	宋	○	0	14870
+28	78:2:19a	ref_ocr_diff	劫>切	G	劫	幼	1	14864
+28	78:2:19b	lib_unrecognized	doubt_blocked:宋	H	宋	宋	0	14871
+28	78:2:20b	ref_ocr_diff	祁>印	G	祁	印	1	14872
+28	79:6:7	ref_lacuna	U+EA39	A2		埀	1	15196
+28	80:1:1a	variant_pair	步/歩	B	歩	歩	0	15297
+28	89:2:11a	variant_pair	穎/頴	B	頴	穎	1	17159
+28	90:4:16	ref_lacuna		C	〓	慶	0	17413
+28	90:4:19b	ref_lacuna		A2	〓	慶	1	17419
+28	90:6:8a	lib_missing	all_zero:𢈻	G	𢈻	庭	1	17471
+28	91:2:3	ref_gap		A9		慶	1	17574
+28	94:4:1b	symbol_cell	○	C		○	1	18232
+28	99:1:3b	variant_pair	遙/遥	B	遥	遥	0	19169
+28	100:4:7	near_form_guard	壙/曠	G	曠	臏	0	19533
+28	104:3:15	lib_unrecognized	doubt_blocked:躅	H	躅	鉤	0	20515
+28	104:5:8	ref_lacuna	U+EF6E	A2		揚	1	20550
+28	105:8:6	near_form_guard	四	H	四	四	0	20779
+29	2:1:2	seg_defect	bleed	D	欽	縦	0	1
+29	2:1:3	seg_defect	bleed	D	定	四	1	3
+29	2:1:4	seg_defect	bleed	D	四	庫	0	5
+29	2:1:5	seg_defect	bleed	D	庫	全	0	28584
+29	2:1:6	seg_defect	bleed	D	全	書	1	28585
+29	2:1:7	occluded_with_ref		D	書		0	28586
+29	2:2:2	occluded_no_ref		D		前	0	23
+29	2:2:3	seg_defect	bleed	D		漢	0	24
+29	2:2:4	occluded_no_ref		D		書	0	26
+29	2:2:5	occluded_no_ref		D		卷	0	28
+29	2:2:7	seg_defect	bleed	D		十	0	28587
+29	2:2:8	seg_defect	bleed	D		六	0	32
+29	2:7:1	seg_defect	merged	D		類	1	132
+29	2:7:2	occluded_no_ref		D		鯀	1	133
+29	2:7:10	seg_defect	bleed	D		彝	0	141
+29	2:7:11	seg_defect	bleed	D		子	1	142
+29	2:7:12	seg_defect	merged	D		羅	0	143
+29	2:7:13	seg_defect	merged	D		姒	1	144
+29	3:3:7b	recheck					1	241
+29	3:5:2b	group_demoted	yh:review	C	遺	遺	1	309
+29	18:1:2	ref_gap		F		𨽻	0	3428
+29	21:2:7b	seg_defect	bleed	G	驅	驪	1	4099
+29	21:5:5a	group_abstain	yz:lift	C	予	予	0	4193
+29	21:8:20b	recheck					1	4291
+29	23:8:8	near_form_guard	六	H	六	六	0	4657
+29	29:2:8a	seg_defect	bleed	G	總	息	1	5482
+29	29:7:20a	variant_pair	穎/頴	B	頴	穎	0	5614
+29	31:6:21	hard_pair	日	C	日	日	1	6041
+29	42:2:21	ref_ocr_diff	書>圭	G	書	晝	1	8115
+29	43:5:8	ref_lacuna	U+EBF7	A2		歐	1	8346
+29	43:5:14a	ref_lacuna	U+EBF7	A2		歐	1	8352
+29	47:1:3	ref_lacuna	U+EBF7	A2		歐	1	9050
+29	50:1:1a	hard_pair	日/曰	C	曰	曰	0	9707
+29	50:6:18	group_conflict	zh:review	C	曾	㑹	0	9848
+29	52:5:13	ref_gap		C		曰	1	10151
+29	65:1:1a	ref_gap		C		曰	1	12814
+29	66:2:16	group_demoted	fc:review	C	傅	傅	1	13111
+29	66:6:8b	symbol_cell	○	A9		○	0	13242
+29	67:5:4b	ref_lacuna	U+EF3D	C		固	1	13447
+29	67:5:20b	garble_gate		F	宋	歐	0	13463
+29	67:5:21b	group_unconfirmed	wm:joint	C		宋	0	13464
+29	67:8:2a	ref_ocr_diff	瓚>贊	G	瓚	贊	0	13517
+29	67:8:19a	ref_ocr_diff	瓚>贊	G	瓚	贊	0	13543
+29	67:8:19b	near_form_guard	泰/秦	E	泰	加	1	13547
+29	72:1:15b	seg_defect	merged	A6		圻	1	14530
+29	72:1:16a	variant_pair	攘/讓	B	攘	懷	0	14510
+29	72:1:16b	group_abstain	mb:lift	C		木	1	14531
+29	72:3:17	recheck					1	14585
+29	73:7:10b	lib_unrecognized	doubt_blocked:說	H	說	說	0	14868
+29	74:8:8a	seg_defect	bleed	G	行	勲	1	15118
+29	75:7:14a	ref_ocr_diff	衞>衍	G	衞	訂	1	15304
+29	75:7:14b	ref_ocr_diff	公>八	F	公	八	1	15317
+29	75:7:19b	ref_lacuna		A2	〓	惠	1	15322
+29	75:8:20a	seg_defect	bleed	H	語	治	0	15344
+29	86:2:12b	variant_pair	賴/頼	B	頼	頴	0	17582
+29	92:6:1a	ref_final_diff	搖>			徭	0	19025
+29	93:5:4a	variant_pair	䖍/虔	B	䖍	虔	0	19235
+29	93:5:4b	ref_ocr_diff	說>地	F	說	地	0	19252
+29	93:8:10b	variant_pair	唇/脣	B	唇	辱	0	19356
+29	96:1:16a	near_form_guard	穀/縠	G	穀	役	0	19864
+29	96:8:15	lib_unrecognized	doubt_blocked:篋	H	篋	篚	0	20078
+29	96:8:16	ref_gap		A9		篚	0	20079
+29	96:8:20b	lib_missing	all_zero:扎	G	扎	孔	1	20088
+29	100:6:14b	lib_unrecognized	doubt_blocked:也	H	也	也	1	20852
+29	102:2:12b	symbol_cell	○	C		○	1	21131
+29	106:1:15b	ref_final_diff	曰>			曰	0	21924
+29	108:6:7	ref_lacuna	U+EBF7	A2		甌	1	22449
+29	108:6:12b	ref_lacuna	U+EBF7	A2		歐	1	22461
+29	133:2:17	variant_pair	嵗/歳	B	嵗	歲	1	27445
+29	133:4:3	variant_pair	嵗/歳	B	嵗	歲	1	27473
+29	133:8:8	near_form_guard	傅/傳	I	傳	傳	0	27562
+29	134:1:21	recheck					1	27596
+30	2:5:1	seg_defect	merged	A6		索	0	42
+30	6:1:21a	lib_missing	all_zero:睫	G	睫	耿	1	752
+30	7:8:19b	ref_lacuna	U+EBE4	A2		撃	0	1136
+30	8:8:7b	near_form_guard	卑/畢	G	卑	畢	1	1364
+30	11:6:11b	ref_ocr_diff	述>速	C	述	速	1	1922
+30	11:8:18b	symbol_cell	○	C		○	0	1978
+30	14:5:20	variant_pair	装/裝	B	装	裝	1	2489
+30	14:6:9a	ref_simplified	装/裴	G	装	裴	1	2499
+30	19:2:2	seg_defect	bleed	G	博	擇	1	3484
+30	21:5:2	ref_lacuna	U+EBF7	A2		敺	1	3952
+30	21:5:9a	ref_lacuna	U+EBF7	A2		甌	0	3959
+30	24:4:14b	near_form_guard	木/本	C	本	木	1	4569
+30	25:1:2	ref_ocr_diff	當>帝	G	當	帝	0	4682
+30	25:1:3	ref_ocr_diff	一>里	G	一	里	1	4683
+30	25:3:3	group_demoted	yz:review	C	予	予	1	4725
+30	26:4:7b	variant_pair	敎/教	B	敎	教	1	4976
+30	26:5:17b	ref_ocr_diff	逺>達	C	逺	達	1	5027
+30	30:1:1	ref_lacuna	U+EF6E	A2		揚	1	5747
+30	30:1:6a	ref_lacuna	U+EF6E	A2		揚	1	5752
+30	30:6:12	ref_lacuna	U+EF6E	A2		揚	1	5884
+30	32:6:17	ref_ocr_diff	壄>壁	G	壄	壁	1	6285
+30	33:2:6a	ref_ocr_diff	祁>邢	G	祁	邢	1	6384
+30	34:8:20b	lib_missing	all_zero:篾	G	篾	復	1	6811
+30	35:1:2a	ref_lacuna	U+EEAF	A2		遮	0	6814
+30	36:5:4b	lib_sparse_dissent	價>櫝	G	價	櫝	1	7193
+30	38:1:1	variant_pair	虚/虛	B	虛	虚	0	7481
+30	39:5:8b	lib_missing	all_zero:護	G	護	穫	1	7817
+30	40:5:4a	ref_ocr_diff	意>告	G	意	告	1	7991
+30	40:5:17b	ref_ocr_diff	祁>邪	G	祁	邪	0	8016
+30	41:6:4	ref_ocr_diff	也>經	F	也	經	0	8233
+30	41:8:12b	ref_ocr_diff	下>卜	E	下	卜	1	8331
+30	43:4:3	variant_pair	隠/𨼆	B	隠	𨼆	0	8616
+30	44:7:9	ref_ocr_diff	高>尚	G	高	尚	0	8915
+30	52:1:16a	garble_gate		B	諛	䛕	1	10281
+30	52:2:17	lib_unrecognized	doubt_blocked:妄	H	妄	妄	1	10322
+30	52:4:7a	ref_gap		A9		卯	1	10362
+30	55:8:13	variant_pair	邉/邊	C	邉	邊	1	11092
+30	58:4:9b	variant_pair	邉/邊	C	邉	邊	0	11563
+30	58:6:19	near_form_guard	潁/穎	G	潁	穎	1	11622
+30	60:6:1a	ref_gap		C		乙	0	11962
+30	61:4:11	lib_missing	all_zero:装	G	装	裴	1	12118
+30	65:8:6	near_form_guard	四	H	四	四	0	12988
+30	65:8:8	near_form_guard	九	H	九	九	1	12990
+30	66:8:10	lib_sparse_dissent	柄>柄	H	柄	桐	1	13147
+30	70:4:5	seg_defect	bleed	H	大	大	1	13686
+30	70:6:13b	garble_gate		I	音	膏	1	13733
+30	70:6:14b	lib_missing	own_zero_borrow_has:褚	I	褚	借	1	13734
+30	70:6:16a	ref_ocr_diff	音>昔	G	音	昔	0	13726
+30	70:6:16b	ref_ocr_diff	音>膏	G	音	膏	0	13736
+30	70:6:21a	ref_final_diff	韋>身	C	韋	身	1	13731
+30	70:7:19a	near_form_guard	榖/縠	G	榖	縠	1	13761
+30	70:8:14b	ref_gap		A9		杓	0	13800
+30	70:8:17a	lib_missing	own_zero_borrow_has:調	G	調	洞	0	13795
+30	70:8:18a	ref_ocr_diff	選>隱	G	選	隱	0	13796
+30	70:8:18b	ref_ocr_diff	祁>仆	G	祁	仆	1	13804
+30	70:8:20a	ref_gap		A9		昔	1	13798
+30	70:8:21b	ref_gap		A6		胄	1	13807
+30	71:2:17a	symbol_cell	○	C		○	0	13861
+30	71:7:16a	variant_pair	圈/圏	C	圈	圏	0	13987
+30	73:1:2a	ref_ocr_diff	亟>販	F	亟	販	0	14222
+30	75:5:5a	symbol_cell	○	C		○	0	14735
+30	77:5:5a	ref_ocr_diff	不>木	C	不	木	1	15146
+30	77:6:4a	ref_gap		A9		邪	1	15181
+30	77:8:1b	ref_ocr_diff	抔>杯	G	抔	杯	1	15258
+30	78:3:6a	symbol_cell	○	C		○	0	15328
+30	79:3:5a	ref_ocr_diff	祁>仲	G	祁	仲	1	15515
+30	79:3:10a	lib_missing	all_zero:韤	G	韤	蟻	0	15520
+30	79:3:18a	lib_missing	all_zero:韤	G	韤	機	1	15528
+30	81:1:18b	symbol_cell	○	C		○	0	15917
+30	82:3:18	variant_pair	邉/邊	C	邉	邊	1	16164
+30	83:3:19a	symbol_cell	○	C		○	0	16396
+30	84:2:15	seg_defect	bleed	G	一	王	0	16583
+30	84:3:9a	variant_pair	䋲/繩	B	繩	䋲	1	16598
+30	87:8:7	variant_pair	嘗/甞	B	甞	嘗	1	17276
+30	89:3:21b	variant_pair	邉/邊	B	邉	邊	1	17573
+30	89:5:19	variant_pair	嘗/甞	B	甞	嘗	1	17631
+30	89:6:6b	variant_pair	䦨/闌	B	闌	䦨	1	17657
+30	94:7:14	variant_pair	邉/邊	C	邉	邊	1	18633
+30	94:7:20a	variant_pair	䦨/闌	B	䦨	闌	1	18639
+30	97:4:14b	variant_pair	嵗/歳	B	嵗	歳	1	19164
+30	98:6:18a	seg_defect	bleed	G	師	竄	0	19387
+30	98:6:19	seg_defect	bleed	H	聲	聲	0	19400
+30	99:1:5b	symbol_cell	○	C		○	0	19489
+30	99:1:20b	ref_ocr_diff	不>木	G	不	木	1	19504
+30	101:3:15b	variant_pair	賓/賔	B	賔	賓	1	19969
+30	102:1:4	lib_missing	own_zero_borrow_has:邽	G	邽	却	0	20106
+30	102:1:13a	lib_missing	own_zero_borrow_has:邽	G	邽	都	0	20115
+30	102:1:14a	ref_ocr_diff	音>髙	E	音	髙	0	20116
+30	102:1:15a	lib_sparse_dissent	圭>帛	F	圭	帛	1	20117
+30	102:1:21a	near_form_guard	帥/師	I	師	帥	1	20128
+30	102:1:21b	garble_gate		I	古	上	1	20129
+30	102:2:2b	ref_ocr_diff	音>皆	G	音	皆	1	20134
+30	102:2:13b	ref_ocr_diff	無>飯	E	無	飯	0	20151
+30	102:2:15a	ref_ocr_diff	言>宫	F	言	宫	1	20147
+30	102:2:17a	garble_gate		I	寂	宜	0	20149
+30	102:7:13	ref_lacuna	U+EF6E	A2		揚	1	20262
+30	102:8:11a	group_abstain	xjz:lift	C		揚	1	20281
+30	102:8:14a	group_abstain	xjz:lift	C		揚	1	20284
+30	103:1:8a	seg_col_unaligned	30:103:1	A9		士	1	20303
+30	103:1:9a	seg_defect	clipped	C		曰	1	20304
+30	103:1:9b	seg_defect	clipped	C		八	1	20307
+30	103:1:13a	seg_col_unaligned	30:103:1	A9		甫	0	20312
+30	103:1:14a	seg_defect	clipped	A6		川	0	20313
+30	103:1:16a	ref_ocr_diff	理>印	G	理	印	1	21063
+30	103:1:16b	ref_ocr_diff	帝>叔	E	帝	叔	0	20319
+31	2:1:1	ref_final_diff	欽>歡	I	欽	歡	1	1
+31	2:1:2	ref_final_diff	定>愛	I	定	愛	0	30606
+31	2:1:3	garble_gate		I	四	騎	1	2
+31	2:1:4	garble_gate		F	庫	闗	1	30607
+31	2:1:5	ref_final_diff	全>𥧲	I	全	𥧲	1	3
+31	2:1:6	ref_final_diff	書>嚮	I	書	嚮	0	30608
+31	2:2:3	ref_final_diff	書>播	I	書	稽	0	30613
+31	2:2:4	ref_final_diff	卷>倦	I	卷	體	1	9
+31	2:2:5	garble_gate		F	五	誼	0	30614
+31	2:2:6	ref_final_diff	十>黼	I	十	纚	0	10
+31	2:2:7	garble_gate		F	一	欝	1	30615
+31	2:3:1	garble_gate		F	漢	侍	1	15
+31	2:3:2	garble_gate		F	蘭	簫	1	16
+31	2:3:3	garble_gate		F	臺	簫	1	17
+31	2:3:4	garble_gate		C	令	太	0	30609
+31	2:7:8	variant_pair	涉/渉	B	渉	涉	1	83
+31	2:8:2a	ref_ocr_diff	言>滄	F	言	滄	0	103
+31	2:8:3a	near_form_guard	歴/瀝	G	歴	瀝	1	104
+31	2:8:7a	variant_pair	専/專	B	專	専	1	108
+31	2:8:10	garble_gate		F	事	爽	0	118
+31	2:8:17a	ref_ocr_diff	古>占	G	古	占	1	125
+31	4:8:6b	near_form_guard	印/祁	G	祁	印	1	587
+31	4:8:10b	lib_sparse_dissent	橈>撓	B	橈	撓	1	591
+31	5:7:8b	hard_pair	日/曰	C	曰	日	1	779
+31	5:7:9b	ref_ocr_diff	乎>于	G	乎	于	1	780
+31	6:4:6	ref_lacuna	U+EA7B	A2		冡	1	923
+31	6:4:20b	variant_pair	冡/冢	B	冢	冡	1	948
+31	6:5:3b	near_form_guard	七/土	C	土	七	1	973
+31	6:5:5b	ref_lacuna	U+EEA6	A2		遂	0	975
+31	6:5:6b	lib_missing	own_zero_borrow_has:顆	I	顆	穎	1	976
+31	6:5:18b	variant_pair	冡/冢	B	冢	冡	0	988
+31	6:6:6a	variant_pair	冡/冢	B	冢	冡	0	997
+31	7:2:16	seg_defect	bleed	G	以	繫	1	1104
+31	7:4:1a	lib_sparse_dissent	磽>磽	H	磽	碎	1	1138
+31	7:4:3a	group_unconfirmed	ry:lift	C	口	曰	1	1140
+31	7:6:3	group_abstain	chuo:lift	C	道	通	1	1191
+31	7:6:9a	ref_ocr_diff	闗>㒺	G	闗	㒺	0	1197
+31	7:6:10b	ref_ocr_diff	殺>役	G	殺	役	1	1214
+31	7:6:11a	lib_sparse_dissent	逄>達	G	逄	達	1	1199
+31	7:6:13b	ref_ocr_diff	語>謫	F	語	謫	1	1217
+31	7:6:15b	ref_final_diff	微>徹	I	微	徹	1	1219
+31	7:6:16a	ref_ocr_diff	也>凡	E	也	凡	0	1204
+31	7:6:16b	garble_gate		I	子	卜	0	1220
+31	7:6:19b	variant_pair	其/箕	B	箕	其	0	1223
+31	7:6:21a	near_form_guard	千/干	G	干	千	1	1209
+31	7:8:11b	near_form_guard	人/大	C	大	人	1	1274
+31	7:8:13b	ref_final_diff	板>阪	I	板	阪	0	1276
+31	7:8:15a	lib_sparse_dissent	蕘>羌	G	蕘	羌	0	1264
+31	7:8:17a	ref_ocr_diff	薪>浙	G	薪	浙	1	1266
+31	7:8:17b	lib_missing	all_zero:詢	E	詢	徇	1	1280
+31	7:8:20b	garble_gate		I	蕘	見	1	1283
+31	10:1:1b	ref_lacuna		A2	〓	䭇	0	1703
+31	10:8:16	ref_gap		A9		奈	0	1877
+31	10:8:17	seg_defect	bleed	A9		寸	0	1878
+31	11:3:9	variant_pair	嵗/歲	B	嵗	歲	1	1936
+31	11:7:18	lib_missing	all_zero:娯	G	娯	嫚	0	2061
+31	14:3:17b	near_form_guard	司/同	C	同	司	1	2598
+31	14:8:9b	ref_ocr_diff	南>勾	G	南	勾	0	2757
+31	14:8:18a	symbol_cell	○	C		○	0	2745
+31	15:3:1	group_abstain	ning:lift	C	寧	寜	0	2828
+31	15:4:4a	ref_gap		A9		巴	0	2852
+31	15:4:9a	ref_ocr_diff	義>我	G	義	我	1	2857
+31	15:8:20b	garble_gate		F	塗	唯	0	2973
+31	15:8:21b	lib_missing	all_zero:殯	I	殯	濱	0	2974
+31	17:2:11	ref_lacuna	U+EBF7	A2		䟦	0	3205
+31	17:2:17a	ref_lacuna	U+EBF7	A2		毆	0	3211
+31	17:5:19	variant_pair	嵗/歳	B	嵗	歳	1	3291
+31	19:2:2	variant_pair	兎/兔	B	兔	兎	1	3581
+31	19:2:17	ref_ocr_diff	望>鑒	G	望	鑒	0	3600
+31	19:4:16	variant_pair	嵗/歳	B	嵗	歳	1	3654
+31	19:5:17a	variant_pair	嵗/歳	B	嵗	歳	1	3676
+31	23:4:2a	lib_missing	all_zero:莬	G	莬	莵	1	4482
+31	24:5:19a	variant_pair	嵗/歳	B	嵗	歳	1	4830
+31	26:3:16b	lib_missing	all_zero:鍇	G	鍇	錯	0	5329
+31	26:3:20b	lib_sparse_dissent	蛟>皮	G	蛟	皮	1	5333
+31	28:5:8a	variant_pair	虚/虛	B	虛	虚	1	5840
+31	29:1:19b	ref_lacuna	U+EF6E	A2		揚	1	6028
+31	30:7:2b	symbol_cell	○	C		○	0	6456
+31	31:8:7a	hard_pair	日	C	日	日	1	6692
+31	33:6:6b	ref_gap		A9		滕	1	7148
+31	34:1:4a	variant_pair	穎/頴	B	頴	穎	1	7226
+31	34:7:17a	seg_defect	bleed	G	服	後	1	7416
+31	35:8:1	ref_gap		A9		肯	1	7670
+31	38:2:21b	variant_pair	穎/頴	B	頴	穎	1	8273
+31	40:2:10b	ref_ocr_diff	郄>䢵	G	郄	䢵	0	8730
+31	41:5:12	ref_gap		A9		光	1	9072
+31	42:3:8a	ref_ocr_diff	充>克	G	充	克	1	9270
+31	45:4:9a	ref_lacuna	U+EF6E	A2		揚	1	10024
+31	54:2:10a	ref_final_diff	仲>中	I	仲	中	1	11912
+31	54:7:8	ref_lacuna	U+EBF7	A2		跛	1	12076
+31	54:7:19a	ref_lacuna	U+EBF7	A2		豉	1	12087
+31	59:1:10a	ref_gap		A9		搶	0	12940
+31	59:3:1	ref_final_diff	火>大	C	火	大	1	12995
+31	65:1:14	near_form_guard	室/臺	G	臺	室	0	14311
+31	65:8:1b	ref_ocr_diff	頭>頸	G	頭	頸	1	14513
+31	65:8:19	ref_final_diff	道>猶	I	道	猶	0	14531
+31	65:8:20a	garble_gate		F	師	百	1	14532
+31	66:7:2a	ref_ocr_diff	圍>圗	C	圍	圗	1	14726
+31	66:8:21b	ref_final_diff	未>木	C	未	木	1	14808
+31	67:8:9	ref_ocr_diff	乘>來	G	乘	來	0	15049
+31	67:8:20	lib_missing	own_zero_borrow_has:𢎞	I	𢎞	碭	0	15060
+31	67:8:21	garble_gate		I	農	叙	0	15061
+31	68:4:15a	lib_sparse_dissent	輪>倫	C	輪	倫	1	15139
+31	69:5:18a	lib_missing	all_zero:詼	G	詼	諛	1	15371
+31	71:4:10b	ref_gap		A9		瓶	0	15782
+31	71:4:11a	lib_sparse_dissent	骫>髀	G	骫	髀	0	15774
+31	75:8:13	ref_lacuna	U+EBF7	A2		豉	0	16629
+31	75:8:18b	near_form_guard	與/輿	I	與	輿	1	16638
+31	75:8:21a	ref_lacuna	U+EBF7	A2		岐	0	16637
+31	76:3:12	variant_pair	嵗/歳	B	嵗	歳	1	16694
+31	77:4:6	near_form_guard	大/太	C	大	太	1	16928
+31	77:8:8	ref_lacuna	U+EA81	A2		鳯	0	17026
+31	79:5:12a	variant_pair	嵗/歳	B	嵗	歳	1	17368
+31	83:1:2	ref_final_diff	博>傳	I	博	傳	1	17997
+31	84:2:3	near_form_guard	傅/傳	G	傳	傅	1	18187
+31	87:2:16b	symbol_cell	○	C		曰	1	18677
+31	87:5:16a	symbol_cell	○	C		○	0	18743
+31	87:5:18b	ref_ocr_diff	讜>謙	G	讜	謙	1	18762
+31	90:4:1b	symbol_cell	○	A9		○	0	19385
+31	90:4:7a	ref_ocr_diff	音>膏	G	音	膏	0	19381
+31	90:4:8b	ref_gap		A9		贍	1	19392
+31	95:8:16b	ref_lacuna	U+EA7A	A2		最	0	20557
+31	98:1:2a	group_abstain	jys:review	C	己	匕	0	21000
+31	98:8:21	ref_gap		A9		歲	1	21211
+31	105:4:1a	ref_ocr_diff	請>詩	C	請	詩	1	22586
+31	105:4:9a	ref_ocr_diff	音>膏	G	音	膏	1	22594
+31	105:8:11a	lib_missing	own_zero_borrow_has:軰	G	軰	革	0	22704
+31	107:1:1a	near_form_guard	縛/縳	C	縛	縳	0	22972
+31	109:8:1a	symbol_cell	○	C		○	0	23607
+31	109:8:18	ref_ocr_diff	天>大	C	天	大	1	23630
+31	115:2:10	ref_lacuna	U+EA7A	A2		冣	0	24757
+31	116:5:8	near_form_guard	主/王	I	王	主	1	25009
+31	121:5:2b	lib_missing	all_zero:訹	G	訹	誄	0	26038
+31	121:5:4b	ref_gap		A9		休	1	26040
+31	124:8:21	variant_pair	乗/乘	B	乗	乘	0	26700
+31	130:4:3	ref_lacuna	U+EBF7	A2		毆	0	27812
+31	130:4:11a	ref_lacuna	U+EBF7	A2		敺	1	27820
+31	133:8:9a	ref_ocr_diff	逗>近	G	逗	近	1	28503
+31	138:2:10	seg_defect	clipped	C		出	1	29374
+31	138:2:11	ref_gap		A9		且	0	29375
+32	2:1:1	occluded_with_ref		D	欽	欽	1	1
+32	2:1:2	occluded_with_ref		D	定	㨗	0	2
+32	2:1:3	occluded_with_ref		D	四	泗	1	3
+32	2:1:4	occluded_with_ref		D	庫	蟬	1	4
+32	2:1:5	occluded_with_ref		D	全	怪	1	5
+32	2:1:6	occluded_with_ref		D	書	繣	0	6
+32	2:3:4	seg_defect	bleed	D	令	黶	0	54
+32	2:4:1	occluded_no_ref		D		鉅	0	66
+32	2:4:2	occluded_no_ref		D		鑿	0	67
+32	2:4:3	occluded_no_ref		D		笑	0	68
+32	2:4:5	occluded_no_ref		D		擊	0	70
+32	2:4:6	occluded_no_ref		D		墨	0	71
+32	3:3:21	ref_gap		A1		舜	0	259
+32	6:8:9a	symbol_cell	○	C		○	0	998
+32	7:3:5	ref_lacuna	U+EF6E	A2		揚	1	1069
+32	10:1:16	near_form_guard	主/王	I	王	主	1	1631
+32	17:8:1b	ref_ocr_diff	猶>酋	G	猶	酋	0	3231
+32	17:8:3b	seg_col_unaligned	32:17:8	A6		辰	0	3233
+32	17:8:4b	seg_col_unaligned	32:17:8	A9		普	1	3234
+32	17:8:5b	seg_col_unaligned	32:17:8	A9		頃	1	3235
+32	17:8:6a	symbol_cell	○	C		○	0	3223
+32	17:8:7b	seg_defect	bleed	A9		文	1	3237
+32	17:8:8b	seg_defect	bleed	A9		烏	0	3238
+32	17:8:9b	seg_col_unaligned	32:17:8	C		七	1	3239
+32	17:8:10b	seg_col_unaligned	32:17:8	A9		貞	1	3240
+32	17:8:11b	seg_col_unaligned	32:17:8	C		夫	1	3241
+32	19:4:2	near_form_guard	主/王	I	王	主	1	3508
+32	19:8:19	variant_pair	嵗/歳	B	嵗	歳	1	3627
+32	20:3:13b	variant_pair	榷/𣙜	B	榷	𣙜	1	3717
+32	22:1:9	near_form_guard	主/王	I	王	主	1	4080
+32	22:5:11	near_form_guard	主/王	I	王	主	1	4166
+32	22:7:8	near_form_guard	主/王	I	王	主	1	4205
+32	23:1:21	ref_gap		A1		舉	1	4274
+32	24:4:11	near_form_guard	主/王	I	王	主	1	4528
+32	25:7:8b	variant_pair	沫/沬	B	沫	沬	0	4881
+32	27:7:21a	ref_ocr_diff	孚>子	G	孚	子	1	5358
+32	28:8:7b	lib_sparse_dissent	减>城	G	减	城	0	5642
+32	29:7:18b	lib_sparse_dissent	盖>帛	F	盖	帛	1	5820
+32	31:5:11b	ref_final_diff	陵>變	I	陵	變	0	6183
+32	31:5:12b	garble_gate		F	零	家	0	6184
+32	31:5:14b	ref_final_diff	桂>棲	I	桂	棲	1	6186
+32	31:5:18a	ref_ocr_diff	小>卜	G	小	卜	1	6172
+32	31:6:3	group_demoted	zy:review	C	子	子	1	6195
+32	32:1:7	seg_defect	bleed	G	内	丙	1	6281
+32	32:4:11	near_form_guard	主/王	I	王	主	1	6358
+32	33:3:8a	ref_gap		A9		宗	1	6534
+32	36:2:7b	symbol_cell	○	C		○	1	7111
+32	39:1:1b	lib_sparse_dissent	茀>弗	G	茀	弗	0	7680
+32	51:8:21	group_abstain	guan:lift	C	宫	宮	1	10030
+32	54:1:2	near_form_guard	王	H	王	王	1	10368
+32	54:1:7	lib_unrecognized	clear:康	H	康	康	1	10373
+32	54:1:8	near_form_guard	王	H	王	王	1	10374
+32	58:2:19b	ref_ocr_diff	逰>碓	G	逰	碓	1	11083
+32	61:6:1b	symbol_cell	○	A9		○	0	11869
+32	68:5:18b	lib_missing	own_zero_borrow_has:軰	G	軰	革	0	13268
+32	68:8:2	variant_pair	嘗/甞	B	甞	嘗	1	13315
+32	70:2:2	ref_simplified	呐/晡	G	呐	晡	0	13562
+32	70:2:9a	ref_simplified	呐/兩	G	呐	兩	0	13569
+32	70:6:14	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	13678
+32	71:8:20b	ref_gap		A9		邪	0	13950
+32	72:6:21b	ref_ocr_diff	軍>車	G	軍	車	1	14139
+32	72:8:21b	ref_gap		A9		青	0	14223
+32	74:2:1	ref_gap		A9		薄	1	14466
+32	74:2:2a	ref_gap		C		乙	0	14467
+32	75:4:2	ref_lacuna	U+EA7B	A2		冢	1	14719
+32	82:7:20a	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	16168
+32	82:8:3b	ref_gap		A9		絃	1	16203
+32	82:8:8a	lib_missing	all_zero:絭	G	絭	豢	0	16187
+32	82:8:15a	ref_gap		A9		春	0	16194
+32	83:1:2b	ref_lacuna	U+EDAB	A2		絃	1	16228
+32	84:8:21	lib_sparse_dissent	遮>進	C	遮	進	0	16591
+32	88:1:8a	variant_pair	穎/頴	B	頴	穎	1	17216
+32	94:1:15b	ref_ocr_diff	駙>射	G	駙	射	1	18420
+32	94:4:4a	ref_simplified	厩/廐	G	厩	廐	0	18473
+32	100:8:18	ref_lacuna	U+EDB3	A2		網	1	19808
+32	101:1:3b	lib_missing	own_zero_borrow_has:繳	G	繳	繖	0	19833
+32	101:1:5b	lib_missing	all_zero:斫	G	斫	研	0	19835
+32	101:1:18b	ref_gap		A9		網	1	19848
+32	102:5:18b	near_form_guard	傅/傳	G	傳	傅	1	20176
+32	107:1:15a	ref_ocr_diff	回>四	C	回	四	0	21076
+32	121:1:1	garble_gate		I	欽	黎	0	23575
+32	121:1:2	garble_gate		I	定	蠭	1	46115
+32	121:1:3	garble_gate		F	四	驪	1	23576
+32	121:1:4	garble_gate		I	庫	濮	1	46116
+32	121:1:5	garble_gate		F	全	螻	0	23577
+32	121:1:6	garble_gate		F	書	鱣	0	46117
+32	121:2:4	garble_gate		F	卷	懲	1	23583
+32	121:2:5	garble_gate		F	五	瀍	1	23584
+32	121:2:6	garble_gate		F	十	源	1	23585
+32	121:2:7	garble_gate		F	五	堂	1	46120
+32	121:3:2	ref_ocr_diff	蘭>葛	F	蘭	葛	1	23591
+32	121:4:1	seg_defect	merged	F		鄉	0	23599
+32	121:4:2	seg_defect	clipped	C		圗	0	23600
+32	121:4:3	lib_unrecognized	doubt_blocked:唐	H	唐	唐	1	23601
+32	121:4:4	seg_col_unaligned	32:121:4	A6		渠	1	23602
+32	121:4:5	seg_defect	bleed	A6		藝	0	23603
+32	121:4:6	seg_defect	bleed	A9		禽	0	23604
+32	121:4:7	seg_defect	bleed	H	行	行	1	23605
+32	121:4:17	seg_defect	bleed	A9		姦	1	23615
+32	121:4:18	seg_defect	bleed	A6		餔	0	23616
+32	121:7:19a	variant_pair	壽/夀	B	夀	壽	0	23668
+32	121:8:17	ref_simplified	媪/媪	H	媪	媪	0	23703
+32	122:1:6a	ref_simplified	媪/嫘	G	媪	嫘	0	23716
+32	123:5:18	seg_defect	bleed	G	青	百	0	24048
+32	124:5:4b	lib_missing	all_zero:籠	G	籠	龍	1	24223
+32	125:8:20b	lib_unrecognized	lib_other:宋	H	宋	○	0	24510
+32	125:8:21b	group_abstain	wm:joint	C		末	1	24511
+32	126:1:1a	lib_unrecognized	lib_other:祁	H	祁	甲	0	24512
+32	127:3:17	ref_lacuna	U+EBF7	A2		敺	1	24857
+32	129:2:14b	near_form_guard	邱/郎	G	郎	邱	1	25198
+32	129:3:7	group_abstain	zy:lift	C	干	千	1	25211
+32	129:8:13	near_form_guard	大/太	C	大	太	1	25326
+32	130:1:1	group_demoted	fc:review	C	傅	傅	1	25335
+32	130:1:8a	group_demoted	fc:review	C	傅	傅	1	25342
+32	130:2:11a	lib_unrecognized	lib_diff:之	F	之	之	0	25383
+32	130:4:3a	ref_gap		A9		昔	0	25441
+32	130:4:4a	ref_final_diff	田>用	I	田	用	1	25442
+32	130:4:5a	ref_gap		A9		畢	0	25443
+32	130:4:6a	ref_gap		A9		膏	0	25444
+32	130:4:7a	ref_gap		A6		理	1	25445
+32	130:4:9b	ref_ocr_diff	軍>市	G	軍	市	1	25456
+32	130:4:11	lib_sparse_dissent	匈>列	G	匈	列	1	25458
+32	130:5:19b	near_form_guard	卬/祁	G	祁	卬	1	25506
+32	130:7:16b	lib_unrecognized	lib_other:普	H	普	曹	1	25564
+32	133:3:8b	symbol_cell	○	C		○	0	26034
+32	134:5:11a	lib_missing	all_zero:鷂	G	鷂	鴞	0	26264
+32	135:6:7	variant_pair	嵗/歳	B	嵗	歳	1	26523
+32	136:6:19	variant_pair	嵗/歲	B	嵗	歲	1	26714
+32	138:5:19b	ref_ocr_diff	失>朱	G	失	朱	1	27219
+32	141:5:19b	lib_unrecognized	lib_other:宋	H	宋	○	0	27871
+32	141:5:20b	ref_final_diff	宋>祁	C	宋	宋	1	27872
+32	141:8:12a	ref_gap		A9		曉	0	27935
+32	141:8:13a	ref_gap		A9		鉼	0	27936
+32	142:6:21	near_form_guard	傅/傳	G	傳	傅	1	28095
+32	144:1:4a	near_form_guard	傅/傳	G	傳	傅	1	28365
+32	144:3:18	ref_gap		A9		弦	1	28437
+32	145:2:5a	seg_defect	bleed	G	師	帀	0	28604
+32	145:5:1b	near_form_guard	卭/祁	G	祁	卭	1	28697
+32	145:6:16	variant_pair	嵗/歳	B	嵗	歳	1	28737
+32	148:6:7	group_demoted	feng:review	C	逄	逄	1	29333
+32	149:6:9b	lib_sparse_dissent	薫>薫	H	薫	黨	1	29543
+32	152:7:20	near_form_guard	放/敎	G	敎	放	0	30180
+32	154:8:9	variant_pair	嵗/歳	B	嵗	歳	1	30626
+32	155:8:6	ref_gap		A9		冡	1	30804
+32	155:8:15a	lib_missing	all_zero:𫇮	G	𫇮	茂	0	30813
+32	155:8:21a	ref_gap		A9		冡	1	30819
+32	157:1:12	seg_defect	bleed	G	嵗	戚	0	31045
+32	157:1:20	variant_pair	嵗/歳	B	嵗	歳	1	31053
+32	157:4:18	variant_pair	嵗/歳	B	嵗	歳	1	31114
+32	157:5:8a	variant_pair	嵗/歳	B	嵗	歳	1	31125
+32	157:5:17	ref_ocr_diff	斬>何	G	斬	何	1	31140
+32	157:6:17	variant_pair	嵗/歳	B	嵗	歳	1	31161
+32	157:7:13	variant_pair	嵗/歳	B	嵗	歳	1	31178
+32	158:1:9	variant_pair	嵗/歳	B	嵗	歳	1	31221
+32	158:1:20	variant_pair	嵗/歲	B	嵗	歲	1	31232
+32	158:7:7	seg_defect	bleed	G	嵗	戚	1	31365
+32	161:1:1	variant_pair	户/戸	C	户	戸	0	31760
+32	161:6:16	variant_pair	嵗/歳	B	嵗	歳	1	31880
+32	161:7:11	variant_pair	嵗/歳	B	嵗	歳	1	31896
+32	162:2:2	variant_pair	歲/歳	B	歳	歲	1	31950
+32	167:3:4	near_form_guard	傅/傳	G	傳	傅	1	32813
+32	168:4:10	near_form_guard	傅/傳	G	傳	傅	1	33008
+32	168:6:6	ref_final_diff	邊>還	C	邊	還	1	33046
+32	168:6:18	ref_lacuna	U+EEAF	A2		遮	1	33058
+32	169:7:3	lib_sparse_dissent	减>㓕	G	减	㓕	1	33232
+32	171:4:5	seg_defect	bleed	G	大	是	1	33464
+32	171:7:3	near_form_guard	傅/傳	G	傳	傅	1	33512
+32	172:4:9	near_form_guard	傅/傳	G	傳	傅	1	33663
+32	173:7:11	ref_lacuna	U+EDAB	A2		絃	1	33992
+32	173:8:3	ref_ocr_diff	缺>快	G	缺	快	1	34009
+32	175:1:19a	variant_pair	壽/夀	B	夀	壽	0	34276
+32	177:5:16b	ref_gap		A9		連	1	34785
+32	178:3:9	near_form_guard	放/敎	G	敎	放	1	34930
+32	178:7:2	ref_lacuna	U+EDAB	A2		絃	1	35015
+32	181:8:14b	group_abstain	xjz:lift	C	齊	齋	0	35683
+32	181:8:16b	ref_ocr_diff	亝>怠	F0	亝	怠	0	35685
+32	183:8:5	variant_pair	嵗/歳	B	嵗	歳	1	36082
+32	183:8:10	variant_pair	嵗/歳	B	嵗	歳	1	36087
+32	186:1:17a	variant_pair	鳯/鳳	B	鳯	鳳	0	36505
+32	187:2:19b	ref_final_diff	敎>敖	I	敎	敖	1	36723
+32	187:2:21a	lib_unrecognized	doubt_blocked:序	H	序	序	1	36721
+32	187:3:1b	ref_ocr_diff	敎>敖	G	敎	敖	1	36742
+32	187:3:5b	garble_gate		I	塾	應	1	36746
+32	187:3:6b	ref_final_diff	黨>常	I	黨	常	1	36747
+32	187:3:8b	lib_missing	all_zero:庠	I	庠	犀	0	36749
+32	187:3:10b	lib_unrecognized	lib_other:有	H	有	存	1	36751
+32	187:8:1	variant_pair	嵗/歳	B	嵗	歳	1	36863
+32	188:5:20b	ref_ocr_diff	祁>郡	G	祁	郡	1	37015
+32	189:4:13	ref_ocr_diff	火>大	C	火	大	1	37205
+32	190:4:9	variant_pair	嵗/歳	B	嵗	歳	1	37405
+32	190:8:21	ref_final_diff	延>征	C	延	征	0	37512
+32	191:2:8	seg_defect	bleed	H	之	之	1	37546
+32	191:3:20b	ref_ocr_diff	广>尸	C	广	尸	0	37606
+32	193:5:14	lib_sparse_dissent	貿>質	G	貿	質	1	38104
+32	199:3:2	ref_gap		A9		貰	1	39263
+32	203:4:8	variant_pair	嵗/歳	B	嵗	歳	1	40064
+32	204:8:10b	near_form_guard	傅/傳	G	傳	傅	1	40362
+32	205:2:2	ref_lacuna	U+ED3F	A2		睦	1	40396
+32	205:2:7a	ref_lacuna	U+ED3F	A2		肱	1	40401
+32	207:4:21	group_abstain	zheng:lift	C	徴	徵	1	40883
+32	208:4:1a	symbol_cell	○	C		○	1	41031
+32	214:2:7a	group_abstain	mb:lift	C	本	木	1	42165
+32	214:2:21	ref_ocr_diff	用>周	G	用	周	1	42193
+32	214:8:17b	ref_ocr_diff	句>勺	G	句	勺	1	42329
+32	216:2:5	variant_pair	鳯/鳳	B	鳯	鳳	0	42547
+32	216:2:15	group_abstain	zhun:lift	C	凖	準	1	42557
+32	216:5:20a	ref_ocr_diff	音>昔	G	音	昔	1	42633
+32	216:7:3a	ref_ocr_diff	角>府	G	角	府	0	42677
+32	216:7:16b	garble_gate		C	上	巳	0	42711
+32	222:1:7	near_form_guard	共/呉	G	呉	共	1	43746
+32	224:1:9	variant_pair	候/𠋫	C	𠋫	候	1	44151
+32	226:2:8	seg_defect	bleed	G	三	云	1	44552
+32	227:1:21	variant_pair	噫/意	B	噫	意	0	44751
+32	227:4:3	variant_pair	㓕/滅	B	滅	㓕	1	44810
+32	227:5:1	ref_final_diff	者>職	I	者	職	0	44829
+32	227:5:2	ref_final_diff	有>辭	I	有	辭	0	44830
+32	227:5:3	ref_final_diff	所>靳	I	所	靳	1	44831
+32	227:5:4	garble_gate		I	統	漑	0	44832
+32	227:5:5	ref_final_diff	壹>墮	I	壹	墮	0	44833
+32	233:1:3	lib_sparse_dissent	冕>冕	H	冕	冕	0	45749
+32	233:1:6	lib_unrecognized	clear:似	H	似	似	0	45752
+32	233:1:7	lib_unrecognized	clear:露	H	露	露	1	45753
+32	233:1:8	lib_unrecognized	clear:而	C	而	而	0	45754
+32	233:1:9	ref_final_diff	垂>乗	I	垂	乗	0	45755
+33	2:1:1	occluded_with_ref		D	欽	欽	1	1
+33	2:1:2	seg_defect	merged	D	定	徙	0	2
+33	2:1:3	seg_defect	bleed	D	四	兩	1	3
+33	2:1:4	occluded_with_ref		D	庫	驕	0	4
+33	2:1:5	occluded_with_ref		D	全	證	1	5
+33	2:1:6	occluded_with_ref		D	書	繡	1	6
+33	2:3:1	occluded_no_ref		D		長	0	45
+33	2:3:3	seg_defect	bleed	D		鬱	0	32912
+33	2:3:4	occluded_no_ref		D		驃	0	51
+33	2:3:5	seg_defect	bleed	D		聯	0	53
+33	2:3:7	seg_col_unaligned	33:2:3	A4		毒	1	57
+33	2:3:8	seg_col_unaligned	33:2:3	A6		獵	0	60
+33	6:5:18a	variant_pair	穎/頴	B	頴	穎	1	979
+33	6:7:7a	variant_pair	貣/貸	B	貣	貸	1	1029
+33	7:3:1a	lib_missing	all_zero:衳	G	衳	松	1	1153
+33	7:3:4b	lib_missing	all_zero:膝	G	膝	滕	1	1174
+33	7:3:6a	symbol_cell	○	C		○	0	1158
+33	7:3:18a	lib_missing	all_zero:褌	G	褌	禪	0	1170
+33	7:6:7	near_form_guard	主/王	I	王	主	1	1263
+33	7:8:7a	variant_pair	穎/頴	B	頴	穎	1	1314
+33	9:8:3a	ref_ocr_diff	誇>論	C	誇	論	0	1723
+33	9:8:6b	lib_missing	all_zero:詫	G	詫	訖	0	1734
+33	13:1:13	ref_lacuna	U+ECC6	A2		絃	1	2485
+33	13:2:2b	ref_lacuna	U+ECC6	A2		弦	1	2506
+33	13:4:3b	ref_gap		A9		是	1	2588
+33	13:4:14a	lib_missing	all_zero:瓌	G	瓌	壞	1	2582
+33	13:4:19	lib_missing	all_zero:玏	G	玏	功	1	2604
+33	14:5:16a	lib_missing	all_zero:蒪	G	蒪	尊	1	2930
+33	15:2:12a	lib_missing	all_zero:藨	G	藨	薦	0	3100
+33	15:3:1a	variant_pair	賴/頼	B	頼	賴	1	3127
+33	15:3:9a	lib_missing	all_zero:薠	G	薠	頰	0	3135
+33	15:5:6b	lib_unrecognized	doubt_blocked:兼	H	兼	兼	0	3219
+33	15:5:9b	ref_final_diff	兼>魚	I	兼	魚	0	3222
+33	16:6:2a	lib_missing	all_zero:鼉	G	鼉	薑	0	3521
+33	17:3:18b	ref_lacuna		A2	〓	櫌	0	3739
+33	17:4:9b	ref_gap		A9		苙	0	3772
+33	18:3:2b	ref_gap		A9		句	1	4012
+33	18:7:6b	near_form_guard	千/干	I	干	千	1	4146
+33	19:5:15	lib_missing	all_zero:蛩	G	蛩	蚤	0	4379
+33	21:1:4a	ref_lacuna		A2	〓	掘	1	4767
+33	21:1:7a	ref_lacuna		A2	〓	掘	1	4770
+33	22:6:3a	lib_sparse_dissent	猗>掎	B	猗	掎	1	5258
+33	22:6:15a	lib_sparse_dissent	猗>掎	B	猗	掎	1	5270
+33	22:6:18b	lib_sparse_dissent	猗>掎	B	猗	掎	1	5294
+33	23:5:8b	lib_missing	all_zero:獠	G	獠	掩	0	5533
+33	23:6:3	ref_simplified	姗/姻	G	姗	姻	0	5550
+33	24:3:19a	near_form_guard	關/𮤚	G	關	𮤚	1	5753
+33	24:8:7a	lib_sparse_dissent	舩>帷	G	舩	帷	0	5925
+33	25:3:4	ref_lacuna	U+EDA0	A2		賴	1	6033
+33	25:3:5b	ref_lacuna	U+EDA0	A2		鑚	1	6037
+33	25:7:2a	lib_missing	all_zero:𥕤	G	𥕤	猛	0	6169
+33	29:2:15b	ref_ocr_diff	衺>衰	G	衺	衰	1	7033
+33	31:3:19	ref_lacuna		A2	〓	専	0	7520
+33	31:4:6a	ref_lacuna		A2	〓	専	0	7528
+33	31:7:18a	ref_lacuna	U+EA7B	A2		冢	1	7633
+33	32:2:17a	ref_simplified	开/井	G	开	井	1	7735
+33	32:3:3b	ref_simplified	开/并	G	开	并	1	7773
+33	35:2:2	ref_lacuna	U+EF6E	A2		揚	1	8596
+33	35:2:11b	ref_lacuna	U+EF6E	A2		揚	1	8622
+33	35:6:5	lib_missing	all_zero:潗	C	潗	渠	0	8745
+33	37:3:18	ref_gap		A9		馬	1	9250
+33	37:3:19	ref_gap		A9		禹	1	9251
+33	37:3:20	ref_gap		A9		缺	0	9252
+33	37:3:21	ref_gap		A9		鮦	1	9253
+33	39:1:17a	ref_lacuna		A2	〓	鴻	0	9741
+33	39:2:12a	lib_sparse_dissent	貲>背	G	貲	背	0	9775
+33	39:2:14b	ref_gap		A9		鴻	0	9796
+33	39:2:18a	ref_gap		A9		鴻	0	9781
+33	40:3:8	ref_lacuna		A2	〓	雅	0	10094
+33	40:3:10	lib_missing	all_zero:崛	I	崛	堀	0	10096
+33	40:3:11	lib_missing	all_zero:崎	I	崎	掎	0	10097
+33	40:3:15a	ref_lacuna		A2	〓	崔	0	10101
+33	40:3:17b	ref_lacuna		A2	〓	雅	1	10113
+33	40:4:15b	ref_lacuna		A2	〓	椎	1	10153
+33	40:8:17	variant_pair	虚/虛	B	虛	虚	1	10295
+33	42:2:11a	lib_missing	own_zero_borrow_has:戻	G	戻	矣	0	10638
+33	42:5:17a	ref_ocr_diff	茈>荘	G	茈	荘	0	10753
+33	43:1:1a	variant_pair	既/旣	B	既	旣	1	10896
+33	43:1:15a	ref_lacuna	U+EDFE	A2		蔪	1	10916
+33	43:4:3	ref_lacuna	U+EF6E	A2			1	11001
+33	43:8:3a	variant_pair	争/爭	B	争	爭	0	11136
+33	43:8:9a	lib_sparse_dissent	黠>㸃	G	黠	㸃	0	11142
+33	43:8:16	lib_missing	all_zero:怳	C	怳	悅	1	11162
+33	46:4:16	ref_lacuna		A2	〓	拜	0	11862
+33	46:5:12a	ref_lacuna		A2	〓	拜	0	11880
+33	50:4:21b	lib_missing	all_zero:香	C	香	眚	1	13022
+33	51:4:15	lib_missing	all_zero:癹	G	癹	祭	1	13301
+33	53:3:3b	lib_missing	all_zero:蝚	G	蝚	蛭	0	13825
+33	53:3:6b	lib_missing	all_zero:猱	G	猱	猛	1	13828
+33	53:3:16b	lib_missing	own_zero_borrow_has:豰	G	豰	縠	1	13849
+33	55:6:3a	variant_pair	穎/頴	B	頴	穎	1	14489
+33	57:8:21	variant_pair	虚/虛	B	虛	虚	1	15164
+33	58:5:14b	ref_ocr_diff	郭>郢	G	郭	郢	1	15309
+33	59:5:10b	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	15600
+33	60:8:3a	symbol_cell	○	C		○	1	15949
+33	61:6:19a	lib_missing	all_zero:蹂	G	蹂	蹠	0	16173
+33	63:8:2a	variant_pair	穎/頴	B	頴	穎	1	16783
+33	65:3:11b	variant_pair	䨇/雙	B	雙	䨇	0	17179
+33	65:6:20	lib_missing	all_zero:䄖	C	䄖	榆	1	17294
+33	67:1:1a	symbol_cell	○	C		○	0	17618
+33	68:6:9	variant_pair	䍐/罕	B	䍐	罕	0	18014
+33	69:2:9b	lib_missing	all_zero:娱	G	娱	誤	0	18162
+33	71:5:10b	near_form_guard	傅/傳	G	傳	傅	1	18684
+33	75:3:15	variant_pair	穎/頴	B	頴	穎	1	19306
+33	76:4:5	ref_gap		C		木	1	19443
+33	76:4:6	lib_unrecognized	doubt_blocked:大	C	大	大	1	19444
+33	76:4:8	variant_pair	祕/袐	B	袐	祕	1	19446
+33	79:8:4	near_form_guard	傅/傳	G	傳	傅	1	20159
+33	82:3:10a	variant_pair	穎/頴	B	頴	穎	1	20675
+33	82:5:20b	ref_lacuna	U+EC04	A2		變	0	20742
+33	83:1:20	near_form_guard	傅/傳	G	傳	傅	1	20851
+33	84:1:20a	ref_ocr_diff	出>本	G	出	本	0	21068
+33	84:4:15a	group_conflict	zh:review	C	㑹	㑹	1	21162
+33	85:3:3b	lib_missing	all_zero:喙	C	喙	味	1	21354
+33	85:3:12b	ref_gap		A9		𪶁	0	21363
+33	85:3:16	ref_gap		A9		儒	1	21367
+33	85:3:17	ref_gap		A9		滓	1	21368
+33	92:6:3	group_abstain	chuo:lift	C	邇	通	1	23040
+33	93:5:6	ref_lacuna	U+EF6E	A2		揚	1	23240
+33	95:6:21a	lib_missing	all_zero:𭧂	G	𭧂	暴	0	23727
+33	96:2:5	group_demoted	feng:review	C	逢	逢	0	23855
+33	96:2:15a	group_demoted	feng:review	C	逢	逢	1	23865
+33	96:2:16b	group_demoted	feng:review	C	逢	逢	1	23876
+33	97:1:17a	lib_unrecognized	doubt_blocked:不	C	不	不	1	24070
+33	97:7:16	group_demoted	guan:review	C	宫	宫	1	24231
+33	101:7:17b	ref_lacuna	U+ECC6	A2		絃	1	25240
+33	101:8:12b	ref_lacuna	U+ECC6	A2		絃	1	25277
+33	103:6:10a	ref_lacuna	U+EF6E	A2		揚	1	25751
+33	104:6:11b	variant_pair	従/從	B	從	従	1	26026
+33	107:8:6b	variant_pair	涉/渉	B	渉	涉	1	26922
+33	110:2:17a	near_form_guard	傅/傳	G	傳	傅	1	27515
+33	110:8:21	variant_pair	涉/渉	B	渉	涉	1	27761
+33	111:8:4	ref_lacuna	U+ED3F	A2		眭	1	28001
+33	111:8:19a	ref_lacuna	U+ED3F	A2		絃	0	28016
+33	112:1:4a	ref_lacuna	U+ED3F	A2		絃	1	28028
+33	114:1:2a	variant_pair	叔/淑	B	淑	叔	1	28486
+33	114:3:15a	ref_ocr_diff	三>乏	F	三	乏	1	28561
+33	117:2:17a	variant_pair	穎/頴	B	頴	穎	1	29303
+33	117:7:4a	variant_pair	両/兩	B	両	兩	1	29455
+33	119:4:11a	variant_pair	穎/頴	C	頴	穎	1	29915
+33	119:8:14b	ref_lacuna	U+EF6C	A2		揚	1	30048
+33	121:8:7a	variant_pair	穎/頴	B	頴	穎	1	30504
+33	122:3:13b	symbol_cell	○	C		○	0	30637
+33	122:4:13a	variant_pair	穎/頴	B	頴	穎	1	30659
+33	124:6:12a	variant_pair	穎/頴	B	頴	穎	1	31204
+33	125:3:18b	ref_lacuna	U+ECC6	A2		煙	0	31372
+33	125:5:5	near_form_guard	傅/傳	G	傳	傅	1	31416
+33	125:5:20a	ref_ocr_diff	乗>非	C	乗	非	0	31431
+33	128:1:2b	seg_defect	bleed	C		曰	1	32001
+33	128:1:3b	seg_col_unaligned	33:128:1	A9		邪	1	32002
+33	128:1:6a	seg_col_unaligned	33:128:1	A9		排	0	31999
+33	128:1:7a	seg_defect	bleed	A6		學	0	32000
+33	128:1:8a	seg_col_unaligned	33:128:1	C		于	1	32911
+33	129:8:8	lib_unrecognized	clear:七	C	七	七	1	32237
+33	129:8:9	lib_unrecognized	clear:下	H	下	下	1	32238
+33	130:5:16	lib_unrecognized	lib_other:下	H	下	卜	1	32338
+34	2:1:1	occluded_with_ref		D	欽	欽	0	1
+34	2:1:2	occluded_with_ref		D	定	隴	1	2
+34	2:1:3	occluded_with_ref		D	四	泗	1	3
+34	2:4:1	seg_defect	bleed	D	唐	衞	1	33779
+34	2:8:2a	occluded_no_ref		D		陷	0	150
+34	2:8:3a	occluded_no_ref		D		朱	1	151
+34	2:8:4a	occluded_no_ref		D		雜	0	152
+34	2:8:10	lib_missing	own_zero_borrow_has:𢎞	F	𢎞	典	0	163
+34	5:4:16b	near_form_guard	甸/而	C	而	甸	1	687
+34	6:2:12b	near_form_guard	句/旬	G	旬	句	1	825
+34	6:2:17b	ref_gap		A9		走	1	830
+34	6:2:21a	ref_ocr_diff	逡>還	C	逡	還	1	822
+34	7:2:21a	ref_ocr_diff	云>六	G	云	六	0	1041
+34	7:3:3b	ref_simplified	删/剛	G	删	剛	1	1069
+34	9:5:20	near_form_guard	主/王	E	王	主	1	1509
+34	16:8:4	ref_gap		A9		隱	1	2936
+34	25:7:12b	ref_ocr_diff	孔>几	E	孔	几	1	4726
+34	29:1:1b	ref_ocr_diff	郤>邵	G	郤	邵	1	5459
+34	32:4:7a	lib_missing	all_zero:祛	G	祛	祕	1	6203
+34	33:1:17a	ref_lacuna	U+EF6E	A2		揚	0	6353
+34	36:7:15	hard_pair	日	C	日	日	1	7183
+34	37:7:18	hard_pair	日	C	日	日	1	7392
+34	39:8:3	lib_unrecognized	clear:漢	H	漢	漢	0	7743
+34	41:2:11	near_form_guard	傅/傳	G	傳	傅	1	7948
+34	43:1:20	near_form_guard	傅/傳	G	傳	傅	1	8272
+34	44:7:6	variant_pair	盗/盜	B	盗	盜	0	8501
+34	47:2:12b	near_form_guard	千/干	I	干	千	1	9092
+34	48:1:3	ref_lacuna	U+EF6E	A2		揚	1	9282
+34	48:6:21	ref_lacuna	U+EF6E	A2		揚	1	9459
+34	51:1:21	lib_missing	all_zero:緍	G	緍	婚	0	9970
+34	54:7:16b	variant_pair	閱/閲	C	閲	閱	1	10796
+34	55:2:16b	ref_ocr_diff	言>書	F	言	書	1	10901
+34	62:2:13	seg_defect	bleed	G	夫	卷	1	12316
+34	67:7:18b	group_abstain	mi:lift	C	密	宻	1	13412
+34	69:8:8	near_form_guard	闗/𮤚	G	闗	𮤚	0	13791
+34	70:4:2a	variant_pair	穎/頴	B	頴	穎	1	13874
+34	71:8:8a	lib_missing	all_zero:𨌥	G	𨌥	輩	0	14199
+34	72:1:1b	ref_lacuna	U+EA7B	A2		冢	1	14230
+34	72:1:11	ref_lacuna	U+EA7B	A2		冢	1	14239
+34	82:4:4	garble_gate		I	正	兵	1	16081
+34	82:4:5	ref_final_diff	議>我	I	議	我	0	16082
+34	82:4:6	ref_final_diff	大>奄	I	大	奄	1	16083
+34	82:4:7	seg_defect	bleed	C	夫	入	1	16084
+34	82:4:8	ref_final_diff	行>何	I	行	何	1	16085
+34	82:8:8b	symbol_cell	○	C		○	1	16182
+34	83:7:5	ref_ocr_diff	不>本	C	不	本	1	16371
+34	83:7:18b	symbol_cell	○	C		○	1	16396
+34	94:1:3	variant_pair	繋/繫	B	繋	繫	1	18479
+34	94:1:11a	variant_pair	繋/繫	B	繋	繫	1	18487
+34	94:6:5a	symbol_cell	○	A9		○	1	18592
+34	95:5:11	variant_pair	穀/糓	B	糓	穀	1	18797
+34	98:1:18	variant_pair	壽/夀	B	夀	壽	0	19331
+34	108:5:1	ref_ocr_diff	其>苴	G	其	苴	0	21509
+34	108:7:17a	ref_final_diff	宋>○	C	宋	○	0	21589
+34	108:7:18a	ref_final_diff	宋>祁	C	宋	宋	1	21590
+34	110:3:12b	lib_unrecognized	clear:不	C	不	不	0	21930
+34	111:6:6a	variant_pair	穎/頴	B	頴	穎	1	22216
+34	114:8:11	near_form_guard	傅/傳	G	傳	傅	1	22913
+34	117:7:11a	lib_missing	all_zero:眦	H	眦	紕	0	23460
+34	120:8:21	group_abstain	zh:lift	C	會	㑹	1	24080
+34	124:4:1	seg_defect	bleed	G	立	止	0	24700
+34	127:2:4	near_form_guard	傅/傳	G	傳	傅	1	25240
+34	128:3:9	near_form_guard	傅/傳	G	傳	傅	1	25434
+34	129:8:3	lib_unrecognized	clear:漢	H	漢	漢	0	25703
+34	129:8:9	lib_unrecognized	clear:證	H	證	證	1	25709
+34	130:2:6	seg_defect	bleed	G	六	兮	1	25732
+34	131:1:2a	variant_pair	匃/匈	B	匃	匈	0	25869
+34	131:6:8b	ref_ocr_diff	甘>日	C	甘	日	1	26055
+34	132:6:2	lib_missing	all_zero:匃	C	匃	四	0	26261
+34	141:6:9a	ref_gap		C		七	1	28156
+34	141:6:19	ref_ocr_diff	遣>隋	G	遣	隋	1	28173
+34	143:1:1a	lib_missing	all_zero:靬	I	靬	軒	0	28458
+34	144:5:17	ref_lacuna	U+EA60	A2		脩	1	28791
+34	146:5:8	ref_lacuna	U+ED3F	A2		耻	1	29196
+34	146:5:15b	ref_lacuna	U+ED3F	A2		弦	1	29212
+34	146:7:13a	variant_pair	恱/悅	B	悅	恱	1	29273
+34	146:8:2a	ref_gap		A9		貤	1	29304
+34	148:1:18	ref_lacuna	U+ED3F	A2		弦	1	29596
+34	153:1:1a	hard_pair	日/曰	C	曰	日	1	30580
+34	156:6:7	group_abstain	hou:lift	C	𠋫	候	1	31355
+34	159:7:18a	variant_pair	穎/頴	B	頴	穎	1	31973
+34	160:2:6a	variant_pair	嵗/歲	B	嵗	歲	1	32035
+34	163:8:3	lib_unrecognized	clear:漢	H	漢	漢	0	32761
+34	165:8:8	variant_pair	匯/滙	B	滙	匯	1	33089
+34	166:8:10	ref_lacuna		A2	〓	粟	0	33259
+34	168:3:14a	seg_defect	bleed	G	南	妻	0	33494
+34	169:8:3	lib_unrecognized	clear:漢	H	漢	漢	0	33758
+34	169:8:4	lib_unrecognized	clear:書	H	書	書	1	33759
+34	169:8:10	lib_unrecognized	clear:證	H	證	證	1	33765
+35	2:1:3	ref_ocr_diff	四>泗	E	四	泗	0	2
+35	2:1:6	ref_ocr_diff	書>緤	G	書	緤	0	47823
+35	2:2:7	ref_ocr_diff	二>手	F	二	二	1	12
+35	2:7:2a	variant_pair	陰/隂	B	陰	隂	1	92
+35	4:2:16a	variant_pair	劒/劔	B	劔	劒	0	464
+35	4:2:21a	variant_pair	劎/劔	B	劔	劎	0	469
+35	5:3:5b	ref_ocr_diff	臣>至	E	臣	至	0	742
+35	9:3:12b	near_form_guard	闗/𮤚	G	闗	𮤚	1	1704
+35	10:2:19b	seg_defect	bleed	G	法	泆	1	1912
+35	10:8:1	lib_missing	all_zero:茨	G	茨	次	0	2023
+35	10:8:4	near_form_guard	採/棌	I	棌	採	1	2026
+35	10:8:5	lib_missing	all_zero:椽	I	椽	禄	0	2027
+35	10:8:8b	near_form_guard	採/棌	G	棌	採	0	2044
+35	10:8:16a	lib_missing	all_zero:茨	G	茨	泆	0	2038
+35	10:8:17b	near_form_guard	採/棌	G	棌	採	0	2053
+35	10:8:20b	garble_gate		F	又	子	1	2056
+35	10:8:21b	near_form_guard	曰/音	C	曰	曰	1	2057
+35	11:3:15b	lib_missing	all_zero:藿	F0	藿	賞	0	2159
+35	13:8:16	garble_gate		B	冥	㝠	0	2688
+35	14:1:1a	garble_gate		F0	混	牲	1	2698
+35	18:8:7b	variant_pair	嵗/歲	B	嵗	歲	1	3750
+35	19:2:5	group_ref_dissent	kgc:lift	B	冦	寇	1	3793
+35	20:7:3a	seg_defect	bleed	G	師	飾	0	4116
+35	20:8:13a	lib_sparse_dissent	减>滅	G	减	滅	1	4150
+35	21:1:1a	garble_gate		F	忽	系	1	4179
+35	21:5:14a	lib_unrecognized	doubt_blocked:象	C	象	象	0	4303
+35	21:5:15a	group_abstain	xz:lift	C	象	象	0	4304
+35	21:5:16a	variant_pair	繋/繫	B	繋	繫	1	4305
+35	31:8:11	near_form_guard	傅/傳	G	傳	傅	1	6296
+35	33:3:4a	ref_ocr_diff	籑>纂	G	籑	纂	0	6534
+35	33:3:5b	ref_ocr_diff	籑>纂	G	籑	纂	0	6543
+35	33:3:8b	lib_missing	all_zero:篹	G	篹	簒	0	6546
+35	33:3:11	variant_pair	戱/戲	B	戱	戲	0	6549
+35	33:3:14b	variant_pair	戯/戲	B	戯	戲	0	6562
+35	33:3:16a	variant_pair	戯/戲	B	戯	戲	1	6554
+35	37:3:4b	ref_lacuna	U+F0F5E	A2	󰽞	弦	0	7501
+35	37:7:1	ref_lacuna	U+ECDE	A2		㸃	1	7601
+35	38:2:4a	ref_gap		A9		遽	1	7700
+35	40:1:21	near_form_guard	闗/𮤚	G	闗	𮤚	0	8161
+35	44:1:21a	variant_pair	匃/匈	B	匃	匈	0	9010
+35	50:5:21a	seg_defect	bleed	H	與	與	0	10397
+35	52:1:5a	ref_lacuna	U+EF6E	A2		揚	1	10681
+35	52:5:19	ref_gap		A9		危	0	10809
+35	52:5:20	lib_sparse_dissent	尼>尼	H	尼	尼	0	10810
+35	52:7:20b	lib_missing	all_zero:㳙	G	㳙	消	1	10866
+35	54:4:20	ref_ocr_diff	口>尸	C	口	尸	1	11189
+35	56:5:2	near_form_guard	傅/傳	G	傳	傅	1	11573
+35	56:5:14	ref_ocr_diff	籑>簒	G	籑	簒	0	11594
+35	57:8:6	ref_lacuna	U+EF6E	A2		揚	1	11850
+35	59:8:3	lib_unrecognized	clear:漢	H	漢	漢	0	12259
+35	59:8:6	near_form_guard	六	H	六	六	1	12262
+35	65:4:18b	near_form_guard	傅/傳	G	傳	傅	1	13166
+35	66:7:19	near_form_guard	傅/傳	G	傳	傅	1	13463
+35	67:4:12	group_demoted	fc:review	C	傅	傅	1	13575
+35	68:8:21	group_abstain	guan:lift	C	宫	宮	1	13903
+35	70:6:5	hard_pair	已/巳	C	巳	已	1	14282
+35	70:6:16a	hard_pair	已	C	已	已	1	14293
+35	73:1:1a	seg_defect	bleed	F	師	節	0	14776
+35	73:1:11b	lib_missing	all_zero:畀	G	畀	井	1	14802
+35	76:5:15	ref_lacuna	U+EA7B	A2		冢	1	15522
+35	77:1:6	ref_lacuna	U+EA7B	A2		冢	1	15600
+35	80:3:20a	variant_pair	匃/匈	B	匃	匈	0	16322
+35	81:8:20	variant_pair	歲/歳	H	歳	歲	1	16651
+35	83:7:20a	variant_pair	㐮/襄	C	㐮	襄	1	17011
+35	85:6:10	ref_lacuna	U+EBF7	A2		毆	1	17353
+35	85:6:14a	ref_lacuna	U+EBF7	A2		敺	1	17357
+35	88:8:11a	variant_pair	祿/禄	B	祿	禄	0	18037
+35	94:6:20	group_demoted	em:review	C	面	面	1	19211
+35	96:8:16	ref_lacuna	U+EF3F	A2		搏	1	19674
+35	103:3:6	near_form_guard	傅/傳	G	傳	傅	1	20933
+35	107:5:8b	ref_final_diff	于>丁	C	于	丁	1	21764
+35	107:5:9b	lib_unrecognized	lib_other:上	H	上	卜	1	21765
+35	112:8:21b	garble_gate		F	零	卞	1	22852
+35	114:1:16	lib_sparse_dissent	戾>庂	G	戾	庂	0	23050
+35	115:2:14a	near_form_guard	傅/傳	G	傳	傅	1	23278
+35	115:2:15a	variant_pair	隐/隠	B	隠	隐	0	23279
+35	117:8:3	lib_unrecognized	clear:漢	H	漢	漢	1	23783
+35	117:8:6	lib_unrecognized	clear:六	H	六	六	1	23786
+35	120:4:17	ref_gap		C		曰	1	24204
+35	120:6:5	near_form_guard	傅/傳	G	傳	傅	1	24234
+35	120:6:11	near_form_guard	傅/傳	I	傳	傅	1	24240
+35	120:7:6	near_form_guard	傅/傳	G	傳	傅	1	24256
+35	120:7:11	near_form_guard	傅/傳	G	傳	傅	1	24261
+35	122:3:5	seg_defect	clipped	A9		吉	1	24477
+35	122:3:6	ref_gap		A9		室	0	24478
+35	122:3:10	ref_gap		A6		縣	0	24482
+35	124:2:6a	group_demoted	ly:review	C	論	論	1	24814
+35	126:8:19b	lib_sparse_dissent	圻>絺	F	圻	絺	1	25372
+35	126:8:20b	near_form_guard	千/日	C	千	日	1	25373
+35	126:8:21b	garble_gate		F	里	限	1	25374
+35	130:3:4a	ref_ocr_diff	旗>族	G	旗	族	1	26123
+35	130:3:13b	ref_ocr_diff	項>頸	G	項	頸	1	26150
+35	130:3:16b	ref_ocr_diff	可>丁	G	可	丁	0	26153
+35	130:5:12	lib_missing	all_zero:蝮	G	蝮	復	0	26200
+35	130:5:17b	ref_ocr_diff	音>膏	G	音	膏	1	26211
+35	130:5:19a	lib_missing	all_zero:蝮	G	蝮	娒	1	26207
+35	130:5:21a	garble_gate		I	蛇	蛻	1	26209
+35	131:2:1a	lib_sparse_dissent	弇>會	C	弇	會	1	26330
+35	131:4:18	near_form_guard	尸/戸	C	尸	戸	0	26411
+35	133:6:18a	ref_ocr_diff	音>捽	F	音	捽	1	26863
+35	133:6:18b	lib_sparse_dissent	緜>繇	G	緜	繇	1	26871
+35	134:4:11a	ref_gap		A9		癃	0	27021
+35	134:4:14	variant_pair	厲/癘	B	癘	厲	0	27032
+35	134:4:18b	variant_pair	厲/癘	B	癘	厲	0	27041
+35	134:4:19b	ref_ocr_diff	作>竹	G	作	竹	0	27042
+35	134:7:6	group_conflict	js:review	C	甲	甲	1	27100
+35	136:6:17b	group_abstain	mb:lift	C	本	木	1	27492
+35	138:2:1a	ref_gap		A6		肯	0	27775
+35	138:2:19b	lib_sparse_dissent	厮>厠	G	厮	厠	0	27802
+35	138:8:18b	lib_unrecognized	lib_other:讀	H	讀	漬	1	27976
+35	138:8:19a	ref_ocr_diff	黑>里	G	黑	里	0	27966
+35	138:8:19b	near_form_guard	川/曰	C	曰	川	1	27977
+35	138:8:20b	lib_missing	all_zero:扆	I	扆	展	0	27978
+35	138:8:21b	garble_gate		I	扆	屈	0	27979
+35	139:1:15b	ref_simplified	凭/兒	G	凭	兒	0	28006
+35	139:5:8b	lib_missing	all_zero:聨	G	聨	懈	0	28098
+35	140:8:6b	symbol_cell	○	A9		○	0	28403
+35	140:8:10a	lib_sparse_dissent	諷>飄	G	諷	飄	1	28393
+35	140:8:11b	group_abstain	mb:lift	C	本	木	1	28408
+35	140:8:17a	lib_sparse_dissent	諷>風	B	諷	風	1	28400
+35	140:8:17b	ref_ocr_diff	字>宥	F	字	宥	1	28414
+35	142:2:17	group_demoted	ly:review	C	諭	諭	1	28663
+35	144:3:4	ref_lacuna	U+EF6E	A2		揚	1	29084
+35	144:8:20b	ref_ocr_diff	讀>請	C	讀	請	1	29233
+35	146:3:18	group_conflict	zh:review	C	會	㑹	1	29485
+35	147:1:9b	ref_ocr_diff	𢃄>帝	G	𢃄	帝	0	29641
+35	148:5:20a	ref_gap		C		曰	1	29952
+35	149:1:7	ref_lacuna	U+EA7B	A2		冢	1	30031
+35	151:4:8	group_conflict	zh:review	C	會	㑹	1	30499
+35	154:1:2a	ref_final_diff	類>煩	C	類	煩	1	31012
+35	158:2:2a	ref_ocr_diff	古>當	G	古	當	1	31835
+35	158:2:2b	lib_missing	all_zero:捍	G	捍	犴	0	31840
+35	158:2:15b	garble_gate		F	載	歆	0	31858
+35	158:2:17b	ref_ocr_diff	子>了	G	子	了	1	31860
+35	165:3:19b	ref_lacuna	U+EF3F	A2		搏	1	33278
+35	165:3:20b	ref_final_diff	擊>蛑	I	擊	蛑	1	33279
+35	165:4:1a	ref_lacuna	U+EF3F	A2		搏	1	33281
+35	167:3:17a	ref_ocr_diff	疑>赦	G	疑	赦	0	33662
+35	171:2:8a	symbol_cell	○	A9		口	0	34403
+35	172:2:4	ref_ocr_diff	尊>休	F	尊	休	1	34574
+35	172:2:9b	near_form_guard	木/本	C	本	木	1	34584
+35	173:7:20	ref_ocr_diff	渉>沙	G	渉	沙	1	34902
+35	174:4:6a	symbol_cell	○	C		口	0	35004
+35	174:4:6b	near_form_guard	木/本	C	本	木	1	35009
+35	174:4:7b	ref_ocr_diff	無>候	C	無	候	0	35010
+35	174:4:15a	ref_ocr_diff	師>邠	G	師	邠	0	35017
+35	174:4:15b	ref_ocr_diff	音>削	F	音	削	0	35021
+35	175:1:19	ref_final_diff	囿>閒	C	囿	閒	0	35134
+35	175:1:20	ref_lacuna	U+EC93	A2		滛	1	35135
+35	175:1:21	variant_pair	従/從	B	從	従	0	35136
+35	175:8:19	ref_final_diff	數>赦	I	數	赦	0	35302
+35	182:2:7	ref_lacuna		A2	〓	蔵	1	36338
+35	186:3:4	ref_lacuna	U+EC93	A2		滛	1	37056
+35	187:7:5a	variant_pair	撃/擊	B	擊	撃	0	37334
+35	191:5:15	ref_lacuna	U+F0F5E	A2	󰽞	弦	1	38077
+35	191:7:1a	symbol_cell	○	A9		口	0	38111
+35	191:7:20b	ref_ocr_diff	音>膏	G	音	膏	1	38137
+35	194:3:1a	symbol_cell	○	C		口	0	38631
+35	195:8:8b	ref_ocr_diff	土>卜	E	土	卜	1	39018
+35	196:5:10b	symbol_cell	○	A9		口	0	39159
+35	200:5:14a	hard_pair	日/曰	C	曰	日	1	40038
+35	201:8:12	near_form_guard	傅/傳	G	傳	傅	1	40367
+35	202:1:17a	symbol_cell	○	C		口	0	40393
+35	204:7:1	near_form_guard	主/王	I	王	主	1	40906
+35	204:7:11	near_form_guard	主/王	I	王	主	1	40916
+35	206:3:7a	ref_lacuna	U+EEA6	C		蓬	1	41235
+35	207:5:1	lib_missing	all_zero:咢	G	咢	男	0	41523
+35	207:5:6b	symbol_cell	○	A9		口	0	41547
+35	207:7:10b	symbol_cell	○	C		口	0	41620
+35	208:6:1a	group_conflict	zy:lift	G	子	于	1	41816
+35	214:1:7b	symbol_cell	○	A9		口	0	43153
+35	214:7:19	ref_simplified	嘘/虚	G	嘘	虚	0	43309
+35	215:1:12b	ref_simplified	嘘/墟	G	嘘	墟	0	43376
+35	220:4:10b	variant_pair	嘗/甞	B	甞	嘗	1	44488
+35	221:1:1	variant_pair	虚/虛	B	虛	虚	1	44633
+35	222:3:4a	seg_defect	clipped	A6		細	0	44888
+35	222:3:7b	ref_ocr_diff	字>乍	E	字	乍	1	44898
+35	222:6:5b	ref_ocr_diff	不>未	C	不	未	1	44981
+35	223:1:13a	symbol_cell	○	A9		○	0	45064
+35	224:6:21a	symbol_cell	○	C		口	0	45383
+35	229:4:18b	symbol_cell	○	A9		口	0	46283
+35	231:7:5	near_form_guard	主/王	I	王	主	1	46732
+35	232:1:10b	ref_ocr_diff	不>未	C	不	未	1	46827
+35	232:1:20b	ref_ocr_diff	乎>子	G	乎	子	1	46837
+35	234:2:4	symbol_cell	○	A1		口	0	47188
+35	235:4:9	symbol_cell	○	C		口	0	47403
+35	237:8:3	lib_unrecognized	clear:漢	H	漢	漢	1	47796
+35	237:8:6	lib_unrecognized	clear:六	H	六	六	1	47799
+35	237:8:9	lib_unrecognized	clear:下	H	下	下	1	47802
+35	237:8:10	lib_unrecognized	clear:考	H	考	考	1	47803
+35	237:8:11	lib_unrecognized	clear:證	H	證	證	1	47804
