@@ -1,6 +1,6 @@
 原因	整理本字	格数	册数	机器首选	近形标记	格号
 lib_unrecognized	漢	8	3	四/漢	2	15:137:8:2 34:39:8:3 34:129:8:3 34:163:8:3 34:169:8:3 35:59:8:3 35:117:8:3 35:237:8:3
-lib_unrecognized	證	5	4	巧/證	4	14:93:8:9 22:53:8:10 34:129:8:9 34:169:8:10 35:237:8:11
+lib_unrecognized	證	6	5	巧/證	4	14:93:8:9 22:53:8:10 34:129:8:9 34:169:8:10 35:237:8:11 20:129:8:10
 lib_unrecognized	三	4	4	三/乖	4	2:180:6:8b 12:65:6:3 16:42:4:19a 25:62:3:21b
 lib_unrecognized	之	4	3	之	3	18:3:2:19b 18:123:4:7 22:121:6:13 32:130:2:11a
 lib_unrecognized	宋	4	3	○/宋	1	22:97:6:10a 28:78:2:19b 32:125:8:20b 32:141:5:19b
@@ -10,6 +10,7 @@ lib_unrecognized	下	3	2	下/卜	3	33:129:8:9 33:130:5:16 35:237:8:9
 lib_unrecognized	不	3	3	不	1	22:121:6:15 33:97:1:17a 34:110:3:12b
 lib_unrecognized	唐	3	3	唐	2	7:2:4:3 10:2:4:2 32:121:4:3
 lib_unrecognized	四	3	3	一/四	1	5:103:8:7 15:137:8:7 27:69:8:6
+lib_missing	檿	2	1	厭/滕	0	20:7:5:1b 20:7:5:17b
 lib_missing	籩	2	1	遵/鑄	1	25:131:7:3b 25:131:7:8b
 lib_missing	茨	2	1	次/泆	0	35:10:8:1 35:10:8:16a
 lib_missing	蝮	2	1	娒/復	1	35:130:5:12 35:130:5:19a
@@ -17,12 +18,14 @@ lib_missing	軰	2	2	革	0	31:105:8:11a 32:68:5:18b
 lib_missing	邽	2	1	却/都	0	30:102:1:4 30:102:1:13a
 lib_missing	韤	2	1	機/蟻	1	30:79:3:10a 30:79:3:18a
 lib_missing	齩	2	1	蔽/較	2	15:24:1:18a 15:24:1:21b
+lib_missing	𢎞	2	2	典/班	0	34:2:8:10 20:38:1:1
 lib_sparse_dissent	價	2	2	候/櫝	2	15:79:4:3b 30:36:5:4b
 lib_sparse_dissent	爲	2	2	烏/關	1	12:65:5:2 24:86:3:11
 lib_sparse_dissent	肻	2	2	骨	1	2:142:2:11a 24:14:8:4
 lib_sparse_dissent	諷	2	1	風/飄	2	35:140:8:10a 35:140:8:17a
 lib_unrecognized	七	2	2	七	2	9:75:8:7 33:129:8:8
 lib_unrecognized	六	2	1	六	2	35:117:8:6 35:237:8:6
+lib_unrecognized	封	2	1	封	2	20:125:8:12 20:125:8:20
 lib_unrecognized	師	2	2	師	2	3:43:1:15a 19:125:3:9a
 lib_unrecognized	祁	2	2	甲/祁	0	3:73:4:1b 32:126:1:1a
 lib_missing	㳙	1	1	消	1	35:52:7:20b
@@ -51,6 +54,7 @@ lib_missing	椽	1	1	禄	0	35:10:8:5
 lib_missing	殯	1	1	濱	0	31:15:8:21b
 lib_missing	潦	1	1	漆	1	14:63:7:3a
 lib_missing	瀐	1	1	纎	1	16:107:3:13b
+lib_missing	瀸	1	1	纖	0	20:9:6:21a
 lib_missing	爛	1	1	䦨	0	4:90:5:21b
 lib_missing	牁	1	1	阿	0	3:97:8:18b
 lib_missing	牂	1	1	將	1	21:50:1:4
@@ -103,6 +107,7 @@ lib_missing	豰	1	1	縠	1	33:53:3:16b
 lib_missing	蹂	1	1	蹠	0	33:61:6:19a
 lib_missing	軜	1	1	輔	1	21:55:3:5b
 lib_missing	逶	1	1	逵	1	14:71:3:13b
+lib_missing	酃	1	1	鄉	1	20:97:3:1a
 lib_missing	鍇	1	1	錯	0	31:26:3:16b
 lib_missing	鏠	1	1	縫	0	16:74:3:15b
 lib_missing	隝	1	1	鳴	1	24:58:8:4
@@ -115,11 +120,12 @@ lib_missing	馵	1	1	弄	0	21:55:3:13a
 lib_missing	驃	1	1	驪	0	3:48:8:19b
 lib_missing	髓	1	1	體	0	16:155:3:14a
 lib_missing	鷂	1	1	鴞	0	32:134:5:11a
+lib_missing	黝	1	1	勲	0	20:95:1:7b
 lib_missing	鼉	1	1	薑	0	33:16:6:2a
 lib_missing	𠂻	1	1	哀	1	18:24:2:14a
 lib_missing	𠟼	1	1	剽	1	21:8:1:15
 lib_missing	𢈻	1	1	庭	1	28:90:6:8a
-lib_missing	𢎞	1	1	典	0	34:2:8:10
+lib_missing	𤅬	1	1	牆	1	20:13:4:12a
 lib_missing	𥕤	1	1	猛	0	33:25:7:2a
 lib_missing	𦭼	1	1	艾	0	15:126:6:21
 lib_missing	𨌥	1	1	輩	0	34:71:8:8a
@@ -142,6 +148,7 @@ lib_sparse_dissent	戾	1	1	庂	0	35:114:1:16
 lib_sparse_dissent	柄	1	1	桐	1	30:66:8:10
 lib_sparse_dissent	橈	1	1	撓	1	31:4:8:10b
 lib_sparse_dissent	況	1	1	沇	1	3:57:1:2a
+lib_sparse_dissent	瀕	1	1	頻	0	20:7:1:2a
 lib_sparse_dissent	盍	1	1	蓋	0	3:69:8:17b
 lib_sparse_dissent	盖	1	1	帛	1	32:29:7:18b
 lib_sparse_dissent	磽	1	1	碎	1	31:7:4:1a
@@ -163,6 +170,7 @@ lib_sparse_dissent	輪	1	1	倫	1	31:68:4:15a
 lib_sparse_dissent	逄	1	1	達	1	31:7:6:11a
 lib_sparse_dissent	遮	1	1	進	0	32:84:8:21
 lib_sparse_dissent	郯	1	1	郊	1	2:23:7:16b
+lib_sparse_dissent	鄣	1	1	鄲	0	20:93:7:16b
 lib_sparse_dissent	頟	1	1	頡	0	3:106:7:16a
 lib_sparse_dissent	骫	1	1	髀	0	31:71:4:11a
 lib_sparse_dissent	黠	1	1	㸃	0	33:43:8:9a
@@ -186,6 +194,7 @@ lib_unrecognized	川	1	1	川	0	25:20:1:16
 lib_unrecognized	序	1	1	序	1	32:187:2:21a
 lib_unrecognized	康	1	1	康	1	32:54:1:7
 lib_unrecognized	心	1	1	空	0	19:3:8:13
+lib_unrecognized	斯	1	1	斯	1	20:85:4:1a
 lib_unrecognized	普	1	1	曹	1	32:130:7:16b
 lib_unrecognized	曰	1	1	卜	1	25:12:1:4a
 lib_unrecognized	書	1	1	書	1	34:169:8:4
@@ -199,6 +208,7 @@ lib_unrecognized	篋	1	1	篚	0	29:96:8:15
 lib_unrecognized	翟	1	1	翟	1	2:84:2:2a
 lib_unrecognized	考	1	1	考	1	35:237:8:10
 lib_unrecognized	而	1	1	而	0	32:233:1:8
+lib_unrecognized	萬	1	1	萬	0	20:85:8:16
 lib_unrecognized	訛	1	1	訛	1	5:102:1:7
 lib_unrecognized	說	1	1	說	0	29:73:7:10b
 lib_unrecognized	議	1	1	議	0	10:2:4:4
