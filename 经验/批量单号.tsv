@@ -359,3 +359,9 @@
 11	p2titledp-exp	28440	2026-12-18T00:09:44Z
 12	p2titledp-exp	28443	2026-12-18T00:09:44Z
 21	p2titledp-exp	28445	2026-12-18T00:09:44Z
+19	nochange-pgD	28410	2026-12-18T00:13:57Z	无净收益不落(cells/geom/text/state=0/2/0/0)：几何零变=开关无效果；判字零变=仅框微移
+23	roundcheck-rowoff	28452	2026-12-18T00:15:29Z
+34	roundcheck	28456	2026-12-18T00:22:31Z
+34	roundcheck-pgD	28456	2026-12-18T00:22:31Z
+23	hold-pgD	28452	2026-12-18T00:30:46Z	premain3列看图无害；放行→待审1格在目标页p6，手动落(rowoff包)
+23	landed-pgD	28452	2026-12-18T00:31:49Z	rowoff包落册
