@@ -1,11 +1,5 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-2:1:1	machine:doc	pi_c13fc6871426	open	open	a92e4ec36226184a65c094554fb2e3b843c548e6	a92e4ec36226184a65c094554fb2e3b843c548e6	2:1:1	pipeline	pending_reason,pending_reason_detail
-2:1:2	machine:doc	pi_43cd87cb0553	open	open	48665d10f977609fe95c359866fb93beae467ebf	48665d10f977609fe95c359866fb93beae467ebf	2:1:2	pipeline	pending_reason_detail
-2:2:10	close	pi_f7b8d5ef4438	open	closed	434d734d8e05ed2b5177979383ff95843825dc17	434d734d8e05ed2b5177979383ff95843825dc17	2:2:10	pipeline	
-2:3:12	close	pi_a44c5f15f9e7	open	closed	a965dc0b3d6849e7ee35ed22ad7e120a100e6e7e	a965dc0b3d6849e7ee35ed22ad7e120a100e6e7e	2:3:12	pipeline	
-2:8:1a	close	pi_f337d6bafc69	open	closed	64102d008516a9d3c0386fcc8a8369494d5f8372	64102d008516a9d3c0386fcc8a8369494d5f8372	2:8:1a	pipeline	
-6:7:13	machine:doc	pi_e3632d9e670a	open	open	f65810648971e3fc2e800adf4f32bedb6a2a798d	f65810648971e3fc2e800adf4f32bedb6a2a798d	6:7:13	pipeline	pending_reason,pending_reason_detail,pending_reason_kind
-6:7:19b	machine:doc	pi_44286430cf3b	open	open	ddf7c23f7a96daf6be1041e7b61723166ae60588	ddf7c23f7a96daf6be1041e7b61723166ae60588	6:7:19b	pipeline	pending_reason,pending_reason_detail,pending_reason_kind
-11:6:14a	machine:doc	pi_0b4009918643	open	open	e5e1ec2965a80c8e9ee0ea1cfd05de560651237c	e5e1ec2965a80c8e9ee0ea1cfd05de560651237c	11:6:14a	pipeline	pending_reason,pending_reason_detail,pending_reason_kind
-11:7:17a	machine:doc	pi_f3e01f9e03e0	open	open	8100eff322e90d002f5663bbaa263bb25a53479b	8100eff322e90d002f5663bbaa263bb25a53479b	11:7:17a	pipeline	pending_reason,pending_reason_detail,pending_reason_kind
-59:8:14a	close	pi_041280f63e57	open	closed	d7b3dccf1b0762bc735c55b5b0b62abf5ce5563a	d7b3dccf1b0762bc735c55b5b0b62abf5ce5563a	59:8:14a	pipeline	
+2:4:4	close	pi_4af020a13943	open	closed	58cf7326c5f1f8935b14fd04217a1812cd331978	58cf7326c5f1f8935b14fd04217a1812cd331978	2:4:4	pipeline	
+2:4:5	close	pi_bf757bf72383	open	closed	d5dcbfa4b9e74c60f49157b35058d5ae0936b850	d5dcbfa4b9e74c60f49157b35058d5ae0936b850	2:4:5	pipeline	
+2:4:10	close	pi_522686ab9973	open	closed	092d8bd68fc06827b8c11488235e3bd92efa5ae6	092d8bd68fc06827b8c11488235e3bd92efa5ae6	2:4:10	pipeline	
+2:7:14	开	pi_4f8fcd62b2fe		open		7b52b277af3a3d0b8a1138c8e373c5f13252f5d6		pipeline	conf,ctx,form_src,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_detail,review,why
