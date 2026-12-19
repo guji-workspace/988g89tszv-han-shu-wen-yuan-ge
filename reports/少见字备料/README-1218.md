@@ -19,3 +19,8 @@
 - 线上待审 12-19 读回（`/tmp/rare-1219-all.tsv`，构成表见 `reports/汉书各册待审构成-1219.md`）：少见字三类共 210 格，12-17 点完的 80 格已全部回库（H-libmissing-1218，67 格字对 67/67 在库），不在剩余里。
 - 剩余里：lib_missing 零样本（all_zero）且近形标记=0 的 53 格，每格一个字（同字≥2 格几乎没有），出 char_card 单格页：Artifact「汉书少见字快审（53 格单字）」https://claude.ai/artifact/NJhHignBPpwkPuQBHthWjE（`--per-card 1 --no-rest-ok`，越闸只看字形，已记 seg-hardgate/skipped.log；格单 `待出页-1219.tsv`，脚本 `tools/rare_page.sh`；db 集合 review，逐格 `c_<格号>`，读法见 guji-agent「lib_missing新字快审」第四节）。
 - 不上页：近形标记=1 的 110 格（归形近字线）、own_zero 12 格（借库有，走 glyph-db backfill 不用人点）、其余原因 lib_unrecognized／lib_sparse_dissent 的单格。
+
+## 12-19 PST 冇／有 形近字对（用户令）
+- 用户：「冇有两个字作为形近字都要重新整理」。cv dev 已登记 `shape_pairs.json` 冇／有（e8c2b5e99，只登记不 admit）。
+- 汉书扫出 20 格：19 格 main 包里已放行为冇（witness3，整理本冇、库首位有）＋12:58:2:3a 待审；清单 `reports/形近字/冇有/待出页-1219.tsv`。21:79:4:2b 已由用户定有入库（H-libmissing-1219）。
+- 审阅页 Artifact「汉书冇／有 形近字核对（20 格）」https://claude.ai/artifact/RBXthxR65fJ7xXRdkeq69Y （char_card 1.6.10 `--next-ok`：默认有，没点的点下一页算有，只点真是冇的；越闸记 skipped.log）。脚本 tools/rare_page2.sh（IDS/CROPS 可换）。
