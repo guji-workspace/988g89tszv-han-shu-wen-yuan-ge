@@ -1,5 +1,2 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-2:1:1	machine:doc	pi_bd13104e6133	open	open	c59bcb6120a872cc471a0e95cde8538b6ff50d44	c59bcb6120a872cc471a0e95cde8538b6ff50d44	2:1:1	pipeline	pending_reason_detail
-2:1:2	machine:doc	pi_6cc099437709	open	open	59afba8ddd0a7d40fbf4b9d63e8314f78ca437f0	59afba8ddd0a7d40fbf4b9d63e8314f78ca437f0	2:1:2	pipeline	pending_reason_detail
-2:1:6	machine:doc	pi_2546d968e8e0	open	open	6783a74ba1823ba0fdaee442854a021892569dcf	6783a74ba1823ba0fdaee442854a021892569dcf	2:1:6	pipeline	pending_reason,pending_reason_detail
-63:8:7	machine:doc	pi_4fc95c332511	open	open	19fc37beabbb15aca8431fac9514a195cbc2745f	19fc37beabbb15aca8431fac9514a195cbc2745f	63:8:7	pipeline	pending_reason_cause
+63:8:7	close	pi_4fc95c332511	open	closed	19fc37beabbb15aca8431fac9514a195cbc2745f	19fc37beabbb15aca8431fac9514a195cbc2745f	63:8:7	pipeline	
