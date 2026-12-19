@@ -1,9 +1,7 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-46:1:7b	close	pi_0584dcc7e6ef	open	closed	fb72a6dd091b19d228d546178db907f2f6832a9f	fb72a6dd091b19d228d546178db907f2f6832a9f	46:1:7b	pipeline	
-46:1:20	close	pi_523760694f52	open	closed	534385500bc127ab089811f767848a8740ed3266	534385500bc127ab089811f767848a8740ed3266	46:1:20	pipeline	
-60:4:11a	close	pi_3d99d7c568f6	open	closed	78bcfc6edbfc6234702ce18e7e0fb0cf5783e43b	78bcfc6edbfc6234702ce18e7e0fb0cf5783e43b	60:4:11a	pipeline	
-63:7:21	close	pi_fe5a0ea74556	open	closed	7e0b7d6fb07507a99faccd5a28ed348b98c1c71d	7e0b7d6fb07507a99faccd5a28ed348b98c1c71d	63:7:21	pipeline	
-129:8:1	machine:fp+doc	pi_1e095753886a	open	open	246aae07bb5f87eb329d61ae5c4e4ee2594a8b7b	beb0a0aed2680c093d1d4105c9d6ef36037f4959	129:8:1	pipeline	grp,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref_suspect
-129:8:9	close	pi_83c711596e6c	open	closed	4fef01ef9f9342f8dadcf591ee66259004113a5c	4fef01ef9f9342f8dadcf591ee66259004113a5c	129:8:9	pipeline	
-129:8:10	close	pi_0df42b690a70	open	closed	d443d0bb3e182ee5146b92b3a197c2b378de8c8a	d443d0bb3e182ee5146b92b3a197c2b378de8c8a	129:8:10	pipeline	
-129:8:10	machine:move+fp+doc	pi_3b9b3228560c	open	open	fc7ef73f7b06ea66827d7a66198559baba339f91	a8b1f055256e8ac1953b9fe6743ef9a85c42f722	129:8:11	pipeline	alt,cands,conf,ctx,lib,lib_top,margin,pending_reason,pending_reason_detail,pending_reason_kind,ref,refc,why
+2:4:9	close	pi_b294dfee0441	open	closed	044a708ecb1f1697e2ef13d07aa2f5c86bf45585	044a708ecb1f1697e2ef13d07aa2f5c86bf45585	2:4:9	pipeline	
+2:4:10	close	pi_91a524b537fe	open	closed	39b9e2978ae3cf4b440bf3d78b93109fe28b7cff	39b9e2978ae3cf4b440bf3d78b93109fe28b7cff	2:4:10	pipeline	
+2:4:11	close	pi_e482a6388147	open	closed	dd8d9f50078a1d6840f7cf77ca4c329836953365	dd8d9f50078a1d6840f7cf77ca4c329836953365	2:4:11	pipeline	
+2:4:17	close	pi_4f7f1e4588ba	open	closed	287e304f7a4d04a965dd90ceacfeba5decea8db2	287e304f7a4d04a965dd90ceacfeba5decea8db2	2:4:17	pipeline	
+2:4:18	close	pi_aa51e9c221bf	open	closed	8f2ae4da61c60cfdfa9c34bbe6d851dade4e4fe4	8f2ae4da61c60cfdfa9c34bbe6d851dade4e4fe4	2:4:18	pipeline	
+17:8:1	close	pi_24eac67c1d6f	open	closed	b3c174fbbb0b2462343c0314fc3d7869b63f207b	b3c174fbbb0b2462343c0314fc3d7869b63f207b	17:8:1	pipeline	
