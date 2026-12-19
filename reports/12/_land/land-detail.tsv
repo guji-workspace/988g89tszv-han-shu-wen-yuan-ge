@@ -1,8 +1,3 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-4:1:1b	close	pi_4d9c95a9fd8d	open	closed	999b0439bb7a370bf7d6672f25c720a9ffcf8816	999b0439bb7a370bf7d6672f25c720a9ffcf8816	4:1:1b	pipeline	
-4:6:10a	close	pi_e551bb1babbc	open	closed	adfdd06980b3f42b749d205d2d150f9746e410e3	adfdd06980b3f42b749d205d2d150f9746e410e3	4:6:10a	pipeline	
-4:6:11a	close	pi_ff287e52acd3	open	closed	8acc2e19d378a119234c00c2b61747488e7efe19	8acc2e19d378a119234c00c2b61747488e7efe19	4:6:11a	pipeline	
-4:7:9	close	pi_932c0dcd681d	open	closed	d9e8796cab86a67eb7c14b286448db455ed03870	d9e8796cab86a67eb7c14b286448db455ed03870	4:7:9	pipeline	
-36:8:9b	close	pi_84a06ec72265	open	closed	12468461f324d1a9a1fce3720dd8a8015a734d62	12468461f324d1a9a1fce3720dd8a8015a734d62	36:8:9b	pipeline	
-36:8:20a	close	pi_8cc799ce4442	open	closed	5ccf1b3f6a22df3241284d8e1b383231c786a7e0	5ccf1b3f6a22df3241284d8e1b383231c786a7e0	36:8:20a	pipeline	
-46:8:21	close	pi_2a0937059763	open	closed	c4dee8bda6f93acc0c779119fdc6ffd49b65619e	c4dee8bda6f93acc0c779119fdc6ffd49b65619e	46:8:21	pipeline	
+29:8:21b	machine:doc	pi_2e8c0daaf4b1	open	open	8eefc3435a6e0327be63c6b86b259b204fc675f3	8eefc3435a6e0327be63c6b86b259b204fc675f3	29:8:21b	pipeline	pending_reason_cause,pending_reason_cause_detail
+58:2:3a	close	pi_a2476d159704	open	closed	702d9060b9c45da62796ecfbac06396da205b4e8	702d9060b9c45da62796ecfbac06396da205b4e8	58:2:3a	pipeline	

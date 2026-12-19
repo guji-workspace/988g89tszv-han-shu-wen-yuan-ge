@@ -1,4 +1,6 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-4:1:1b	close	pi_9b7dbd72f421	open	closed	8b809be802701673f012c26a9c9afbe83fb32b82	8b809be802701673f012c26a9c9afbe83fb32b82	4:1:1b	pipeline	
-30:2:1	close	pi_97af6163b34d	open	closed	58875b61c2fd5c1a8fee6da392f31bb91e698464	58875b61c2fd5c1a8fee6da392f31bb91e698464	30:2:1	pipeline	
-30:4:8b	开	pi_e26ea89d15fe		open		d60d348514ec041c2a578b33ab3de4c25d7c3eee		pipeline	conf,ctx,form_src,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref_suspect,refc,review,why
+30:4:8b	machine:doc	pi_e26ea89d15fe	open	open	d60d348514ec041c2a578b33ab3de4c25d7c3eee	d60d348514ec041c2a578b33ab3de4c25d7c3eee	30:4:8b	pipeline	alt,conf,ctx,lib,lib_top,margin,ref,why
+49:3:14	machine:doc	pi_d4de89cff6c1	open	open	be5cb3ffafd44fbe698558c976b18f89fb60e598	be5cb3ffafd44fbe698558c976b18f89fb60e598	49:3:14	pipeline	alt
+74:3:15b	machine:doc	pi_4ef5866ac2ed	open	open	8adb20104e5582ac07b3d1df68917ffe78166bcf	8adb20104e5582ac07b3d1df68917ffe78166bcf	74:3:15b	pipeline	pending_reason,pending_reason_detail
+119:4:19	machine:doc	pi_c793a5c196f3	open	open	c00cb927ce566dabc8a55ebf01d48eca50f7049e	c00cb927ce566dabc8a55ebf01d48eca50f7049e	119:4:19	pipeline	alt
+155:3:14a	close	pi_f49dcd1c1f9f	open	closed	d9fcc13090f48ce79c0f56fbe512aa6ebcac84a3	d9fcc13090f48ce79c0f56fbe512aa6ebcac84a3	155:3:14a	pipeline	
