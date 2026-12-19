@@ -1,0 +1,2 @@
+{"book": "01", "step": "cell_shrink", "pages": [12, 20, 21, 33, "38-46", "48-56", "58-68", "73-84", "86-88", 90, 92, 94, 96, 108, 113, 114, 123, 132, "137-139", "142-144", 146, 152, 167, 169, 170, 175, 185, 188, 197], "set": {"patch_line_erase": {}}, "why": "patch_line_erase 检测器 affected_pages v1 cv0.11.29 汉书01线"}
+{"book": "01", "step": "row_segment", "pages": [20, "38-96", 108, 189, 190, 201], "set": {"roster_title_dp": true}, "why": "roster_title_dp 检测器 affected_pages v1 cv0.11.29 汉书01线"}
