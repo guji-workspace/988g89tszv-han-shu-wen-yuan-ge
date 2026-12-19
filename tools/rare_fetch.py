@@ -8,7 +8,7 @@ with open(out, 'w') as f:
     f.write('vol\tcell\treason\tdetail\tcause\tref\ttop\tnear\tu\n')
     for v in vols:
         try:
-            d = json.load(urllib.request.urlopen('https://www.openguji.com/api/pending?book=988g89tszv&vol=%s' % v))
+            d = json.load(urllib.request.urlopen('https://www.openguji.com/api/pending?book=988g89tszv&vol=%s' % v, timeout=60))
         except Exception as e:
             print(v, 'ERR', e, file=sys.stderr); time.sleep(8); continue
         cs = d.get('cells') or []
