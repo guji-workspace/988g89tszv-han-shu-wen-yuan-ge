@@ -1,2 +1,7 @@
 格号	cv	manager	cv_detail
-01:112:2:9b	lib_missing	ref_ocr_diff	all_zero:傜
+01:96:6:3	ref_gap	seg_defect	
+01:97:3:6	ref_ocr_diff	near_form_guard	傳>傅
+01:101:4:15	ref_ocr_diff	near_form_guard	傳>傅
+01:102:1:13	ref_ocr_diff	near_form_guard	傳>傅
+01:112:2:9b	lib_missing	lib_sparse_dissent	all_zero:傜
+01:149:8:2a	ref_gap	symbol_cell	
