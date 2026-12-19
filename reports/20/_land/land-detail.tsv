@@ -1,7 +1,29 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-2:4:9	close	pi_b294dfee0441	open	closed	044a708ecb1f1697e2ef13d07aa2f5c86bf45585	044a708ecb1f1697e2ef13d07aa2f5c86bf45585	2:4:9	pipeline	
-2:4:10	close	pi_91a524b537fe	open	closed	39b9e2978ae3cf4b440bf3d78b93109fe28b7cff	39b9e2978ae3cf4b440bf3d78b93109fe28b7cff	2:4:10	pipeline	
-2:4:11	close	pi_e482a6388147	open	closed	dd8d9f50078a1d6840f7cf77ca4c329836953365	dd8d9f50078a1d6840f7cf77ca4c329836953365	2:4:11	pipeline	
-2:4:17	close	pi_4f7f1e4588ba	open	closed	287e304f7a4d04a965dd90ceacfeba5decea8db2	287e304f7a4d04a965dd90ceacfeba5decea8db2	2:4:17	pipeline	
-2:4:18	close	pi_aa51e9c221bf	open	closed	8f2ae4da61c60cfdfa9c34bbe6d851dade4e4fe4	8f2ae4da61c60cfdfa9c34bbe6d851dade4e4fe4	2:4:18	pipeline	
-17:8:1	close	pi_24eac67c1d6f	open	closed	b3c174fbbb0b2462343c0314fc3d7869b63f207b	b3c174fbbb0b2462343c0314fc3d7869b63f207b	17:8:1	pipeline	
+17:1:4a	machine:doc	pi_9cb35de918a7	open	open	8e38f0e8c3e77ef5ec740ebb041cbd7dd6027983	8e38f0e8c3e77ef5ec740ebb041cbd7dd6027983	17:1:4a	pipeline	alt,conf,ctx,lib,lib_top,margin,ref,why
+17:1:5a	machine:doc	pi_7e0d0c7e70ed	open	open	1991fda6af70e607ab6abae3a4d504fc005e2ce1	1991fda6af70e607ab6abae3a4d504fc005e2ce1	17:1:5a	pipeline	alt,conf,ctx,lib,lib_top,margin,ref,why
+17:1:15a	machine:doc	pi_87b65f6b9c7d	open	open	6c9318212801ecaea460b7b8af2f7bb58470ee02	6c9318212801ecaea460b7b8af2f7bb58470ee02	17:1:15a	pipeline	alt,conf,ctx,lib,lib_top,margin
+17:1:16a	machine:doc	pi_a10af856f4da	open	open	c0c9013312da2191699a57c0ec926ef35cc5a988	c0c9013312da2191699a57c0ec926ef35cc5a988	17:1:16a	pipeline	alt,conf,ctx,lib,lib_top,margin
+17:1:18a	machine:doc	pi_06c315818bbc	open	open	bafe7ff3f5076f0fb4f2cd6183d765d38e5db9b1	bafe7ff3f5076f0fb4f2cd6183d765d38e5db9b1	17:1:18a	pipeline	alt,conf,ctx,lib,lib_top
+17:1:19a	machine:doc	pi_88a3835eee90	open	open	fa46f951a1a09cd536fd9487e3c808ef49cd75a8	fa46f951a1a09cd536fd9487e3c808ef49cd75a8	17:1:19a	pipeline	alt,conf,lib,lib_top
+17:1:20a	machine:doc	pi_cb10695419bb	open	open	3a52c58f2f5c2329f612499a13d88bb8388afcf5	3a52c58f2f5c2329f612499a13d88bb8388afcf5	17:1:20a	pipeline	alt,conf,ctx,lib,lib_top,margin
+17:1:21a	machine:doc	pi_8d1d7ab555d4	open	open	3d0d0ec5172673b195d6ed60620dbff59b60a44c	3d0d0ec5172673b195d6ed60620dbff59b60a44c	17:1:21a	pipeline	alt,conf,ctx,lib,lib_top,margin
+17:3:21a	machine:doc	pi_cc17fc5eba2e	open	open	af64265f7b5a589fb2a68a873d659e85d21429b1	af64265f7b5a589fb2a68a873d659e85d21429b1	17:3:21a	pipeline	alt,conf,lib,lib_top
+21:2:8b	开	pi_f233bb353a5c		open		e2f1670b8a51d70d783d24e273fab242c3ba0862		pipeline	alt,conf,ctx,form_src,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,ref_suspect,refc,review,why
+21:4:1a	close	pi_024b1c17ed54	open	closed	03dce8c0a9dbcb07471923e028f74f4140592d34	03dce8c0a9dbcb07471923e028f74f4140592d34	21:4:1a	pipeline	
+85:1:1	close	pi_870ba7534115	open	closed	54381a3c7f89b064944f868850cde24988b665e1	54381a3c7f89b064944f868850cde24988b665e1	85:1:1	pipeline	
+85:4:1a	close	pi_c732e518868e	open	closed	3620fcb12c62e6619359a63eb75421e4c83c4bb1	3620fcb12c62e6619359a63eb75421e4c83c4bb1	85:4:1a	pipeline	
+85:6:1b	close	pi_702fa4ef6484	open	closed	0672f0966996d02a740cde7b2d7478e49c0a0b83	0672f0966996d02a740cde7b2d7478e49c0a0b83	85:6:1b	pipeline	
+85:7:1a	close	pi_25da8b5521c6	open	closed	5187f011777d6320780030b3198f046bf802cdc1	5187f011777d6320780030b3198f046bf802cdc1	85:7:1a	pipeline	
+85:8:5b	machine:fp+doc	pi_d73539c57119	open	open	dbf9b05d4022956fb074c09e86709cf5323ed00a	352c154eed73fa4777ec38d0e32aee80819737dc	85:8:5b	pipeline	alt,conf,ctx,lib,lib_top,margin
+85:8:10b	machine:fp+doc	pi_150c40a98d30	open	open	1e329f587a0e91e88ff3d3f407baea97baceff8f	fe693c491ae625ab2477e5e965eb9bd112530a4e	85:8:10b	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason,pending_reason_detail,pending_reason_kind,ref,ref_suspect,refc,why
+85:8:11a	machine:fp+doc	pi_e13fdea42047	open	open	03cc9513fd6b45c2471c475619cb5563cebf1202	92b68248f7ed9c1d6e27ff3e3903d6c7d252485a	85:8:11a	pipeline	alt,conf,ctx,lib,lib_top
+85:8:11b	machine:fp+doc	pi_2ee717bb0fe9	open	open	bc8f7729c1e5947e851c8067757545eb58f4413c	9d3cd61dabd6d993b4bf2e602f5936e7cd2a7465	85:8:11b	pipeline	alt,conf,ctx,lib,lib_top,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,pending_reason_kind,ref,ref_suspect,refc,why
+85:8:12a	machine:fp+doc	pi_f29838751b0d	open	open	294e288bbd51150e420271ff246db9c336e94cf8	ee14571ad20e80cac12df6582d33ff59e6669439	85:8:12a	pipeline	alt,conf,ctx,lib,lib_top,pending_reason_cause,pending_reason_cause_detail,why
+85:8:14	close	pi_75b2525e2201	open	closed	6329776927fd57a7a8e1fc50f287c70b02558eb9	6329776927fd57a7a8e1fc50f287c70b02558eb9	85:8:14	pipeline	
+85:8:14	开	pi_5bb7f8695865		open		a37b57db550dfecc5edd11f3803e38a79675de56		pipeline	alt,cands,conf,ctx,form_src,grp,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,refc,review,why
+85:8:15	machine:fp+doc	pi_abe7e04c2527	open	open	937c3c50ea4cd1884e24c425c54e7236c897bb21	18c155c345758241af4e31305e6169cfc84a6eeb	85:8:15	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,refc,why
+85:8:16	machine:fp+doc	pi_f9bd761e71a5	open	open	5d85691eb350a1baeab38fc90b3ceb987005fc67	048aa1a6d48fa224adc97d20558e1376bd8f63a9	85:8:16	pipeline	alt,conf,ctx,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,refc,why
+85:8:17	machine:fp+doc	pi_2fbcd11cde87	open	open	13a8904a00ebf96c09a858e4b8a0f9d50ad0e57b	90992a26a2495ced49df9267b52de90ef4d402f2	85:8:17	pipeline	alt,ctx,lib_top,margin,pending_reason,pending_reason_detail,ref,refc,why
+85:8:18	machine:fp+doc	pi_f77c9463d31e	open	open	d0ae274c44a59b770954cfe98c73f299412bad75	99dea688d63fce32cadc039b0e01f1710641e2c4	85:8:18	pipeline	alt,conf,ctx,lib,lib_top,margin
+85:8:19	close	pi_b29ec44c1bfc	open	closed	492b7965c52ff547ae47795abb74be2439c3dcfd	492b7965c52ff547ae47795abb74be2439c3dcfd	85:8:19	pipeline	
+129:8:1	machine:doc	pi_1e095753886a	open	open	beb0a0aed2680c093d1d4105c9d6ef36037f4959	beb0a0aed2680c093d1d4105c9d6ef36037f4959	129:8:1	pipeline	alt,conf,ctx,dnote,lib,lib_top,margin,why

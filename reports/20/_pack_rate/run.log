@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/ai-team/domain/CV/质检/按包统计人审率/run.py", line 122, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/ai-team/domain/CV/质检/按包统计人审率/run.py", line 93, in main
+    summ = {"pick": a.pick, "total_cells": T, "pending": R, "rate": R / T * 100, "by_cat": dict(cat), "released_by": dict(rel), "held_by": dict(held), "volumes": rows}
+                                                                    ~~^~~
+ZeroDivisionError: division by zero
