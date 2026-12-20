@@ -1,5 +1,4 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-2:4:2	machine:doc	pi_8f53504ba695	open	open	3339f326b8ad4822bc8fbf74e446e972665ff723	3339f326b8ad4822bc8fbf74e446e972665ff723	2:4:2	pipeline	refh
-2:4:5	machine:doc	pi_7ed82fcf046d	open	open	98576428099826ea9ac2b10d25642c02a6a15365	98576428099826ea9ac2b10d25642c02a6a15365	2:4:5	pipeline	refh
-33:2:1	machine:fp+doc	pi_e943de6dcf58	open	open	0f0f958d208fe253661296a1a077abc85ccf6ee3	9811ec068897abc50c5e652a456a055a0c4b062f	33:2:1	pipeline	pending_reason_cause,pending_reason_cause_detail,pending_reason_kind
-33:2:2	开	pi_354126edd80b		open		d120ba42f491dce34e7cfbd1a86832bf5d30aa08		pipeline	conf,ctx,form_src,grp,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,review,why
+33:2:1	machine:doc	pi_e943de6dcf58	open	open	9811ec068897abc50c5e652a456a055a0c4b062f	9811ec068897abc50c5e652a456a055a0c4b062f	33:2:1	pipeline	alt,conf,ctx,lib,lib_top,margin,why
+33:2:2	machine:doc	pi_354126edd80b	open	open	d120ba42f491dce34e7cfbd1a86832bf5d30aa08	d120ba42f491dce34e7cfbd1a86832bf5d30aa08	33:2:2	pipeline	alt,conf,ctx,lib,lib_top,margin,ref,why
+75:1:15	close	pi_cf0f6b2a6e68	open	closed	893691865255d3071ea6baa05b5cffe477f2891e	893691865255d3071ea6baa05b5cffe477f2891e	75:1:15	pipeline	
