@@ -1,0 +1,1326 @@
+vol	cell	class	cq	type	reason
+36	2:1:1	P-SEG	0.991	merge	seg_defect
+36	2:1:2	P-SEG	0.972	merge	seg_defect
+36	2:1:3	P-SEG	0.976	merge	seg_defect
+36	2:1:4	P-SEG	0.915	merge	seg_defect
+36	2:1:5	P-MISS	0.976	merge	garble_gate
+36	2:1:6	P-SEG	0.943	merge	seg_defect
+36	2:2:2	P-SEG	0.983	foreign	seg_defect
+36	2:2:3	P-MISS	0.879	foreign	garble_gate
+36	2:2:4	P-SEG	0.999	foreign	seg_defect
+36	2:2:5	P-MISS	0.927	merge	garble_gate
+36	2:2:6	P-MISS	0.958	merge	garble_gate
+36	2:2:7	P-SEG	0.995	foreign	seg_defect
+36	2:2:8	P-SEG	0.982	merge	seg_defect
+36	2:4:2	R-MID	0.583	foreign	
+36	2:4:4	R-MID	0.694	foreign	
+36	2:4:9	R-HI	0.814	foreign	
+36	2:5:3	P-MISS	0.757	merge	ref_final_diff
+36	2:5:8	P-MISS	0.991	merge	ref_gap
+36	2:6:21b	R-MID	0.528	foreign	
+36	3:2:14b	R-HI95	0.981	merge	
+36	3:6:2	R-HI	0.871	merge	
+36	3:6:3	R-HI	0.842	merge	
+36	3:6:19a	P-MISS	0.885	merge	ref_gap
+36	4:4:21a	R-MID	0.670	merge	
+36	6:7:6b	R-HI	0.928	merge	
+36	7:1:13b	R-HI	0.904	merge	
+36	7:1:16b	R-HI95	0.951	merge	
+36	7:3:19	R-HI	0.927	merge	
+36	7:5:20	R-MID	0.708	merge	
+36	7:7:18b	R-MID	0.627	merge	
+36	8:6:21a	R-MID	0.724	merge	
+36	9:1:19b	R-MID	0.539	merge	
+36	9:5:5	R-HI	0.875	foreign	
+36	9:5:6	R-MID	0.748	foreign	
+36	9:6:21b	R-MID	0.512	foreign	
+36	9:7:2a	P-MISS	0.868	merge	ref_ocr_diff
+36	9:7:14b	R-MID	0.714	merge	
+36	10:8:10b	R-MID	0.508	merge	
+36	11:1:17b	R-MID	0.598	merge	
+36	11:4:3a	R-MID	0.602	merge	
+36	11:4:15b	R-MID	0.530	merge	
+36	11:7:18b	R-HI	0.945	merge	
+36	11:8:1b	R-HI	0.813	merge	
+36	12:7:21	R-MID	0.534	merge	
+36	13:8:17a	R-HI	0.810	merge	
+36	14:2:15	R-MID	0.709	merge	
+36	14:4:14	R-MID	0.600	merge	
+36	14:7:21a	R-MID	0.636	merge	
+36	18:4:13	R-MID	0.762	merge	
+36	19:1:3	R-MID	0.640	split	
+36	19:2:18	R-HI	0.879	foreign	
+36	19:2:19	R-MID	0.675	merge	
+36	19:5:17b	R-MID	0.613	foreign	
+36	20:1:1a	R-HI	0.882	merge	
+36	20:2:12a	R-MID	0.555	merge	
+36	20:3:12	R-HI	0.858	merge	
+36	20:3:15b	R-MID	0.725	merge	
+36	20:6:5a	R-MID	0.599	merge	
+36	20:7:1a	R-HI	0.843	merge	
+36	20:7:21b	R-MID	0.691	split	
+36	22:2:17	R-HI	0.904	merge	
+36	22:2:18	R-HI	0.926	split	
+36	22:3:21	R-HI	0.803	merge	
+36	22:5:12a	R-MID	0.610	merge	
+36	23:2:20	R-HI	0.918	merge	
+36	23:4:14	R-HI	0.921	merge	
+36	23:6:21	R-MID	0.735	merge	
+36	24:7:19	R-HI	0.896	split	
+36	24:8:7a	R-MID	0.557	foreign	
+36	25:1:5	R-MID	0.544	foreign	
+36	26:4:16	R-MID	0.505	merge	
+36	26:7:16	P-SEG	0.623	merge	seg_col_unaligned
+36	26:7:4b	R-MID	0.611	foreign	
+36	26:7:5b	P-SEG	0.994	merge	seg_col_unaligned
+36	26:7:6a	P-SEG	0.997	foreign	seg_col_unaligned
+36	26:7:7a	P-SEG	0.990	foreign	seg_col_unaligned
+36	26:7:8a	P-MISS	0.918	merge	symbol_cell
+36	26:7:11b	P-MISS	0.508	split	ref_ocr_diff
+36	27:4:20	R-HI95	0.975	merge	
+36	27:4:21	R-MID	0.681	foreign	
+36	28:2:21	R-MID	0.508	merge	
+36	28:4:8a	P-SEG	0.950	foreign	seg_defect
+36	28:5:18b	R-MID	0.517	foreign	
+36	29:4:7	R-MID	0.654	merge	
+36	29:7:13a	R-MID	0.748	merge	
+36	30:1:21	R-MID	0.538	foreign	
+36	30:3:13	R-HI	0.810	merge	
+36	30:4:5	R-MID	0.508	merge	
+36	31:5:17a	R-MID	0.674	merge	
+36	31:8:7b	R-HI	0.901	merge	
+36	33:2:6	R-MID	0.517	trunc	
+36	33:5:21a	R-MID	0.530	split	
+36	33:7:20a	P-MISS	0.979	merge	lib_unrecognized
+36	33:7:21a	R-MID	0.784	split	
+36	34:6:6b	R-MID	0.749	merge	
+36	34:6:9b	R-MID	0.772	merge	
+36	34:6:17b	R-MID	0.503	merge	
+36	35:1:18b	R-MID	0.739	merge	
+36	35:7:8b	R-MID	0.770	merge	
+36	36:7:19	R-MID	0.788	merge	
+36	36:7:20	R-MID	0.555	split	
+36	37:1:2	R-HI95	0.956	merge	
+36	37:1:17	R-HI	0.942	merge	
+36	39:7:4	R-HI	0.873	merge	
+36	39:8:18	R-HI95	0.972	foreign	
+36	39:8:19	R-MID	0.798	foreign	
+36	40:4:1b	R-HI	0.804	merge	
+36	41:7:12	R-HI	0.942	merge	
+36	42:2:19b	R-HI	0.806	foreign	
+36	42:6:16a	R-HI95	0.957	merge	
+36	45:3:21a	R-MID	0.617	merge	
+36	45:4:18a	R-HI	0.834	merge	
+36	45:7:14	R-MID	0.565	foreign	
+36	45:7:15	R-MID	0.759	merge	
+36	46:1:7b	R-MID	0.586	split	
+36	46:2:19	P-MISS	0.788	merge	lib_unrecognized
+36	46:3:5a	R-MID	0.787	merge	
+36	47:1:14b	R-MID	0.538	foreign	
+36	47:3:5	R-MID	0.765	merge	
+36	47:8:13a	R-HI	0.869	merge	
+36	48:4:3	R-MID	0.615	merge	
+36	49:4:15	R-MID	0.502	merge	
+36	52:1:13a	R-HI95	0.986	merge	
+36	53:7:11b	R-HI95	0.960	merge	
+36	53:8:3b	R-HI	0.896	merge	
+36	54:2:10a	R-MID	0.554	merge	
+36	55:2:17a	R-MID	0.748	merge	
+36	58:7:6b	R-MID	0.582	split	
+36	58:8:20	R-MID	0.748	merge	
+36	62:4:6	P-SEG	0.662	foreign	seg_defect
+36	62:4:9	R-MID	0.582	foreign	
+36	65:2:21	R-MID	0.551	merge	
+36	67:2:16b	R-HI	0.880	merge	
+36	67:5:21	R-HI95	0.967	merge	
+36	69:8:16	P-MISS	0.584	merge	lib_missing
+36	71:8:1	R-HI	0.890	split	
+36	73:3:9	R-MID	0.533	foreign	
+36	74:6:1	R-MID	0.535	split	
+36	88:8:14a	R-MID	0.643	merge	
+36	96:8:20a	P-MISS	0.864	merge	hard_pair
+36	97:4:9a	R-MID	0.711	merge	
+36	108:8:7a	R-HI	0.915	merge	
+36	111:3:5	R-MID	0.743	foreign	
+36	111:4:2	R-HI	0.843	merge	
+36	111:4:1a	R-MID	0.756	split	
+36	111:5:1a	P-MISS	0.671	merge	ref_final_diff
+36	111:5:1b	P-MISS	0.570	foreign	ref_final_diff
+36	111:5:2b	P-MISS	0.756	merge	garble_gate
+36	111:5:4a	P-MISS	0.634	foreign	garble_gate
+36	111:6:3	P-SEG	0.985	merge	seg_defect
+36	111:6:4	P-MISS	0.586	foreign	ref_gap
+36	111:6:1a	P-SEG	0.445	trunc	seg_defect
+36	111:6:2a	P-SEG	0.537	foreign	seg_defect
+37	2:1:2	P-MISS	0.674	foreign	occluded_with_ref
+37	2:1:3	P-SEG	0.570	foreign	seg_defect
+37	2:2:8	P-MISS	0.941	foreign	occluded_no_ref
+37	2:4:4	R-MID	0.606	foreign	
+37	2:4:6	R-MID	0.515	foreign	
+37	2:4:8	R-MID	0.519	foreign	
+37	2:4:9	R-MID	0.737	foreign	
+37	2:4:19	R-HI	0.822	merge	
+37	2:5:5	R-MID	0.579	foreign	
+37	2:5:6	R-MID	0.692	merge	
+37	2:5:9	R-MID	0.767	merge	
+37	2:5:10	R-MID	0.598	merge	
+37	2:6:9	R-MID	0.592	merge	
+37	2:7:13a	P-MISS	0.703	foreign	ref_gap
+37	2:7:20a	R-MID	0.634	split	
+37	2:8:10	R-MID	0.795	merge	
+37	5:1:21b	R-MID	0.652	foreign	
+37	5:8:17	R-MID	0.514	merge	
+37	6:3:21a	R-MID	0.673	merge	
+37	9:5:21	P-MISS	0.898	merge	near_form_guard
+37	12:3:15	R-MID	0.636	merge	
+37	21:5:18a	R-HI	0.835	merge	
+37	23:8:8b	R-HI	0.939	merge	
+37	23:8:10b	R-HI	0.808	foreign	
+37	25:2:2	R-MID	0.560	merge	
+37	25:5:4b	R-HI	0.856	merge	
+37	25:8:19b	R-MID	0.519	foreign	
+37	26:6:15	R-HI	0.899	merge	
+37	27:6:15b	R-MID	0.665	split	
+37	33:7:12a	R-MID	0.505	foreign	
+37	34:2:12a	R-HI95	0.960	merge	
+37	35:4:18a	R-HI	0.889	merge	
+37	37:6:21a	R-HI	0.891	merge	
+37	37:7:17	R-HI	0.818	foreign	
+37	37:7:18	R-HI	0.815	split	
+37	39:2:3	R-MID	0.768	merge	
+37	39:8:21a	R-MID	0.560	split	
+37	40:1:11a	R-HI	0.817	split	
+37	40:1:12a	R-HI	0.883	split	
+37	40:2:18a	R-HI	0.883	merge	
+37	42:5:12a	R-HI	0.818	merge	
+37	43:5:8a	R-MID	0.672	merge	
+37	46:4:6	R-MID	0.629	foreign	
+37	46:4:11	R-MID	0.670	foreign	
+37	46:7:15a	R-HI	0.824	merge	
+37	47:3:10	R-MID	0.758	foreign	
+37	47:5:3	R-MID	0.544	foreign	
+37	47:5:12	R-MID	0.626	foreign	
+37	48:6:13	R-MID	0.565	foreign	
+37	48:7:15	R-MID	0.652	foreign	
+37	49:7:13	R-MID	0.561	foreign	
+37	50:5:13	R-MID	0.783	merge	
+37	50:8:6	R-HI	0.888	merge	
+37	51:1:17b	R-MID	0.682	merge	
+37	51:1:18b	R-MID	0.696	merge	
+37	51:3:8a	R-MID	0.699	merge	
+37	51:5:1	R-HI	0.801	foreign	
+37	51:5:2	R-MID	0.680	split	
+37	51:7:10	R-HI95	0.975	merge	
+37	51:7:20a	P-MISS	0.903	merge	hard_pair
+37	53:7:12	R-MID	0.578	foreign	
+37	54:2:15	R-MID	0.589	merge	
+37	54:5:9a	R-MID	0.689	foreign	
+37	54:7:20	R-MID	0.629	merge	
+37	54:7:1a	R-MID	0.736	split	
+37	54:7:2a	R-MID	0.708	foreign	
+37	56:3:18	R-MID	0.620	merge	
+37	56:5:15	R-MID	0.540	foreign	
+37	57:2:18	R-MID	0.579	merge	
+37	59:6:1	R-MID	0.531	trunc	
+37	61:2:20b	R-HI	0.901	merge	
+37	61:2:21b	R-MID	0.626	split	
+37	61:8:19a	R-MID	0.619	merge	
+37	62:5:5a	R-MID	0.741	merge	
+37	62:6:17	R-HI	0.815	merge	
+37	62:8:3	R-HI	0.849	split	
+37	62:8:4a	R-MID	0.790	merge	
+37	62:8:4b	R-MID	0.639	merge	
+37	62:8:6a	R-HI	0.825	foreign	
+37	64:4:19a	R-HI95	0.962	merge	
+37	64:4:20a	P-SEG	0.950	foreign	seg_defect
+37	64:4:20b	R-HI	0.949	foreign	
+37	64:5:20a	R-HI	0.851	merge	
+37	64:6:11a	R-MID	0.798	merge	
+37	64:8:18b	R-MID	0.741	merge	
+37	65:6:20a	R-HI	0.924	foreign	
+37	66:1:6a	P-MISS	0.659	merge	ref_ocr_diff
+37	66:5:1a	R-MID	0.686	merge	
+37	66:5:20a	R-MID	0.554	split	
+37	66:6:20b	R-HI	0.910	merge	
+37	68:2:2b	R-MID	0.549	foreign	
+37	69:1:2a	R-MID	0.637	foreign	
+37	71:7:12	R-HI	0.909	foreign	
+37	71:8:1	P-MISS	0.681	trunc	near_form_guard
+37	72:5:2	R-HI95	0.981	merge	
+37	74:1:17	R-MID	0.576	merge	
+37	74:2:20	R-MID	0.618	foreign	
+37	76:2:1a	R-MID	0.536	foreign	
+37	76:5:18b	R-MID	0.657	foreign	
+37	76:7:21a	R-MID	0.599	foreign	
+37	78:2:15	R-MID	0.731	foreign	
+37	79:2:16	R-MID	0.604	merge	
+37	80:3:1b	R-HI95	0.974	merge	
+37	82:1:7a	R-HI	0.939	merge	
+37	82:3:17	R-HI	0.845	merge	
+37	82:3:18	R-MID	0.596	merge	
+37	82:4:20b	P-MISS	0.590	foreign	ref_ocr_diff
+37	82:5:16	R-MID	0.534	merge	
+37	82:5:20a	R-MID	0.522	foreign	
+37	82:6:12b	R-MID	0.595	foreign	
+37	84:6:2	R-MID	0.662	merge	
+37	86:1:12	R-MID	0.671	foreign	
+37	86:2:21	R-MID	0.690	foreign	
+37	86:6:18	R-HI	0.863	merge	
+37	88:3:7a	R-MID	0.520	split	
+37	90:3:2b	R-MID	0.751	foreign	
+37	91:2:17	R-MID	0.671	merge	
+37	92:6:2	P-MISS	0.968	split	ref_gap
+37	92:6:4	R-MID	0.771	merge	
+37	92:7:8	R-MID	0.775	merge	
+37	93:1:21b	R-MID	0.632	split	
+37	95:4:15a	R-MID	0.769	merge	
+37	95:6:13	R-HI	0.909	merge	
+37	96:1:13	R-HI	0.886	merge	
+37	96:5:15	R-MID	0.536	split	
+37	98:1:3	R-HI	0.849	merge	
+37	98:1:14a	P-SEG	0.835	foreign	seg_defect
+37	98:6:20a	R-MID	0.725	foreign	
+37	98:8:19	R-MID	0.682	foreign	
+37	98:8:20	R-MID	0.575	foreign	
+37	99:5:17	R-HI	0.878	merge	
+37	100:3:20b	R-MID	0.619	merge	
+37	100:5:7	R-MID	0.550	split	
+37	101:3:5	R-MID	0.608	merge	
+37	101:8:13	R-HI	0.908	foreign	
+37	101:8:14	R-HI95	0.996	merge	
+37	101:8:15	R-MID	0.693	foreign	
+37	102:2:4	R-MID	0.632	merge	
+37	102:5:20	R-MID	0.521	trunc	
+37	103:4:12a	R-HI	0.842	merge	
+37	105:5:10	R-MID	0.619	merge	
+37	105:6:18	R-MID	0.569	merge	
+37	106:2:14	R-MID	0.786	merge	
+37	106:2:21a	R-HI	0.930	merge	
+37	106:8:6	R-MID	0.713	merge	
+37	107:5:11	R-MID	0.604	foreign	
+37	115:1:14	R-MID	0.611	foreign	
+37	116:1:20	R-MID	0.796	merge	
+37	116:1:21	R-MID	0.686	split	
+37	116:3:14	R-HI	0.880	merge	
+38	2:1:1	P-SEG	0.995	merge	seg_defect
+38	2:1:2	P-SEG	0.976	merge	seg_defect
+38	2:1:3	P-SEG	0.989	merge	seg_defect
+38	2:1:4	P-SEG	0.926	merge	seg_defect
+38	2:1:5	P-SEG	0.964	merge	seg_defect
+38	2:1:6	P-SEG	0.986	merge	seg_defect
+38	2:2:1	P-SEG	0.972	merge	seg_defect
+38	2:2:2	P-SEG	0.997	foreign	seg_defect
+38	2:2:3	P-SEG	0.976	merge	seg_defect
+38	2:2:4	P-SEG	0.985	merge	seg_defect
+38	2:2:5	P-MISS	0.964	foreign	garble_gate
+38	2:2:6	P-MISS	0.930	merge	garble_gate
+38	2:2:7	P-MISS	0.728	merge	garble_gate
+38	2:4:1	P-SEG	0.612	foreign	seg_col_unaligned
+38	2:4:2	P-SEG	0.957	foreign	seg_defect
+38	2:4:3	P-SEG	0.961	foreign	seg_defect
+38	2:4:4	P-SEG	0.463	foreign	seg_col_unaligned
+38	2:4:8	P-SEG	0.995	merge	seg_defect
+38	2:4:9	P-SEG	0.930	foreign	seg_defect
+38	2:5:2	R-HI	0.862	foreign	
+38	2:5:3	P-SEG	0.996	merge	seg_defect
+38	2:5:6	P-SEG	0.800	foreign	seg_defect
+38	2:5:7	P-SEG	0.992	foreign	seg_defect
+38	2:5:8	P-SEG	0.941	merge	seg_defect
+38	2:6:1	R-MID	0.534	foreign	
+38	2:6:13a	R-MID	0.549	foreign	
+38	2:7:9	R-HI	0.889	merge	
+38	2:8:2b	R-MID	0.590	foreign	
+38	2:8:5a	P-SEG	0.538	foreign	seg_col_unaligned
+38	2:8:10a	P-SEG	0.614	foreign	seg_col_unaligned
+38	2:8:10b	P-MISS	0.876	merge	ref_ocr_diff
+38	2:8:12a	P-SEG	0.424	foreign	seg_col_unaligned
+38	3:8:18	R-MID	0.609	foreign	
+38	4:1:6b	R-MID	0.741	merge	
+38	4:2:4b	P-MISS	0.546	foreign	group_abstain
+38	4:8:21a	R-HI	0.877	merge	
+38	5:2:20a	R-HI	0.891	merge	
+38	5:3:7a	P-MISS	0.520	merge	ref_ocr_diff
+38	5:6:8b	R-MID	0.659	merge	
+38	5:6:19a	R-MID	0.781	merge	
+38	5:7:1	R-MID	0.579	foreign	
+38	6:5:13b	R-MID	0.521	merge	
+38	6:6:3	R-MID	0.591	foreign	
+38	7:2:13b	R-MID	0.717	merge	
+38	7:3:5	R-HI	0.816	merge	
+38	8:5:14a	R-MID	0.650	merge	
+38	10:4:18	R-MID	0.562	merge	
+38	11:8:16	R-HI	0.906	merge	
+38	20:1:1	P-MISS	0.820	split	group_demoted
+38	20:5:2b	R-MID	0.598	merge	
+38	20:5:17a	R-MID	0.729	foreign	
+38	21:1:16	R-MID	0.584	merge	
+38	21:3:17	P-MISS	0.700	merge	variant_pair
+38	21:4:7	R-HI	0.904	merge	
+38	21:6:15a	R-MID	0.602	merge	
+38	24:7:3	R-MID	0.529	trunc	
+38	26:4:9	R-MID	0.675	foreign	
+38	26:5:11	R-MID	0.641	foreign	
+38	26:5:12	R-MID	0.676	foreign	
+38	30:3:2a	R-MID	0.615	merge	
+38	30:5:5	R-MID	0.551	merge	
+38	30:5:6	R-HI	0.909	split	
+38	31:2:16	R-MID	0.595	foreign	
+38	31:7:6b	R-HI	0.827	merge	
+38	32:6:2b	R-MID	0.794	merge	
+38	33:2:19a	R-MID	0.530	merge	
+38	33:6:11	R-MID	0.745	merge	
+38	35:8:3	R-HI	0.879	foreign	
+38	40:2:15	R-MID	0.751	merge	
+38	40:5:1	R-HI	0.903	foreign	
+38	41:6:9	R-MID	0.797	merge	
+38	42:3:21a	R-MID	0.710	foreign	
+38	44:4:14b	R-MID	0.707	foreign	
+38	46:7:5b	R-MID	0.749	merge	
+38	48:2:9b	R-MID	0.533	merge	
+38	50:7:15b	R-MID	0.701	merge	
+38	57:8:9	R-HI	0.930	merge	
+38	60:1:5	R-MID	0.767	merge	
+38	61:5:12	R-MID	0.511	trunc	
+38	61:5:13	R-MID	0.753	merge	
+38	61:8:21	R-MID	0.609	merge	
+38	63:8:6	R-MID	0.585	merge	
+38	64:3:6	P-SEG	0.606	foreign	seg_defect
+38	64:3:11	P-MISS	1.000	merge	ref_gap
+38	65:3:16a	R-HI	0.884	merge	
+38	66:8:17a	R-MID	0.794	split	
+38	67:2:3	R-MID	0.504	merge	
+38	68:8:7b	R-MID	0.778	merge	
+38	69:2:17b	R-HI	0.874	split	
+38	70:1:14b	R-MID	0.790	foreign	
+38	73:3:12	R-MID	0.512	split	
+38	78:7:21	R-MID	0.688	merge	
+38	79:2:10b	R-MID	0.528	foreign	
+38	81:5:20	R-HI	0.825	merge	
+38	81:8:11	P-MISS	0.977	split	lib_unrecognized
+38	82:3:15b	R-HI	0.879	merge	
+38	82:3:20b	R-MID	0.774	merge	
+38	88:4:13a	R-MID	0.605	merge	
+38	89:3:2b	R-MID	0.741	merge	
+38	91:2:5	R-MID	0.518	foreign	
+38	92:4:4	R-MID	0.686	trunc	
+38	92:4:5	R-HI	0.804	merge	
+38	93:7:5b	R-HI95	0.955	foreign	
+38	94:3:2	R-MID	0.709	foreign	
+38	95:1:6	R-MID	0.514	foreign	
+38	95:3:2	R-MID	0.578	split	
+38	99:7:2	R-MID	0.717	foreign	
+38	100:8:14b	R-MID	0.633	split	
+38	101:6:4a	R-MID	0.519	merge	
+38	104:1:4	R-MID	0.582	merge	
+38	108:3:21b	R-HI	0.829	merge	
+38	109:5:13a	R-MID	0.652	split	
+38	110:5:1a	R-MID	0.606	foreign	
+38	118:1:12	R-MID	0.525	foreign	
+38	119:4:16b	R-HI	0.867	merge	
+38	121:3:2	R-MID	0.757	foreign	
+38	121:4:4	R-MID	0.632	foreign	
+38	121:5:4	R-MID	0.711	merge	
+38	121:5:5	R-HI95	0.977	merge	
+38	122:3:11	R-MID	0.762	merge	
+38	122:4:15	R-MID	0.534	merge	
+38	122:6:3	R-HI	0.933	merge	
+38	123:5:20	R-HI95	0.970	merge	
+38	123:5:21	P-MISS	0.974	split	group_demoted
+39	2:1:1	P-SEG	0.979	merge	seg_defect
+39	2:1:2	P-SEG	0.941	merge	seg_defect
+39	2:1:3	P-SEG	0.992	merge	seg_defect
+39	2:1:4	P-MISS	0.747	foreign	lib_unrecognized
+39	2:1:5	P-MISS	0.979	merge	garble_gate
+39	2:1:6	P-MISS	0.930	merge	lib_unrecognized
+39	2:2:3	R-MID	0.567	foreign	
+39	2:4:2	R-MID	0.764	foreign	
+39	2:4:7	R-MID	0.680	split	
+39	2:4:15	P-MISS	0.981	split	lib_unrecognized
+39	2:5:12	R-HI	0.803	foreign	
+39	2:8:6	R-MID	0.625	foreign	
+39	2:8:9	R-HI	0.820	foreign	
+39	3:3:21	R-MID	0.515	trunc	
+39	3:5:17b	P-SEG	0.405	merge	seg_col_unaligned
+39	3:7:13a	R-MID	0.564	foreign	
+39	3:8:5b	R-MID	0.531	split	
+39	8:6:15	R-MID	0.779	merge	
+39	8:6:19	R-MID	0.754	split	
+39	8:8:21	R-MID	0.717	merge	
+39	9:1:11	R-HI	0.832	split	
+39	9:6:21	P-MISS	0.791	trunc	lib_unrecognized
+39	9:7:19	R-MID	0.738	merge	
+39	10:2:13	R-MID	0.546	foreign	
+39	10:7:16	R-MID	0.545	merge	
+39	11:1:15	R-MID	0.501	split	
+39	11:5:5	P-SEG	0.780	merge	seg_defect
+39	12:7:16	R-MID	0.774	merge	
+39	13:5:8	R-MID	0.574	foreign	
+39	13:8:15	R-MID	0.795	foreign	
+39	14:3:13b	R-MID	0.534	merge	
+39	15:2:2	R-MID	0.522	foreign	
+39	15:6:9	R-HI	0.902	split	
+39	16:8:5	R-MID	0.538	merge	
+39	17:8:13b	R-HI	0.867	merge	
+39	17:8:14b	R-MID	0.732	merge	
+39	18:5:15	R-MID	0.787	merge	
+39	18:5:16	R-MID	0.541	foreign	
+39	18:7:11b	R-MID	0.592	merge	
+39	18:8:6	R-MID	0.736	split	
+39	18:8:7a	R-MID	0.549	foreign	
+39	19:1:13b	P-SEG	0.823	foreign	seg_defect
+39	19:1:17a	R-MID	0.600	merge	
+39	19:2:17b	R-MID	0.720	merge	
+39	19:4:6	R-MID	0.650	split	
+39	19:4:7a	P-MISS	0.799	foreign	ref_gap
+39	20:2:20	R-MID	0.570	foreign	
+39	21:3:2a	P-MISS	0.553	merge	garble_gate
+39	21:6:9a	R-MID	0.580	split	
+39	22:2:20	R-MID	0.646	split	
+39	22:6:8	R-MID	0.652	merge	
+39	23:6:5b	R-HI	0.802	split	
+39	23:7:10a	R-MID	0.607	foreign	
+39	25:4:15	R-MID	0.715	merge	
+39	28:6:21a	R-MID	0.687	merge	
+39	29:2:7	R-MID	0.559	merge	
+39	29:3:11	R-HI95	0.962	merge	
+39	29:5:9a	R-MID	0.537	split	
+39	29:6:21	R-MID	0.703	merge	
+39	31:8:8	R-HI	0.805	merge	
+39	32:2:20	P-MISS	0.989	merge	ref_gap
+39	33:7:11	R-MID	0.668	merge	
+39	33:8:17	R-MID	0.735	merge	
+39	34:7:19a	P-SEG	0.878	foreign	seg_defect
+39	36:1:13b	R-MID	0.553	merge	
+39	39:3:7	R-MID	0.589	merge	
+39	39:7:14	R-MID	0.583	merge	
+39	40:1:4	R-MID	0.565	merge	
+39	42:4:4	R-MID	0.536	foreign	
+39	42:4:15	R-MID	0.555	foreign	
+39	49:2:21b	R-HI95	0.956	merge	
+39	49:6:7b	R-MID	0.728	split	
+39	51:4:1b	R-MID	0.549	split	
+39	54:3:20a	R-MID	0.620	merge	
+39	54:3:21a	R-MID	0.539	merge	
+39	54:5:14	P-MISS	0.945	merge	lib_unrecognized
+39	55:1:20a	P-MISS	0.753	foreign	hard_pair
+39	55:2:1a	R-MID	0.599	merge	
+39	55:5:14b	R-HI	0.890	merge	
+39	60:6:10	R-MID	0.657	split	
+39	60:8:13b	R-MID	0.643	foreign	
+39	63:8:2	R-HI	0.824	merge	
+39	65:8:20	R-MID	0.729	merge	
+39	67:3:16	R-MID	0.594	merge	
+39	67:8:4	R-MID	0.695	foreign	
+39	69:3:2	R-MID	0.766	merge	
+39	69:4:4	P-MISS	0.962	merge	ref_ocr_diff
+39	69:4:21	P-MISS	0.784	split	symbol_cell
+39	71:6:5	R-HI	0.811	merge	
+39	72:1:10	R-MID	0.580	split	
+39	74:5:13b	R-MID	0.659	merge	
+39	75:3:7	R-HI	0.926	split	
+39	78:7:10	R-MID	0.678	foreign	
+39	81:3:4b	R-MID	0.704	foreign	
+39	83:3:11	R-MID	0.797	merge	
+39	85:1:12	R-HI	0.817	foreign	
+39	86:4:5	R-HI	0.869	merge	
+39	87:1:1b	R-MID	0.623	merge	
+39	87:6:17	R-MID	0.601	merge	
+39	89:8:7	R-MID	0.587	foreign	
+39	94:3:12	R-MID	0.781	foreign	
+39	96:5:16	R-MID	0.571	foreign	
+39	96:6:4	R-MID	0.774	split	
+39	97:4:19	R-MID	0.705	merge	
+39	97:4:20	R-MID	0.587	merge	
+39	97:6:17b	R-HI	0.891	merge	
+39	97:7:19	R-MID	0.790	merge	
+39	97:8:7a	R-MID	0.562	merge	
+39	97:8:14a	P-MISS	0.755	merge	near_form_guard
+39	97:8:21b	R-MID	0.511	merge	
+39	99:3:13	R-HI95	0.961	merge	
+39	99:3:17	R-HI	0.904	merge	
+39	99:4:15a	P-SEG	0.983	foreign	seg_defect
+39	99:6:4	R-MID	0.595	merge	
+39	102:3:20b	R-MID	0.572	foreign	
+39	102:4:4	R-HI	0.919	merge	
+39	103:7:18	R-HI	0.860	merge	
+39	106:1:20	R-MID	0.568	merge	
+39	106:4:12	R-MID	0.694	merge	
+39	106:8:16	R-MID	0.671	split	
+39	111:2:16a	R-HI	0.842	merge	
+39	112:2:14	R-HI	0.857	merge	
+39	112:4:8	R-HI	0.937	foreign	
+39	112:5:11b	R-MID	0.510	foreign	
+39	113:3:21a	R-MID	0.767	merge	
+39	113:8:12	R-MID	0.798	merge	
+39	116:5:11	R-MID	0.703	foreign	
+39	116:5:12	R-HI	0.948	merge	
+39	117:2:20a	R-HI	0.809	merge	
+39	117:3:5a	R-HI	0.835	merge	
+39	117:4:9a	R-MID	0.768	merge	
+39	117:4:21a	R-MID	0.522	merge	
+39	117:4:21b	R-MID	0.725	merge	
+39	117:6:4a	P-SEG	0.485	foreign	seg_defect
+39	118:2:18	R-MID	0.766	merge	
+39	118:5:4	R-MID	0.709	merge	
+39	118:5:6	R-MID	0.751	merge	
+39	118:5:18	R-HI	0.908	merge	
+39	118:6:17	R-MID	0.752	merge	
+39	118:6:19	R-HI	0.809	merge	
+39	118:6:21	P-MISS	0.517	merge	ref_ocr_diff
+39	118:7:3	P-MISS	0.591	merge	variant_pair
+39	120:6:20	R-MID	0.623	merge	
+39	120:8:12a	R-HI	0.911	merge	
+39	121:2:16	P-MISS	0.722	foreign	ref_gap
+39	121:4:18	R-MID	0.726	merge	
+39	121:6:15	R-MID	0.651	split	
+39	121:6:16	R-MID	0.663	merge	
+39	121:6:20	R-MID	0.674	merge	
+39	121:8:21	R-MID	0.576	merge	
+39	122:6:2	R-HI	0.900	split	
+39	122:6:3	R-HI	0.914	merge	
+39	123:6:3	R-HI	0.939	merge	
+40	2:1:1	P-SEG	0.989	merge	seg_defect
+40	2:1:2	P-SEG	0.911	merge	seg_defect
+40	2:1:3	P-SEG	0.989	merge	seg_defect
+40	2:1:4	P-SEG	0.988	merge	seg_defect
+40	2:1:5	P-MISS	0.758	foreign	ref_final_diff
+40	2:1:6	P-SEG	0.928	merge	seg_defect
+40	2:2:2	P-SEG	0.981	foreign	seg_defect
+40	2:2:3	P-SEG	0.877	foreign	seg_defect
+40	2:2:4	P-SEG	0.997	merge	seg_defect
+40	2:2:5	P-SEG	0.997	merge	seg_defect
+40	2:2:6	P-SEG	0.955	merge	seg_defect
+40	2:2:7	P-MISS	0.952	merge	garble_gate
+40	2:2:8	P-SEG	0.817	merge	seg_defect
+40	2:3:5	R-HI	0.943	merge	
+40	2:3:8	P-MISS	1.000	merge	ref_gap
+40	2:4:4	R-MID	0.758	foreign	
+40	2:4:7	R-MID	0.534	foreign	
+40	2:4:9	R-MID	0.743	foreign	
+40	2:4:10	R-MID	0.514	foreign	
+40	2:4:11	R-MID	0.641	foreign	
+40	2:4:13	R-MID	0.529	foreign	
+40	2:5:3	P-SEG	0.995	merge	seg_defect
+40	2:5:4	P-SEG	0.998	merge	seg_defect
+40	2:5:5	P-SEG	0.963	merge	seg_defect
+40	2:5:6	P-MISS	0.975	merge	garble_gate
+40	2:5:7	P-SEG	0.957	merge	seg_defect
+40	2:5:8	P-MISS	0.616	merge	lib_unrecognized
+40	2:8:18	R-MID	0.659	foreign	
+40	4:3:1	R-HI	0.809	trunc	
+40	4:6:18b	P-SEG	0.544	foreign	seg_defect
+40	5:6:12a	R-MID	0.501	merge	
+40	5:7:15a	R-HI	0.826	merge	
+40	5:7:17b	R-HI	0.895	merge	
+40	5:7:20a	R-MID	0.640	split	
+40	7:3:15b	R-MID	0.581	foreign	
+40	7:8:16b	R-MID	0.542	split	
+40	10:7:20a	P-MISS	0.866	foreign	hard_pair
+40	11:1:20a	R-HI	0.928	merge	
+40	13:3:2b	R-MID	0.521	merge	
+40	13:3:20b	R-HI95	0.980	merge	
+40	13:4:20a	R-MID	0.622	merge	
+40	13:5:5b	R-HI	0.883	merge	
+40	15:5:20	R-MID	0.681	split	
+40	17:7:10a	R-MID	0.752	foreign	
+40	18:3:1b	R-MID	0.714	foreign	
+40	19:3:2b	R-MID	0.565	foreign	
+40	20:2:11b	R-MID	0.583	foreign	
+40	20:6:4b	R-MID	0.723	merge	
+40	24:7:11	R-MID	0.628	foreign	
+40	26:3:4b	R-MID	0.604	merge	
+40	26:4:17b	R-HI	0.915	merge	
+40	26:5:20a	R-MID	0.693	split	
+40	27:6:14	P-SEG	0.965	merge	seg_defect
+40	27:6:15	R-MID	0.677	split	
+40	31:6:19b	R-MID	0.693	merge	
+40	32:6:4	R-MID	0.629	merge	
+40	33:2:11	P-MISS	0.776	foreign	ref_ocr_diff
+40	33:2:17b	R-MID	0.755	merge	
+40	35:5:21a	R-MID	0.793	merge	
+40	36:3:14	R-MID	0.546	foreign	
+40	36:5:21a	R-MID	0.755	merge	
+40	37:1:5a	R-HI	0.861	merge	
+40	37:7:15b	R-HI95	0.966	merge	
+40	39:7:1	P-MISS	0.685	trunc	lib_unrecognized
+40	40:1:1	R-MID	0.688	trunc	
+40	41:2:13a	R-HI	0.804	merge	
+40	42:6:18	R-MID	0.769	merge	
+40	44:4:19	R-MID	0.592	merge	
+40	46:7:7	R-MID	0.544	foreign	
+40	47:1:11a	R-HI95	0.976	merge	
+40	51:6:8	R-HI	0.905	merge	
+40	51:6:9	R-MID	0.749	split	
+40	52:8:16b	R-MID	0.696	merge	
+40	53:7:20b	R-HI	0.896	merge	
+40	54:2:20b	R-MID	0.706	merge	
+40	54:7:20b	R-HI	0.825	merge	
+40	55:1:15a	P-MISS	0.504	foreign	ref_final_diff
+40	55:8:4	R-MID	0.756	merge	
+40	56:2:12	R-MID	0.623	merge	
+40	57:3:13a	R-MID	0.507	foreign	
+40	61:1:20	R-MID	0.606	merge	
+40	61:3:21a	R-MID	0.703	merge	
+40	63:2:3	P-MISS	0.808	merge	ref_gap
+40	64:1:7	R-MID	0.634	merge	
+40	64:1:20	R-MID	0.754	merge	
+40	64:2:5	R-MID	0.748	merge	
+40	66:2:4	R-MID	0.613	merge	
+40	66:4:6	R-MID	0.738	foreign	
+40	66:4:7	R-MID	0.558	foreign	
+40	66:4:8	R-MID	0.753	foreign	
+40	66:4:11	R-HI	0.842	foreign	
+40	66:4:13	R-MID	0.626	merge	
+40	66:4:16	R-MID	0.655	foreign	
+40	66:4:17	R-MID	0.509	foreign	
+40	66:4:18	R-MID	0.586	merge	
+40	66:7:19	R-MID	0.672	foreign	
+40	66:7:1b	R-HI	0.875	merge	
+40	66:8:1	R-MID	0.510	foreign	
+40	67:1:1a	R-MID	0.778	merge	
+40	67:2:11	R-MID	0.765	foreign	
+40	67:3:10	P-MISS	0.998	merge	ref_gap
+40	67:4:8	R-MID	0.671	foreign	
+40	68:1:5	R-MID	0.575	foreign	
+40	68:3:7	R-MID	0.681	merge	
+40	68:7:3	R-MID	0.524	foreign	
+40	68:8:18	R-MID	0.711	merge	
+40	69:2:16	R-MID	0.727	merge	
+40	69:2:20	R-MID	0.712	merge	
+40	69:3:5	R-MID	0.564	merge	
+40	69:3:15	R-HI	0.800	split	
+40	69:3:16a	R-HI	0.898	merge	
+40	69:5:3b	R-HI	0.824	merge	
+40	69:6:10	R-HI	0.805	merge	
+40	69:8:16a	R-MID	0.503	split	
+40	70:3:13a	R-HI	0.852	merge	
+40	70:4:5a	P-MISS	0.514	foreign	ref_gap
+40	70:6:18	R-HI95	0.972	merge	
+40	70:6:1a	R-MID	0.769	merge	
+40	70:6:5a	R-HI	0.809	merge	
+40	70:7:2a	R-MID	0.655	merge	
+40	70:8:17	R-MID	0.670	foreign	
+40	71:3:3	R-HI	0.907	merge	
+40	71:3:18	R-MID	0.541	foreign	
+40	71:4:1	R-MID	0.522	merge	
+40	71:7:3	R-MID	0.511	foreign	
+40	71:7:17	R-HI	0.923	merge	
+40	71:8:3	R-MID	0.521	foreign	
+40	72:1:17	R-MID	0.514	foreign	
+40	72:2:9	R-MID	0.508	trunc	
+40	73:1:6	R-MID	0.620	merge	
+40	73:1:7	R-MID	0.722	merge	
+40	73:2:10	R-MID	0.522	foreign	
+40	73:3:2	R-MID	0.751	merge	
+40	73:6:19	R-MID	0.738	merge	
+40	73:6:10a	R-HI	0.918	merge	
+40	73:8:13	R-MID	0.749	merge	
+40	74:1:17	R-MID	0.627	merge	
+40	74:3:6a	R-MID	0.742	merge	
+40	74:3:19b	R-MID	0.784	merge	
+40	74:4:8	R-MID	0.517	merge	
+40	74:4:19	R-MID	0.507	foreign	
+40	74:5:8b	R-MID	0.746	merge	
+40	74:5:9a	P-MISS	0.908	merge	ref_ocr_diff
+40	75:5:20	R-HI95	0.951	merge	
+40	75:7:4	R-HI	0.830	merge	
+40	77:6:11a	R-MID	0.612	foreign	
+40	78:2:8	R-HI	0.847	merge	
+40	78:7:5	R-MID	0.690	merge	
+40	79:1:3	R-MID	0.522	merge	
+40	79:2:8	R-MID	0.680	merge	
+40	79:7:10	R-MID	0.657	merge	
+40	79:7:13	R-MID	0.721	foreign	
+40	80:8:18	R-MID	0.524	merge	
+40	81:3:13b	R-MID	0.762	merge	
+40	81:4:8a	R-MID	0.593	merge	
+40	81:8:3	P-SEG	0.907	split	seg_defect
+40	81:8:4	P-SEG	0.987	foreign	seg_defect
+40	81:8:5a	P-SEG	0.998	merge	seg_defect
+40	81:8:5b	P-SEG	0.991	merge	seg_defect
+40	82:1:2	R-MID	0.656	foreign	
+40	82:1:3	R-MID	0.515	foreign	
+40	83:6:19	R-MID	0.563	foreign	
+40	84:1:5	R-HI95	0.986	merge	
+40	84:2:12a	R-HI	0.917	merge	
+40	84:2:15b	R-MID	0.718	foreign	
+40	84:3:4	R-MID	0.590	foreign	
+40	84:3:18a	R-MID	0.712	foreign	
+40	84:6:18b	R-MID	0.748	foreign	
+40	84:7:10	R-MID	0.581	foreign	
+40	85:1:1	R-MID	0.553	merge	
+40	85:3:4	R-MID	0.537	foreign	
+40	86:2:18	R-MID	0.605	foreign	
+40	86:3:7	R-MID	0.565	merge	
+40	86:6:10a	R-MID	0.705	merge	
+40	86:7:13	R-MID	0.516	foreign	
+40	86:7:14	R-MID	0.517	foreign	
+40	87:2:17b	R-HI	0.836	merge	
+40	87:4:8	R-MID	0.527	foreign	
+40	87:5:4a	R-MID	0.668	merge	
+40	87:7:2b	R-HI	0.879	split	
+40	88:1:4	R-MID	0.769	merge	
+40	88:2:20	R-MID	0.540	trunc	
+40	88:2:21	R-MID	0.606	foreign	
+40	89:2:3	R-MID	0.526	merge	
+40	89:8:1	R-MID	0.511	merge	
+40	90:2:21	R-HI	0.880	merge	
+40	90:2:7a	R-MID	0.732	merge	
+40	90:4:18	R-MID	0.542	foreign	
+40	91:7:17b	R-HI	0.912	merge	
+40	92:4:10	R-HI95	0.994	foreign	
+40	94:1:19	R-MID	0.679	merge	
+40	94:5:16	R-MID	0.602	merge	
+40	96:2:16	R-MID	0.773	split	
+40	96:8:21a	R-MID	0.784	merge	
+40	97:5:10	R-HI	0.875	merge	
+40	98:2:21	R-HI	0.863	merge	
+40	98:3:20b	P-MISS	0.883	merge	ref_ocr_diff
+40	98:5:8	R-HI	0.933	split	
+40	98:5:15	R-HI	0.902	merge	
+40	98:7:19	R-MID	0.592	foreign	
+40	99:2:20b	R-HI95	0.975	merge	
+40	99:3:14	R-HI	0.804	merge	
+40	99:7:20	R-HI95	0.963	merge	
+40	100:6:15	P-SEG	0.838	foreign	seg_defect
+40	100:7:11	R-HI	0.840	merge	
+40	100:8:10	R-HI	0.942	merge	
+40	101:1:6	R-MID	0.676	merge	
+40	101:1:13	P-SEG	0.988	merge	seg_defect
+40	101:7:5b	R-MID	0.607	split	
+40	104:2:12	P-MISS	0.954	merge	ref_gap
+40	104:2:14a	R-HI95	0.972	merge	
+40	104:3:5	R-MID	0.619	merge	
+40	105:2:6	R-HI	0.845	merge	
+40	105:3:21	R-HI95	0.975	merge	
+40	105:4:16	R-MID	0.582	foreign	
+40	105:6:10	R-HI95	0.955	merge	
+40	106:6:18	R-HI	0.804	merge	
+40	108:4:6	R-MID	0.665	foreign	
+40	108:7:3a	R-MID	0.618	merge	
+40	110:8:20b	R-MID	0.583	merge	
+40	111:1:20	R-MID	0.583	merge	
+40	111:3:9	R-MID	0.740	merge	
+40	111:4:5	R-MID	0.750	merge	
+40	111:4:11	R-HI95	0.953	merge	
+40	111:6:21	R-MID	0.512	trunc	
+40	111:8:7b	R-MID	0.556	foreign	
+40	113:4:19a	R-HI	0.849	merge	
+40	114:4:21	R-MID	0.716	foreign	
+40	114:7:4a	R-MID	0.514	split	
+40	114:7:19b	R-MID	0.646	split	
+40	117:6:9	R-MID	0.503	merge	
+40	117:8:19	R-MID	0.748	merge	
+40	117:8:21	R-MID	0.542	merge	
+40	119:2:19	R-MID	0.668	merge	
+40	119:7:10	R-MID	0.571	merge	
+40	121:6:19b	R-MID	0.579	merge	
+40	121:7:7b	R-MID	0.543	trunc	
+40	121:8:1	P-SEG	0.904	split	seg_defect
+40	122:2:6b	R-MID	0.683	merge	
+40	122:2:20a	R-HI95	0.972	merge	
+40	122:5:15a	R-HI	0.841	merge	
+40	123:2:18a	R-MID	0.739	merge	
+40	123:2:20b	R-HI	0.875	merge	
+40	123:4:19	R-HI	0.816	merge	
+40	124:8:13	R-HI95	0.967	merge	
+40	124:8:14	R-HI	0.903	split	
+40	125:1:11	R-HI	0.892	merge	
+40	125:1:12	R-MID	0.743	split	
+40	125:5:12	R-HI	0.897	merge	
+40	125:5:21	R-HI	0.863	merge	
+40	125:6:4	R-MID	0.630	merge	
+40	125:6:8b	R-MID	0.768	merge	
+40	125:8:21	R-MID	0.581	merge	
+40	125:8:2a	R-HI	0.901	merge	
+40	127:3:20a	R-HI	0.927	merge	
+40	127:6:20a	R-MID	0.732	merge	
+40	127:8:16	R-HI95	0.977	merge	
+40	128:1:1	P-MISS	0.829	split	group_demoted
+40	131:8:14a	R-MID	0.626	merge	
+40	133:1:16a	R-MID	0.759	merge	
+40	136:3:12b	R-MID	0.575	split	
+40	137:5:12a	R-MID	0.789	merge	
+40	138:6:20a	R-MID	0.662	split	
+40	138:7:15a	R-MID	0.675	foreign	
+40	139:7:8b	R-HI	0.883	foreign	
+40	141:4:1b	R-HI95	0.969	split	
+40	142:6:8b	R-HI	0.851	merge	
+40	143:3:1	R-MID	0.739	trunc	
+40	143:7:21	R-MID	0.628	trunc	
+40	149:8:17	P-SEG	0.937	split	seg_defect
+40	151:8:7a	R-MID	0.744	merge	
+40	154:3:3b	R-MID	0.549	merge	
+40	158:4:3a	R-MID	0.665	merge	
+40	159:4:6	R-MID	0.511	foreign	
+40	159:6:4b	R-MID	0.508	foreign	
+40	159:8:8b	R-MID	0.784	merge	
+40	160:6:16a	R-MID	0.624	merge	
+40	161:6:16a	R-MID	0.523	merge	
+40	162:1:17b	R-MID	0.596	merge	
+40	162:2:15a	P-MISS	0.941	merge	ref_ocr_diff
+40	162:4:15	R-MID	0.584	merge	
+40	162:4:11b	R-MID	0.757	merge	
+40	162:6:14a	R-HI	0.930	merge	
+40	162:7:4b	R-MID	0.512	foreign	
+40	162:7:8b	R-MID	0.547	merge	
+40	162:8:1	R-HI	0.920	split	
+40	162:8:11	R-HI	0.916	merge	
+40	162:8:21	R-HI	0.830	merge	
+40	163:1:16a	R-HI	0.833	foreign	
+40	163:5:15b	R-MID	0.707	merge	
+40	163:6:19b	R-MID	0.730	merge	
+40	164:3:21a	R-MID	0.705	merge	
+40	168:4:15a	R-MID	0.567	merge	
+40	169:3:12b	R-HI	0.915	merge	
+40	169:5:13b	R-MID	0.577	foreign	
+40	170:6:21a	P-MISS	0.871	merge	ref_ocr_diff
+40	171:7:21	R-MID	0.716	merge	
+40	173:3:16b	R-HI	0.820	split	
+40	176:3:13	R-MID	0.565	foreign	
+40	179:8:20b	R-MID	0.722	trunc	
+40	180:1:20	R-MID	0.515	foreign	
+40	181:1:17a	R-MID	0.511	split	
+40	181:2:2	R-MID	0.513	foreign	
+40	182:2:1	R-HI	0.849	split	
+40	182:4:16a	R-MID	0.725	merge	
+40	182:4:20a	R-HI	0.907	merge	
+40	182:7:18a	R-MID	0.633	merge	
+40	183:3:19a	R-HI	0.810	merge	
+40	184:7:20	R-MID	0.594	merge	
+40	185:3:4	R-HI	0.840	merge	
+40	186:1:1a	R-MID	0.523	merge	
+40	186:1:5a	R-MID	0.616	foreign	
+40	186:4:12	R-MID	0.533	foreign	
+40	186:8:10a	R-MID	0.586	merge	
+40	186:8:20a	R-MID	0.680	split	
+40	187:1:19	R-MID	0.653	merge	
+40	189:1:9	R-MID	0.635	merge	
+40	190:8:14	R-HI	0.916	merge	
+40	191:2:12	R-HI	0.881	merge	
+40	191:2:18	R-MID	0.584	merge	
+40	191:6:16	P-MISS	0.868	merge	ref_gap
+40	191:7:15	R-MID	0.518	merge	
+40	191:7:20	R-HI	0.944	merge	
+40	191:8:8	R-MID	0.629	merge	
+40	192:1:12	P-MISS	0.627	foreign	ref_gap
+40	192:6:10	R-MID	0.658	merge	
+41	2:1:1	P-SEG	0.999	merge	seg_defect
+41	2:1:2	P-SEG	0.977	merge	seg_defect
+41	2:1:3	P-SEG	0.994	merge	seg_defect
+41	2:1:4	P-SEG	0.938	foreign	seg_defect
+41	2:1:5	P-SEG	0.978	merge	seg_defect
+41	2:1:6	P-SEG	0.869	merge	seg_col_unaligned
+41	2:2:4	P-SEG	0.998	merge	seg_defect
+41	2:2:6	R-MID	0.563	foreign	
+41	2:2:7	R-MID	0.510	foreign	
+41	2:2:8	P-SEG	0.993	merge	seg_defect
+41	2:4:17	R-MID	0.639	trunc	
+41	2:4:18	R-MID	0.684	split	
+41	2:5:2	P-SEG	0.894	trunc	seg_defect
+41	2:5:12	P-MISS	0.996	merge	ref_gap
+41	2:5:13	P-SEG	0.945	merge	seg_defect
+41	2:6:1	R-MID	0.542	merge	
+41	2:6:2	R-MID	0.687	merge	
+41	2:6:10	R-MID	0.636	merge	
+41	2:6:14b	R-HI	0.824	merge	
+41	2:7:16	R-HI	0.800	merge	
+41	2:7:2a	R-HI95	0.958	merge	
+41	4:3:15	R-MID	0.610	foreign	
+41	5:2:14b	R-MID	0.726	merge	
+41	5:7:13a	R-MID	0.740	merge	
+41	6:1:5a	R-HI	0.933	merge	
+41	6:1:10a	R-MID	0.517	merge	
+41	6:2:21b	R-MID	0.776	merge	
+41	6:3:11a	R-MID	0.529	merge	
+41	6:3:14b	R-MID	0.530	merge	
+41	6:3:19a	R-MID	0.512	merge	
+41	7:1:21	R-MID	0.638	merge	
+41	7:1:12b	R-MID	0.586	merge	
+41	8:8:6	R-MID	0.538	merge	
+41	8:8:8	R-MID	0.573	merge	
+41	9:1:7b	R-MID	0.626	merge	
+41	9:4:9b	R-MID	0.554	merge	
+41	9:5:1	R-MID	0.520	merge	
+41	9:7:12a	R-MID	0.695	merge	
+41	10:7:20b	R-MID	0.514	split	
+41	12:2:9	R-MID	0.572	split	
+41	17:1:16	R-MID	0.785	merge	
+41	19:3:2	R-MID	0.673	foreign	
+41	19:4:13	R-MID	0.719	merge	
+41	19:5:10	R-MID	0.708	foreign	
+41	19:5:11	R-MID	0.706	foreign	
+41	22:7:1	R-HI95	0.991	split	
+41	24:3:5	R-HI	0.856	foreign	
+41	32:4:9b	R-HI	0.893	merge	
+41	33:5:13	R-HI	0.876	merge	
+41	37:5:17	R-MID	0.610	foreign	
+41	37:5:18	R-MID	0.517	foreign	
+41	44:2:10	R-MID	0.528	foreign	
+41	46:3:17	R-MID	0.678	foreign	
+41	48:2:10	R-MID	0.555	foreign	
+41	48:2:11	P-MISS	0.582	foreign	ref_ocr_diff
+41	49:6:18	R-HI95	0.973	foreign	
+41	50:6:12a	R-MID	0.799	split	
+41	51:2:8b	R-MID	0.656	merge	
+41	55:3:14a	R-MID	0.626	merge	
+41	55:5:6	R-MID	0.513	split	
+41	60:8:21a	R-MID	0.578	merge	
+41	62:6:21	R-MID	0.600	merge	
+41	65:2:15b	R-MID	0.786	merge	
+41	65:2:16a	R-HI	0.907	merge	
+41	65:2:16b	R-MID	0.631	merge	
+41	65:3:5	R-MID	0.560	merge	
+41	72:7:21	R-MID	0.733	foreign	
+41	79:3:8b	R-HI	0.890	merge	
+41	81:8:5	R-MID	0.588	foreign	
+41	88:3:10	R-MID	0.540	foreign	
+41	88:4:10	R-MID	0.551	foreign	
+41	88:4:14	R-MID	0.534	foreign	
+41	88:4:18	R-MID	0.524	foreign	
+41	90:7:12	R-MID	0.542	merge	
+41	91:5:16	R-HI	0.810	merge	
+41	91:8:17	R-MID	0.621	split	
+41	94:6:19a	R-MID	0.729	foreign	
+41	94:6:20a	R-MID	0.736	split	
+41	99:2:20	R-MID	0.717	merge	
+41	100:6:3b	R-MID	0.611	merge	
+41	101:7:4	R-MID	0.642	merge	
+41	103:1:16	R-MID	0.649	merge	
+41	103:7:21	R-MID	0.589	merge	
+41	104:3:1	R-MID	0.539	merge	
+41	106:5:10	R-MID	0.551	foreign	
+41	108:8:4b	R-MID	0.653	merge	
+41	109:6:2b	R-MID	0.797	split	
+41	110:3:14	R-HI	0.828	merge	
+41	111:6:21	R-MID	0.588	foreign	
+41	113:6:2b	R-MID	0.718	split	
+41	114:3:2	R-MID	0.539	foreign	
+41	116:1:12a	R-MID	0.670	split	
+41	120:2:3	R-MID	0.515	foreign	
+41	120:6:15	R-MID	0.614	foreign	
+41	126:2:1	R-MID	0.645	trunc	
+41	126:4:7a	R-MID	0.500	merge	
+41	126:6:11b	R-MID	0.635	merge	
+41	130:8:20b	R-MID	0.614	foreign	
+41	134:1:2b	R-MID	0.666	merge	
+41	135:1:10b	R-MID	0.608	merge	
+41	135:8:4	R-MID	0.574	foreign	
+41	140:4:13	R-MID	0.600	foreign	
+41	140:6:8	R-HI	0.911	foreign	
+41	141:2:16	R-MID	0.515	foreign	
+41	141:6:6	R-MID	0.754	foreign	
+41	145:1:18	R-MID	0.564	foreign	
+41	148:4:10	R-MID	0.592	foreign	
+41	150:5:13a	R-MID	0.788	foreign	
+41	151:3:4	R-MID	0.616	split	
+41	152:1:9	R-MID	0.550	split	
+41	153:5:3b	P-MISS	0.518	foreign	ref_ocr_diff
+41	154:7:7	R-HI	0.892	foreign	
+41	155:2:5	R-HI	0.870	merge	
+41	155:5:21a	R-HI	0.851	merge	
+41	155:8:20	R-MID	0.519	foreign	
+41	158:1:13	R-HI	0.866	merge	
+41	158:4:17	R-HI	0.908	foreign	
+41	158:4:20	R-MID	0.690	merge	
+41	158:7:4	R-MID	0.586	split	
+41	160:5:6a	P-MISS	0.690	foreign	symbol_cell
+41	160:8:4a	R-MID	0.574	merge	
+41	161:1:14a	R-MID	0.527	merge	
+41	161:2:20a	P-MISS	0.833	merge	garble_gate
+41	161:2:21b	P-MISS	0.705	merge	garble_gate
+41	161:3:1b	P-MISS	0.673	foreign	garble_gate
+41	161:3:17b	P-MISS	0.730	foreign	ref_ocr_diff
+41	161:4:20	P-MISS	0.993	split	group_demoted
+41	163:2:21a	R-HI	0.938	merge	
+41	163:2:21b	R-HI95	0.951	merge	
+41	163:5:8b	P-MISS	0.579	split	hard_pair
+41	163:8:18	R-MID	0.586	merge	
+41	164:1:17a	R-HI	0.839	merge	
+41	164:2:7b	R-MID	0.666	foreign	
+41	165:4:15	R-MID	0.695	foreign	
+41	165:7:10	R-MID	0.508	trunc	
+41	166:1:8	R-MID	0.578	foreign	
+41	166:7:10	R-MID	0.721	foreign	
+41	166:8:14	R-MID	0.639	foreign	
+41	167:7:15	R-MID	0.506	foreign	
+41	168:6:20a	P-MISS	0.966	split	group_demoted
+41	169:2:12a	R-MID	0.754	merge	
+41	171:6:6	R-MID	0.600	foreign	
+41	172:4:6a	R-MID	0.571	foreign	
+41	174:7:19	R-MID	0.783	foreign	
+41	174:8:20	P-MISS	0.781	merge	garble_gate
+41	178:3:16	R-HI	0.949	merge	
+41	178:3:17	R-MID	0.721	trunc	
+41	180:6:2a	R-MID	0.676	merge	
+41	184:2:3	R-MID	0.608	foreign	
+41	184:4:3	P-SEG	0.835	merge	seg_defect
+41	184:4:6	P-SEG	0.840	foreign	seg_defect
+41	184:4:7	R-MID	0.506	foreign	
+41	184:6:9	R-MID	0.798	merge	
+41	184:7:20b	R-HI	0.889	merge	
+41	185:8:6b	P-MISS	0.793	merge	ref_ocr_diff
+41	187:7:17	R-MID	0.500	foreign	
+41	188:7:19a	R-MID	0.744	foreign	
+41	189:4:16b	R-MID	0.551	foreign	
+41	189:7:10	R-MID	0.682	split	
+41	190:3:1	P-MISS	0.912	split	group_demoted
+41	192:5:7	R-MID	0.620	split	
+41	194:3:9b	R-MID	0.561	foreign	
+41	195:8:16	R-MID	0.507	foreign	
+41	196:2:9	R-MID	0.555	foreign	
+41	196:2:11	R-MID	0.706	foreign	
+41	196:5:5	R-MID	0.596	foreign	
+41	196:5:14	R-MID	0.599	foreign	
+41	196:5:15	R-MID	0.524	foreign	
+41	196:8:20	R-MID	0.538	foreign	
+41	197:1:20b	R-MID	0.780	merge	
+41	197:1:21b	R-MID	0.724	split	
+41	197:2:2a	R-MID	0.517	split	
+41	197:8:16	R-MID	0.766	foreign	
+41	201:8:2	R-MID	0.580	merge	
+41	202:8:18	R-MID	0.764	foreign	
+41	206:2:20a	R-MID	0.586	merge	
+41	206:3:13	R-HI	0.857	foreign	
+41	206:6:8a	R-MID	0.782	merge	
+41	206:6:11b	R-MID	0.515	foreign	
+41	208:3:20b	R-MID	0.706	foreign	
+41	209:4:2a	R-MID	0.785	merge	
+41	209:5:5	P-SEG	0.316	foreign	seg_defect
+41	211:2:4b	R-MID	0.769	merge	
+41	213:3:1b	P-SEG	0.606	trunc	seg_defect
+41	213:3:2b	P-MISS	0.712	merge	garble_gate
+41	213:5:1b	P-MISS	0.693	foreign	garble_gate
+41	213:5:5a	P-MISS	0.592	merge	ref_ocr_diff
+41	213:6:2b	P-MISS	0.834	merge	ref_ocr_diff
+41	213:7:1	P-MISS	0.901	trunc	lib_unrecognized
+41	216:2:12	R-MID	0.540	merge	
+42	2:1:1	P-SEG	0.882	foreign	seg_defect
+42	2:1:2	P-SEG	0.994	merge	seg_defect
+42	2:1:3	P-SEG	0.970	merge	seg_defect
+42	2:1:4	P-SEG	0.904	merge	seg_defect
+42	2:1:5	P-MISS	0.964	merge	garble_gate
+42	2:1:6	P-SEG	0.991	merge	seg_defect
+42	2:2:2	P-SEG	0.993	merge	seg_defect
+42	2:2:3	P-SEG	0.975	merge	seg_defect
+42	2:2:4	P-SEG	0.964	merge	seg_defect
+42	2:2:5	P-MISS	0.926	merge	garble_gate
+42	2:2:6	P-MISS	0.975	merge	garble_gate
+42	2:2:7	P-SEG	0.979	merge	seg_defect
+42	2:4:4	R-MID	0.667	foreign	
+42	2:4:5	R-MID	0.697	foreign	
+42	2:4:6	R-MID	0.520	foreign	
+42	2:4:7	R-MID	0.513	trunc	
+42	2:4:9	P-SEG	0.966	split	seg_defect
+42	2:5:2	P-SEG	0.810	trunc	seg_defect
+42	2:5:3	P-MISS	0.658	foreign	ref_final_diff
+42	2:5:4	P-MISS	0.987	merge	garble_gate
+42	2:5:5	P-MISS	0.948	merge	garble_gate
+42	2:6:1	R-MID	0.577	trunc	
+42	2:6:3	R-HI	0.838	merge	
+42	2:6:8	R-MID	0.788	merge	
+42	2:6:20	R-MID	0.616	merge	
+42	2:7:20	R-HI	0.925	merge	
+42	3:2:20	R-HI95	0.986	merge	
+42	4:2:1	R-MID	0.715	merge	
+42	5:3:11a	R-MID	0.531	merge	
+42	6:7:20a	R-MID	0.616	split	
+42	6:8:5	R-HI	0.877	merge	
+42	7:8:1	R-MID	0.636	split	
+42	8:6:18a	R-MID	0.504	merge	
+42	8:6:19a	R-MID	0.765	merge	
+42	8:7:19	R-MID	0.738	foreign	
+42	10:2:2b	R-MID	0.513	split	
+42	11:2:2a	R-HI95	0.981	merge	
+42	13:6:11	R-MID	0.683	merge	
+42	14:4:10a	R-MID	0.752	foreign	
+42	14:8:1	R-MID	0.782	trunc	
+42	14:8:2	R-HI95	0.995	merge	
+42	15:7:12	R-MID	0.758	merge	
+42	15:7:18	R-HI	0.879	foreign	
+42	15:8:19b	R-MID	0.559	split	
+42	17:3:21	R-HI	0.898	merge	
+42	18:1:5	R-HI	0.862	merge	
+42	18:2:21	R-MID	0.686	merge	
+42	18:7:15	R-MID	0.598	foreign	
+42	19:1:15	R-MID	0.657	merge	
+42	19:1:18	R-MID	0.659	merge	
+42	22:4:2b	R-MID	0.513	merge	
+42	23:2:21	R-MID	0.583	merge	
+42	25:8:4	R-HI	0.881	split	
+42	27:2:21a	R-MID	0.554	merge	
+42	27:3:11a	R-MID	0.724	merge	
+42	27:8:14	R-MID	0.591	merge	
+42	28:3:9	R-MID	0.651	foreign	
+42	29:2:9	R-MID	0.795	merge	
+42	32:3:2b	R-HI	0.821	merge	
+42	32:3:4b	R-HI	0.841	merge	
+42	32:3:15b	R-HI	0.904	merge	
+42	34:3:10	R-MID	0.508	merge	
+42	35:8:9	R-HI	0.915	merge	
+42	36:4:6	R-MID	0.692	foreign	
+42	36:4:9	R-MID	0.561	foreign	
+42	36:4:11	R-MID	0.625	foreign	
+42	37:1:12a	R-HI	0.861	merge	
+42	37:2:11a	R-MID	0.702	merge	
+42	37:3:19a	R-MID	0.659	merge	
+42	37:5:10b	R-MID	0.515	merge	
+42	37:5:13b	R-MID	0.765	split	
+42	40:7:20b	R-HI	0.922	merge	
+42	41:6:13	R-MID	0.762	merge	
+42	42:7:21b	R-HI	0.893	merge	
+42	46:2:15b	R-HI	0.835	split	
+42	48:3:8	R-MID	0.587	split	
+42	50:6:8b	R-MID	0.731	split	
+42	52:4:15	R-MID	0.529	foreign	
+42	54:8:20b	P-MISS	0.948	merge	garble_gate
+42	54:8:21b	P-MISS	0.947	split	garble_gate
+42	65:1:21	R-MID	0.520	foreign	
+42	71:4:16	R-MID	0.525	foreign	
+42	74:4:17a	P-MISS	0.822	foreign	ref_gap
+42	74:5:21a	R-MID	0.626	merge	
+42	77:3:19	R-HI	0.873	split	
+42	80:1:8	R-MID	0.520	trunc	
+42	80:1:9	P-SEG	0.725	trunc	seg_defect
+42	82:7:3	R-MID	0.730	foreign	
+42	85:4:5	R-MID	0.636	split	
+42	92:5:12a	R-MID	0.507	split	
+42	101:3:5a	R-MID	0.748	merge	
+42	101:5:1	R-HI95	0.961	split	
+42	103:4:11b	R-MID	0.666	merge	
+42	110:4:8	R-MID	0.671	merge	
+42	110:4:9	R-MID	0.679	foreign	
+42	110:4:11	R-MID	0.574	foreign	
+42	110:4:14	R-MID	0.653	foreign	
+42	110:4:16	R-MID	0.670	foreign	
+42	113:7:21	R-MID	0.617	foreign	
+42	114:1:16a	P-SEG	0.827	foreign	seg_defect
+42	117:7:16b	P-MISS	0.516	split	near_form_guard
+42	119:3:13	R-MID	0.668	merge	
+42	120:7:17	R-MID	0.753	merge	
+42	120:7:18	R-HI	0.847	split	
+42	123:3:14	R-MID	0.783	merge	
+42	124:7:17a	R-MID	0.529	split	
+42	125:8:14	R-MID	0.561	merge	
+42	129:1:19	R-HI	0.894	merge	
+42	131:3:18	R-MID	0.754	foreign	
+42	135:4:13b	R-MID	0.772	split	
+43	2:1:6	P-MISS	0.752	merge	occluded_with_ref
+43	2:2:7	R-MID	0.609	foreign	
+43	2:3:2	R-MID	0.627	merge	
+43	2:3:3	R-HI	0.922	merge	
+43	2:3:4	R-HI	0.862	foreign	
+43	2:4:2	R-MID	0.555	foreign	
+43	2:4:4	R-MID	0.623	foreign	
+43	2:4:6	R-MID	0.614	foreign	
+43	2:4:11	R-MID	0.798	foreign	
+43	2:4:12	R-MID	0.625	foreign	
+43	2:4:13	R-MID	0.585	foreign	
+43	2:4:14	R-MID	0.712	foreign	
+43	2:7:8	P-MISS	0.748	merge	occluded_no_ref
+43	2:7:12a	R-MID	0.783	foreign	
+43	2:7:12b	R-MID	0.777	foreign	
+43	2:8:6a	R-MID	0.669	trunc	
+43	2:8:7a	R-MID	0.628	split	
+43	2:8:8a	R-HI	0.941	split	
+43	2:8:9a	P-MISS	0.544	split	occluded_no_ref
+43	2:8:12a	R-MID	0.532	foreign	
+43	3:1:1a	R-MID	0.531	split	
+43	3:7:21	R-MID	0.721	foreign	
+43	4:7:18	R-MID	0.540	foreign	
+43	8:8:1a	R-MID	0.685	foreign	
+43	15:7:13b	R-MID	0.606	split	
+43	18:4:5	R-MID	0.525	split	
+43	37:4:21	R-MID	0.507	foreign	
+43	56:4:6	R-MID	0.746	foreign	
+43	78:3:13b	P-SEG	0.583	trunc	seg_defect
+43	78:3:15b	R-MID	0.766	split	
+43	78:7:20	R-HI	0.809	foreign	
+43	78:7:1a	P-MISS	0.803	split	ref_ocr_diff
+43	78:7:1b	P-SEG	0.624	foreign	seg_defect
+43	78:7:4b	P-SEG	0.768	split	seg_defect
+43	78:7:5b	P-SEG	0.939	split	seg_defect
+43	78:8:6a	R-HI95	0.953	foreign	
+43	82:7:21	R-MID	0.505	foreign	
+43	111:3:4	R-MID	0.560	foreign	
+43	111:3:5	R-MID	0.713	foreign	
+43	111:5:1	R-MID	0.759	foreign	
+43	111:5:2	R-MID	0.634	foreign	
+43	111:5:5	R-HI	0.845	merge	
+43	111:6:1	R-MID	0.554	foreign	
+43	111:6:5	R-MID	0.669	foreign	
+43	113:8:5	R-MID	0.738	merge	
+44	2:1:2	P-MISS	0.728	merge	occluded_with_ref
+44	2:1:3	P-SEG	0.562	foreign	seg_defect
+44	2:1:5	P-MISS	0.610	foreign	occluded_with_ref
+44	2:1:6	P-MISS	0.536	foreign	occluded_with_ref
+44	2:2:3	R-HI	0.883	foreign	
+44	2:2:4	R-MID	0.633	foreign	
+44	2:2:5	R-MID	0.588	foreign	
+44	2:2:6	R-HI95	0.968	foreign	
+44	2:2:7	R-HI	0.813	merge	
+44	2:2:8	R-MID	0.752	foreign	
+44	2:3:1	R-MID	0.748	merge	
+44	2:3:2	P-MISS	0.995	merge	occluded_no_ref
+44	2:3:3	P-MISS	0.986	merge	occluded_no_ref
+44	2:3:4	P-SEG	0.997	split	seg_defect
+44	2:3:5	P-MISS	0.859	merge	occluded_no_ref
+44	2:3:8	P-SEG	1.000	merge	seg_col_unaligned
+44	2:4:1	R-MID	0.541	foreign	
+44	2:4:4	P-MISS	0.957	merge	occluded_no_ref
+44	2:4:5	R-MID	0.592	foreign	
+44	2:4:6	R-MID	0.698	foreign	
+44	2:4:7	R-MID	0.552	foreign	
+44	2:4:8	R-MID	0.566	foreign	
+44	2:4:9	P-SEG	0.852	foreign	seg_defect
+44	2:4:10	P-SEG	0.625	foreign	seg_defect
+44	2:4:11	R-MID	0.513	foreign	
+44	2:4:12	R-HI95	0.960	foreign	
+44	2:4:13	R-HI	0.891	foreign	
+44	2:5:2	R-MID	0.509	foreign	
+44	2:5:3	R-MID	0.607	foreign	
+44	2:5:8	R-HI	0.805	foreign	
+44	2:5:9	R-MID	0.587	foreign	
+44	2:6:1	R-HI95	0.981	trunc	
+44	2:6:3	R-MID	0.500	foreign	
+44	2:6:8	R-MID	0.522	foreign	
+44	2:6:9	R-MID	0.752	merge	
+44	2:6:12	R-MID	0.562	foreign	
+44	2:7:2	R-HI95	0.957	merge	
+44	2:8:1	R-MID	0.578	trunc	
+44	2:8:13	R-MID	0.568	foreign	
+44	19:2:17	R-HI95	0.971	foreign	
+44	27:2:15	R-HI	0.802	merge	
+44	49:2:11	R-MID	0.597	foreign	
+44	67:8:20	R-MID	0.616	merge	
+44	70:4:5	P-SEG	0.765	foreign	seg_defect
+44	70:4:6	P-SEG	0.970	foreign	seg_defect
+44	70:4:7	R-MID	0.560	foreign	
+44	70:4:12	R-MID	0.530	foreign	
+44	71:4:14a	R-MID	0.620	foreign	
+44	72:2:5a	R-HI	0.848	split	
+44	72:8:5	P-SEG	0.998	merge	seg_defect
+44	74:5:17b	R-MID	0.610	foreign	
+44	75:2:12a	R-MID	0.717	split	
+44	79:4:21	R-MID	0.558	foreign	
+44	83:1:20a	R-MID	0.788	split	
+44	83:7:21	R-MID	0.742	merge	
+44	87:1:6	R-HI	0.927	merge	
+44	87:3:20a	R-HI	0.942	foreign	
+44	90:8:3	R-MID	0.689	split	
+44	90:8:4a	P-MISS	0.956	merge	lib_unrecognized
+44	95:6:20b	R-HI	0.856	merge	
+44	95:6:21b	R-HI	0.839	split	
+44	100:5:20	R-HI95	0.983	merge	
+44	102:1:13	R-MID	0.556	merge	
+44	108:8:12	R-HI95	0.990	foreign	
+44	109:6:3	R-MID	0.793	merge	
+44	109:6:4	R-MID	0.701	foreign	
+44	111:3:3	R-MID	0.636	foreign	
+44	112:5:1a	P-SEG	0.641	split	seg_defect
+44	118:8:18	R-MID	0.578	merge	
+44	120:1:1	R-MID	0.683	merge	
+44	121:2:8	R-HI	0.937	merge	
+44	121:3:19	P-SEG	0.895	merge	seg_defect
+44	129:8:5	R-MID	0.566	foreign	
+44	131:7:21	R-MID	0.611	foreign	
