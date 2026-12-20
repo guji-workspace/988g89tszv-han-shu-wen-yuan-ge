@@ -1,0 +1,141 @@
+{
+ "id": "03:119:1",
+ "anchor": {
+  "book": "03",
+  "page": 119,
+  "col": 1
+ },
+ "expected": {
+  "cells": [
+   {
+    "slot": 1,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 167.0,
+    "y1": 310.0
+   },
+   {
+    "slot": 2,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 310.0,
+    "y1": 415.0
+   },
+   {
+    "slot": 3,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 415.0,
+    "y1": 507.0
+   },
+   {
+    "slot": 4,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 507.0,
+    "y1": 619.0
+   },
+   {
+    "slot": 5,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 619.0,
+    "y1": 691.0
+   },
+   {
+    "slot": 6,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 691.0,
+    "y1": 754.0
+   },
+   {
+    "slot": 7,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 754.0,
+    "y1": 872.0
+   },
+   {
+    "slot": 8,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 872.0,
+    "y1": 983.0
+   },
+   {
+    "slot": 9,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 983.0,
+    "y1": 1058.0
+   },
+   {
+    "slot": 10,
+    "sub": null,
+    "kind": "char",
+    "x0": 5.0,
+    "x1": 205.0,
+    "y0": 1058.0,
+    "y1": 1150.0
+   }
+  ]
+ },
+ "status": "active",
+ "label_origin": "human",
+ "history": [
+  {
+   "ts": "2026-12-20T17:20:52Z",
+   "change": "created",
+   "why": "列首格被截字（框外连续墨 59px）延框，汉书02线 12-20"
+  }
+ ],
+ "input": {
+  "column_basis": {
+   "col_sha": "caf9eb7d4a5417ee",
+   "cw_fp": "c2bd58d273a6736cb3272d28",
+   "geom": {
+    "v": 1,
+    "page_w": 1770,
+    "left": [
+     256.004,
+     -0.0015,
+     null,
+     null,
+     null,
+     null
+    ],
+    "right": [
+     47.593,
+     -0.001941,
+     null,
+     null,
+     null,
+     null
+    ],
+    "top_y": 56.308,
+    "bottom_y": 2656.973,
+    "ruled": false
+   }
+  }
+ },
+ "source_events": []
+}
