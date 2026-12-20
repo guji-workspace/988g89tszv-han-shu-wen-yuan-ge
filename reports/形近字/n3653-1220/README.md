@@ -35,3 +35,7 @@ owner：36–44 汉书02线；45–53 后汉书线。页清单取自写入器输
 GUJI_CORPUS_DRIFT=warn /home/user/gj.sh job submit --kind rerun --book <册> --book-id 988g89tszv --cv v0.11.29 --pipeline guji_default --from char_decide --pages <页串> --base main --no-base-check --env GUJI_CORPUS_DRIFT=warn --change '形近字多数票 R-hs-n3653-near-1220 生效' --why '895 条 AI 放行 confirm 重放' --note 'R-hs-n3653-near-1220' -w .
 ```
 然后 roundcheck（--rc-pack 取结果包标签）→ tools 的 hs_land 流程落册 --no-publish。注意各册 main 包的 cv/组版若不是 0.11.29/e175ce，重放可能让个别放行格口径变，roundcheck 看放行→待审为 0，否则把该页从清单去掉。
+
+## 补充（12-20 PST，核 Punct 批 R-hanshu-gemini-maj-1220）
+- 该批 142 格：26 册 137 格 + 40:9 / 41:190 / 47:65 / 49:70 / 52:68 各 1 格；字组全在 manager GROUPS 内；与本批仅 3 格重叠（40:9:2:5b、47:65:1:15 同判己；49:70:3:17 我这批 3 票無字没写、该批写還），无冲突。
+- 页清单里补一页：**52 册加 68 页**（其余 40:9、41:190、47:65、49:70 已在上表）。26 册由汉书01线重放（#29828）。
