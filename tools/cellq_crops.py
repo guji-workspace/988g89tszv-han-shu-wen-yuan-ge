@@ -5,7 +5,7 @@ import json, sys, re
 from PIL import Image, ImageDraw
 rows = [l.rstrip('\n').split('\t') for l in open(sys.argv[1]) if l.strip()]
 pre = sys.argv[2]; per = int(sys.argv[3]) if len(sys.argv) > 3 else 8
-base = '/home/user/988g89tszv-han-shu-wen-yuan-ge'
+base = "/home/user/guji-workspace/988g89tszv-han-shu-wen-yuan-ge"
 tiles = []
 cache = {}
 for r in rows:

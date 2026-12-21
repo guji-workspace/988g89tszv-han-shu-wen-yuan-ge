@@ -1,3 +1,50 @@
 cell	action	id	old_state	new_state	old_fp	new_fp	old_cell	src	doc_keys
-74:1:16a	开	pi_bf8e7a7bcf6c		open		f919cbb4184c0a8bf98343ed750f60a3f2aa1932		pipeline	conf,ctx,form_src,grp,lib,lib_top,margin,pending_reason,pending_reason_cause,pending_reason_cause_detail,pending_reason_detail,ref,refc,review,why
-74:3:15b	close	pi_4ef5866ac2ed	open	closed	8adb20104e5582ac07b3d1df68917ffe78166bcf	8adb20104e5582ac07b3d1df68917ffe78166bcf	74:3:15b	pipeline	
+2:1:2	machine:doc	pi_9d5398f01f6a	open	open	648c0e6943917b397ce4dd57abd762a54bd3b4f9	648c0e6943917b397ce4dd57abd762a54bd3b4f9	2:1:2	pipeline	alt,cands
+2:1:3	machine:doc	pi_4671dc74c08d	open	open	754ea9208028320a9e79962608363228c2b45e42	754ea9208028320a9e79962608363228c2b45e42	2:1:3	pipeline	alt,cands
+2:1:4	machine:doc	pi_cf6514020fae	open	open	49eee13c6150cdeeae50298f09017deba48f0d29	49eee13c6150cdeeae50298f09017deba48f0d29	2:1:4	pipeline	alt,cands
+2:1:6	machine:doc	pi_dfc5b4594364	open	open	31677a0a466168c1074f4def7145fe64c892cb11	31677a0a466168c1074f4def7145fe64c892cb11	2:1:6	pipeline	alt,cands
+8:7:3	machine:doc	pi_7166a4575b7b	open	open	e11615143022c26c676dbb98ed0c159ae56ac0c0	e11615143022c26c676dbb98ed0c159ae56ac0c0	8:7:3	pipeline	alt,cands
+8:8:2a	machine:doc	pi_452395e490f0	open	open	1d448b23246521aea2408e0daa9312a2ea0b5721	1d448b23246521aea2408e0daa9312a2ea0b5721	8:8:2a	pipeline	alt,cands
+17:2:15a	machine:doc	pi_c401fbe564a5	open	open	fdeb9dd9628dda8447f02859ccbbeeecaad0fabe	fdeb9dd9628dda8447f02859ccbbeeecaad0fabe	17:2:15a	pipeline	alt,cands
+20:6:1	machine:doc	pi_313335933a3a	open	open	80f2eb0673028853df607ede3a66a02b5e39be75	80f2eb0673028853df607ede3a66a02b5e39be75	20:6:1	pipeline	alt,cands
+21:7:9a	machine:doc	pi_f0b1c4a092b2	open	open	0d39f0dccc9095159a1c933c1f650e18c56f7c81	0d39f0dccc9095159a1c933c1f650e18c56f7c81	21:7:9a	pipeline	alt,cands
+23:8:5b	machine:doc	pi_ae6125f6f0d7	open	open	05831fb337dc80666a255d041b66bcb50b884886	05831fb337dc80666a255d041b66bcb50b884886	23:8:5b	pipeline	alt,cands
+23:8:9a	machine:doc	pi_84aa02a488b4	open	open	5f7ac772ae7f0d3258f9c49355a5be86d8ced3a9	5f7ac772ae7f0d3258f9c49355a5be86d8ced3a9	23:8:9a	pipeline	alt,cands
+25:8:13b	machine:doc	pi_f193e8265d9d	open	open	e35303e237ec0afe6a98a56ef324ddf7ebadfdff	e35303e237ec0afe6a98a56ef324ddf7ebadfdff	25:8:13b	pipeline	alt,cands
+26:2:17	machine:doc	pi_f697f5893852	open	open	2f4910c63ea5008e1d1e20df4c992f80b7a5890c	2f4910c63ea5008e1d1e20df4c992f80b7a5890c	26:2:17	pipeline	alt,cands
+27:3:21	machine:doc	pi_e85b990570cb	open	open	60776d03dfd5a2b37f9f264fa6c921b0c39235bd	60776d03dfd5a2b37f9f264fa6c921b0c39235bd	27:3:21	pipeline	alt,cands
+30:4:8b	machine:doc	pi_e26ea89d15fe	open	open	d60d348514ec041c2a578b33ab3de4c25d7c3eee	d60d348514ec041c2a578b33ab3de4c25d7c3eee	30:4:8b	pipeline	alt,cands
+31:2:13	machine:doc	pi_c5a09b6b8487	open	open	ea872cd93bd4a93dceb50f1b578001cbd001b16e	ea872cd93bd4a93dceb50f1b578001cbd001b16e	31:2:13	pipeline	alt,cands
+31:5:8b	machine:doc	pi_77646d5c1f1b	open	open	4190caaace5fa21460c87851864878ddb5d001d7	4190caaace5fa21460c87851864878ddb5d001d7	31:5:8b	pipeline	alt,cands
+32:3:3	machine:doc	pi_e2eed5095a8b	open	open	fe76c33dcdba019205606a702f4d112968cc7bdd	fe76c33dcdba019205606a702f4d112968cc7bdd	32:3:3	pipeline	alt,cands
+42:8:6b	machine:doc	pi_85d3dab219fb	open	open	57b9be4a1ca27f91939c4114aa4b58644d0bb45d	57b9be4a1ca27f91939c4114aa4b58644d0bb45d	42:8:6b	pipeline	alt,cands
+49:3:14	machine:doc	pi_d4de89cff6c1	open	open	be5cb3ffafd44fbe698558c976b18f89fb60e598	be5cb3ffafd44fbe698558c976b18f89fb60e598	49:3:14	pipeline	alt,cands
+69:7:4	machine:doc	pi_cbef157a1f75	open	open	dea63a6422c2a0a739a8dea94ea566b6c2809446	dea63a6422c2a0a739a8dea94ea566b6c2809446	69:7:4	pipeline	alt,cands
+69:7:10b	machine:doc	pi_7ebdbe8dc9d4	open	open	d22fd2902e9a0bdf316d1925043747c94d717fea	d22fd2902e9a0bdf316d1925043747c94d717fea	69:7:10b	pipeline	alt,cands
+74:1:16a	machine:doc	pi_bf8e7a7bcf6c	open	open	f919cbb4184c0a8bf98343ed750f60a3f2aa1932	f919cbb4184c0a8bf98343ed750f60a3f2aa1932	74:1:16a	pipeline	alt,cands,why
+75:7:3	machine:doc	pi_74fb7b180b54	open	open	933dd62eecce0c5d3c74e79ae10f911fc5488996	933dd62eecce0c5d3c74e79ae10f911fc5488996	75:7:3	pipeline	alt,cands
+76:3:21	machine:doc	pi_9fae3a0f7528	open	open	4700be82edc23b3eb1f613bab9f911c2949b444a	4700be82edc23b3eb1f613bab9f911c2949b444a	76:3:21	pipeline	alt,cands
+83:8:14	machine:doc	pi_9a6420e30725	open	open	731139d1e7fccda36635e1ebde45b2e15532e8ed	731139d1e7fccda36635e1ebde45b2e15532e8ed	83:8:14	pipeline	alt,cands
+104:8:8a	machine:doc	pi_31a16a49c33d	open	open	ee18ba8a29cc44bf0d61dc5702aa375dae02e88e	ee18ba8a29cc44bf0d61dc5702aa375dae02e88e	104:8:8a	pipeline	alt,cands
+107:3:13b	close	pi_d56fb8128b74	open	closed	a4a01e0b2bff1e36f44808670d1dae11f886d961	a4a01e0b2bff1e36f44808670d1dae11f886d961	107:3:13b	pipeline	
+107:3:15b	machine:doc	pi_3a36038aee9f	open	open	21ef0dc28c161329776c6d30198fdb30cf9a9d55	21ef0dc28c161329776c6d30198fdb30cf9a9d55	107:3:15b	pipeline	alt,cands
+107:3:17b	machine:doc	pi_85e82a269047	open	open	6547f9c0bb603604c24b54f8360f3da084ebcc77	6547f9c0bb603604c24b54f8360f3da084ebcc77	107:3:17b	pipeline	alt,cands
+115:2:18a	machine:doc	pi_a24e40a588cc	open	open	0d10371e0224f23bce3bc6deb8edc4be5f9eca06	0d10371e0224f23bce3bc6deb8edc4be5f9eca06	115:2:18a	pipeline	alt,cands
+115:7:2a	machine:doc	pi_1042e7899ae5	open	open	76f6ced5d7a1a0c58fdb1a75c3464ea852968a0c	76f6ced5d7a1a0c58fdb1a75c3464ea852968a0c	115:7:2a	pipeline	alt,cands
+115:7:9	machine:doc	pi_33aaea7299ce	open	open	b4abd4f7971525284bfb530b4dded6092a130aa7	b4abd4f7971525284bfb530b4dded6092a130aa7	115:7:9	pipeline	alt,cands
+118:3:16	machine:doc	pi_45e91ad7b80f	open	open	76917942beb6032df79f0274af0b62be2764193d	76917942beb6032df79f0274af0b62be2764193d	118:3:16	pipeline	alt,cands
+118:6:1	machine:doc	pi_79913ed06ec6	open	open	ddf99f5244d4e37b1a2591459eadd6078fa97ee1	ddf99f5244d4e37b1a2591459eadd6078fa97ee1	118:6:1	pipeline	alt,cands
+127:1:1a	machine:doc	pi_ac4007062c99	open	open	dd943cb74b05051a1e52587ad15b693e0d19a8da	dd943cb74b05051a1e52587ad15b693e0d19a8da	127:1:1a	pipeline	alt,cands
+137:8:12	machine:doc	pi_95fd094ebcd4	open	open	ca3d9a9d2d4c249f2477aadfa757585df3218410	ca3d9a9d2d4c249f2477aadfa757585df3218410	137:8:12	pipeline	alt,cands
+148:4:13	machine:doc	pi_7ae10c6930cf	open	open	3e1b5608b6ab8fbf09c7adb69196443697ac06e9	3e1b5608b6ab8fbf09c7adb69196443697ac06e9	148:4:13	pipeline	alt,cands
+151:1:1a	machine:doc	pi_9c2221beac38	open	open	c7fe74da1102b4fd554784c7c47ac1a81553a41e	c7fe74da1102b4fd554784c7c47ac1a81553a41e	151:1:1a	pipeline	alt,cands
+153:7:12	machine:doc	pi_aa8fc1cbfe4c	open	open	21cb3e248d4810b0a5272f3ea8f426073c5f6f74	21cb3e248d4810b0a5272f3ea8f426073c5f6f74	153:7:12	pipeline	alt,cands
+155:2:14	machine:doc	pi_cc0de74e0f4c	open	open	bea9f76ea2156b0b4e838febfe8068955ab7b6fe	bea9f76ea2156b0b4e838febfe8068955ab7b6fe	155:2:14	pipeline	alt,cands
+155:3:12a	machine:doc	pi_820fda28b49e	open	open	f3e23f3157b7452f9fbc59ad8d76da4747789596	f3e23f3157b7452f9fbc59ad8d76da4747789596	155:3:12a	pipeline	alt,cands
+155:3:20b	machine:doc	pi_538d19296df2	open	open	05ea532e8a5616492eda1a8d41369239b4857495	05ea532e8a5616492eda1a8d41369239b4857495	155:3:20b	pipeline	alt,cands
+155:4:3a	machine:doc	pi_9ff8b95f7075	open	open	c75ec6e9132872ad700a4ea3a2aca31710e91cea	c75ec6e9132872ad700a4ea3a2aca31710e91cea	155:4:3a	pipeline	alt,cands
+159:7:10	close	pi_f58c4c9c6c4b	open	closed	1f503d5403f17098574003ae0e799889a6d5d428	1f503d5403f17098574003ae0e799889a6d5d428	159:7:10	pipeline	
+163:5:5	machine:doc	pi_26abfa4fe4f7	open	open	ffd20dcfd03b443c5bf8f286d33993360b9c4893	ffd20dcfd03b443c5bf8f286d33993360b9c4893	163:5:5	pipeline	alt,cands
+165:6:4	machine:doc	pi_caca8f2cc7eb	open	open	9a7eb722b638fd97f993325545ee614693ede8c5	9a7eb722b638fd97f993325545ee614693ede8c5	165:6:4	pipeline	alt,cands
+165:6:6	machine:doc	pi_d2a05638c190	open	open	c34f94c2e97625285d08a5dd4a47d30e75f32f57	c34f94c2e97625285d08a5dd4a47d30e75f32f57	165:6:6	pipeline	alt,cands
+165:6:10	machine:doc	pi_08bd0ceb54f8	open	open	f7069bd026dcc54996b43f4387d806ce97fb4043	f7069bd026dcc54996b43f4387d806ce97fb4043	165:6:10	pipeline	alt,cands
