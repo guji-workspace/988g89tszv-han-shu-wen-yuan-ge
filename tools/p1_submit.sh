@@ -16,7 +16,7 @@ set -e
 V=$1; shift || { echo "用法: $0 <册两位> [--go] [--from 步] [--pilot]"; exit 2; }
 GO=0; FROM=""; TAG="p1"
 while [ $# -gt 0 ]; do case "$1" in --go) GO=1;; --from) FROM="--from $2"; shift;; --pilot) TAG="p1pilot";; esac; shift; done
-CV=${CV:-v0.12.1}; CV_NUM=${CV_NUM:-0.12.1}; MGR_MIN=${MGR_MIN:-0.8.47}
+CV=${CV:-v0.12.3}; CV_NUM=${CV_NUM:-0.12.3}; MGR_MIN=${MGR_MIN:-0.8.47}
 cd /home/user/988g89tszv-han-shu-wen-yuan-ge
 G=/home/user/gj.sh
 D=$HOME/.guji-data/main/988g89tszv
