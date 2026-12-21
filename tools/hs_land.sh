@@ -13,3 +13,8 @@ $G uid anchor-fill --ai $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge --write 
 $G db sync -w /home/user/988g89tszv-han-shu-wen-yuan-ge > /tmp/dbsync-$V.log 2>&1 || true
 $G db status -w /home/user/988g89tszv-han-shu-wen-yuan-ge | grep -E '"unpushed"|behind'
 GUJI_ALLOW_NO_EVENTS=1 $G land $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge --apply --no-publish 2>&1 | tail -15
+# P1 收尾（12-21 CV3/CV4 定）：补 3c 候选（ctx 版，本机跑）→ 退回格号错位的待审条目重挂 u → 推库；不加 --sync（不触发发站）
+$G pending cands $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge 2>&1 | grep -E "^$V " | cut -c1-150
+$G pending remap $V --apply -w /home/user/988g89tszv-han-shu-wen-yuan-ge 2>&1 | grep -E "^$V " | cut -c1-150
+$G db sync -w /home/user/988g89tszv-han-shu-wen-yuan-ge > /tmp/dbsync2-$V.log 2>&1 || tail -3 /tmp/dbsync2-$V.log
+$G db status -w /home/user/988g89tszv-han-shu-wen-yuan-ge | grep -E '"unpushed"|behind'
