@@ -30,10 +30,10 @@ def one(v: str) -> None:
     if f.exists():
         return
     from guji_manager import seg_audit as SA, seg_check
-    lab = main_label(v)
+    lab = os.environ.get("P1_LABEL") or main_label(v)       # P1_LABEL＝量重放后的包（输出目录另设 P1_BASE_OUT=…/p1after）
     if lab and local_label(v) != lab:
         shutil.rmtree(WS / "products" / v, ignore_errors=True)
-        subprocess.run([GJ, "products", "pack", "fetch", v, "-w", str(WS)], capture_output=True)
+        subprocess.run([GJ, "products", "pack", "fetch", v, "-w", str(WS)] + (["--label", lab] if os.environ.get("P1_LABEL") else []), capture_output=True)
     if not (WS / "data_full" / v).is_dir():
         subprocess.run([GJ, "source", "pull", v, "-w", str(WS)], capture_output=True)
     d = OUT / "work" / v
