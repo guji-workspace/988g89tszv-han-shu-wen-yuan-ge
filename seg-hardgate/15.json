@@ -1,0 +1,28 @@
+{
+ "book": "15",
+ "method": "detectors",
+ "pack": "cv0.11.29-c12-g-e175ce-rare1219-15",
+ "cq": {
+  "scanned_cells": 27255,
+  "min": 0.3,
+  "hits_ge_0_5": 86
+ },
+ "detectors": [
+  {
+   "name": "cut_gate_cq",
+   "scanned": 27255,
+   "hits": 86,
+   "handled": 86
+  },
+  {
+   "name": "tail_overrun",
+   "scanned": true,
+   "hits": 0,
+   "handled": 0
+  }
+ ],
+ "open_hits": 0,
+ "look_note": "cut-gate 全册扫描（cellq_v1，--min 0.3；01–35 汉书01线 12-19/20 扫、36–53 汉书02线 12-21 扫，对象 main 包）：≥0.5 的格 86 个，出页一律排除。列首尾截字（tail_overrun 判据，比值≥0.4）本册命中 0 列。扫描格数＝15 册 char／夹注格（01–35 按 main 包 char／夹注格数计）。",
+ "by": "WYG-汉书02线",
+ "at": "2026-12-21T04:59:48+0000"
+}

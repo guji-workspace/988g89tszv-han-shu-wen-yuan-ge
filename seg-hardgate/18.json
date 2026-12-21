@@ -1,0 +1,28 @@
+{
+ "book": "18",
+ "method": "detectors",
+ "pack": "cv0.11.29-c12-g-19836d-wyg-tail-pin",
+ "cq": {
+  "scanned_cells": 30684,
+  "min": 0.3,
+  "hits_ge_0_5": 159
+ },
+ "detectors": [
+  {
+   "name": "cut_gate_cq",
+   "scanned": 30684,
+   "hits": 159,
+   "handled": 159
+  },
+  {
+   "name": "tail_overrun",
+   "scanned": true,
+   "hits": 3,
+   "handled": 3
+  }
+ ],
+ "open_hits": 1,
+ "look_note": "cut-gate 全册扫描（cellq_v1，--min 0.3；01–35 汉书01线 12-19/20 扫、36–53 汉书02线 12-21 扫，对象 main 包）：≥0.5 的格 159 个，出页一律排除。列首尾截字（tail_overrun 判据，比值≥0.4）本册命中 3 列，已逐列看图钉修落册（汉书02线 12-20，见 ai-team 汉书补扫结果-G3-G6 第五节）。扫描格数＝18 册 char／夹注格（01–35 按 main 包 char／夹注格数计）。 未处置：18:67:6 手钉把「敖」和半个「會」夹在一格，待补格重钉（P1 整册重放后 end_overrun 旗复核）。",
+ "by": "WYG-汉书02线",
+ "at": "2026-12-21T04:59:58+0000"
+}
