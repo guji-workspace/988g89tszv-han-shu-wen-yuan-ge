@@ -21,7 +21,7 @@ for k,val in (cfg.get('page_kinds') or {}).items():
     elif isinstance(val,list):
         for p in val: nb[str(p)]=k
 r=PL.check_pack(Path(f'/tmp/leak{v}/{v}'),'/home/user/988g89tszv-han-shu-wen-yuan-ge',y,nb)
-print(v,pk,'block',[x['页'] for x in r['block']],'warn',[(w['页'],w['格']) for w in r['warn']],'med',r['median_cells'],'n',r['checked'],flush=True)
+print(v,pk,'block',[x['页'] for x in r['block']],'warn',[(w['页'],w['格']) for w in r['warn']],'med',r['median_cells'],'n',r['checked'],'整列拒',len(r['rejected_cols']),[(x['页'],x['列']) for x in r['rejected_cols']][:40],flush=True)
 P
   rm -rf /tmp/leak$v
 done
