@@ -970,3 +970,4 @@ roundcheck	35	30464	P1新包a6	12-22
 13	v01213-page	30579	2026-12-22T11:40:28Z	p17(border_detect起，右缘半列)
 20	v01214-rerun	30581	2026-12-22T11:49:42Z	glyph_near起 force base pinfix-20-p85-a3（dev jobs CLI提交，runtime 0.8.29 无 --force 参数）
 20	roundcheck-v01214	30586	2026-12-22T12:20:47Z	
+2026-12-22 14:2xPST	三档重算试跑 #30779 汉书20（base cv0.12.3-c12-g-ba13b1-pinfix-20-p85-a3）、#30780 汉书41（base cv0.12.3-c11-g-ba13b1-p1-41）	cv v0.12.14 glyph_near 起 force，只算不落；书层 follow_ref 已删、wenyuange@26 已推	待核：退回数（20≈189、41≈288）、审→放0、字变0、人裁改动0
