@@ -1,0 +1,101 @@
+册	格id	放行字	库首位	候选前3	通道	provenance	并列	分档	优先	cov	ctx_margin	组裁决	左文	右文
+45	45:4:5:6	已	己	己已巳	split_ref	match	1	A	1	0.9927	0.5855	keep/已		
+45	45:12:4:5a	曰	曰	曰日目	match_ref	match	1	B	1	0.9899	0.0002	keep/曰		
+45	45:14:4:3	汨	汩	汩泗沮	witness3	witness3	0	A	0	0.984	0.0085			
+45	45:14:8:14b	日	日	日曰目	match_ref	match	1	B	1	0.9882	0.4378	keep/日		
+45	45:16:7:21a	曰	曰	曰日目	match_ref	match	1	B	1	0.9986	0.9481	keep/曰		
+45	45:20:1:12a	已	己	己已巳	split_ref	match	0	A	1	0.9872	0.0016	keep/已		
+45	45:22:4:18	干	千	千干于	match_replace	match	1	A	1	0.9992	0.0566	keep/None	八神耳□尤之倫帶	將而秉玉戚兮飛𫎇
+45	45:29:4:1a	曰	日	日曰目	ref_lib	match	1	A	1	0.9926	0.0004	keep/曰		
+45	45:30:2:1a	曰	曰	曰日圖	match_ref	match	1	B	1	0.9964	0.001	keep/曰		
+45	45:30:7:18	日	曰	曰日目	ref_lib	match	1	A	1	0.9913	0.2512	keep/None		
+45	45:32:1:20	汨	汩	汩沮泔	witness3	witness3	0	A	0	0.9525	0.3315			
+45	45:32:3:1b	汨	汩	汩泗沮	witness3	witness3	0	A	0	0.9614	0.0017			
+45	45:32:3:2a	汨	汩	汩泔沮	witness3	witness3	0	A	0	0.9692	0.0007			
+45	45:32:3:3a	汨	汩	汩沮泔	witness3	witness3	0	A	0	0.9653	0.0029			
+45	45:35:4:21	汨	汩	汩沮沼	witness3	witness3	0	A	0	0.9509	0.1268			
+45	45:36:1:19a	曰	曰	曰日目	match_ref	match	1	B	1	0.9962	0.9335	keep/曰		
+45	45:36:3:1a	曰	曰	曰日目	match_ref	match	1	B	1	0.999	0.0009	keep/曰		
+45	45:38:6:16a	曰	曰	曰日口	match_ref	match	1	B	1	0.9921	0.9142	keep/曰		
+45	45:39:5:21a	曰	日	日曰回	ref_lib	match	1	A	1	0.9883	0.0356	keep/曰		
+45	45:42:5:18a	曰	曰	曰日目	match_ref	match	1	B	1	0.998	0.2527	keep/曰		
+45	45:42:7:21a	曰	曰	曰日目	match_ref	match	1	B	1	0.9982	0.0002	keep/曰		
+45	45:44:6:21a	曰	曰	曰日目	match_ref	match	1	B	1	0.9962	0.9226	keep/曰		
+45	45:45:2:15a	干	干	干千于	match_ref	match	1	B	1	0.9992	0.065	keep/None		
+45	45:45:4:1	已	己	己已巳	split_ref	match	0	A	1	0.9974	0.0012	keep/已		
+45	45:45:4:19	已	已	已己巳	split_ref	match	1	B	1	0.993	0.6524	keep/已		
+45	45:48:8:18	日	日	日曰目	match_ref	match	1	B	1	0.9882	0.3748	keep/None	儀當刪書字羲和司	顔倫奉
+45	45:49:1:6b	日	日	日曰目	match_ref	match	1	B	1	0.9948	0.0005	keep/日		
+45	45:49:5:4a	曰	曰	曰日目	match_ref	match	1	B	1	0.9982	0.0004	keep/曰		
+45	45:51:1:17a	曰	曰	曰日圖	match_ref	match	1	B	1	0.9909	0.2689	keep/曰		
+45	45:52:1:12a	曰	曰	曰日圖	match_ref	match	1	B	1	0.9922	0.0008	keep/曰		
+45	45:53:1:5a	汨	汩	汩沮泔	witness3	witness3	0	A	0	0.9642	0.0031			
+45	45:53:1:8b	汨	汩	汩洞相	witness3	witness3	0	A	0	0.9702	0.0116			
+45	45:55:8:10	已	己	己已巳	split_ref	match	0	A	1	0.9895	0.0012	keep/已		
+45	45:58:3:1b	曰	日	日曰目	ref_lib	match	1	A	1	0.9884	0.013	keep/曰		
+45	45:58:5:19b	已	己	己已巳	split_ref	match	1	A	1	0.9926	0.6137	keep/已		
+45	45:58:6:15a	已	己	己已巳	split_ref	match	0	A	1	0.9957	0.6139	keep/已		
+45	45:61:7:14a	已	己	己已巳	split_ref	match	0	A	1	0.9965	0.6026	keep/已		
+45	45:62:3:9a	曰	曰	曰日目	match_ref	match	1	B	1	0.9971	0.0004	keep/曰		
+45	45:63:1:10	日	日	日曰目	match_ref	match	1	B	1	0.9978	0.4881	keep/None		
+45	45:64:1:12a	曰	曰	曰日口	match_ref	match	1	B	1	0.9972	0.016	keep/曰		
+45	45:64:2:20b	干	千	千于子	witness3	witness3	0	A	0	0.9978	0.0456			
+45	45:64:8:20a	曰	曰	曰日目	match_ref	match	1	B	1	0.9924	0.9427	keep/曰		
+45	45:66:2:13b	曰	曰	曰日目	match_ref	match	1	B	1	0.9884	0.2043	keep/曰		
+45	45:67:2:6a	曰	曰	曰日目	match_ref	match	1	B	1	0.9916	0.0	keep/曰		
+45	45:68:1:15b	曰	曰	曰日目	match_ref	match	1	B	1	0.9944	0.0722	keep/曰		
+45	45:68:4:1a	曰	曰	曰日目	match_ref	match	1	B	1	0.9942	0.0001	keep/曰		
+45	45:69:8:18a	曰	曰	曰日目	match_ref	match	1	B	1	0.9979	0.0007	keep/曰		
+45	45:70:6:8	日	日	日曰目	match_ref	match	1	B	1	0.9906	0.001	keep/None	普浪音琅於是天清	晏師古曰晏無雲也
+45	45:73:6:5a	千	干	干千子	ref_lib	match	1	A	1	0.9991	0.0297	keep/None		
+45	45:74:3:11a	曰	曰	曰日目	match_ref	match	1	B	1	0.998	0.4184	keep/曰		
+45	45:74:3:18b	曰	日	日曰回	ref_lib	match	1	A	1	0.9881	0.561	keep/曰		
+45	45:74:7:1b	曰	日	日曰四	ref_lib	match	1	A	1	0.9885	0.0669	keep/曰		
+45	45:74:8:6b	曰	曰	曰日口	match_ref	match	1	B	1	0.9801	0.0004	keep/曰		
+45	45:75:6:7a	曰	曰	曰日目	match_ref	match	1	B	1	0.9866	0.0	keep/曰		
+45	45:76:2:16b	曰	日	日曰目	ref_lib	match	1	A	1	0.9978	0.0003	keep/曰		
+45	45:76:2:20b	曰	日	日曰目	ref_lib	match	1	A	1	0.9924	0.0005	keep/曰		
+45	45:77:4:20b	曰	曰	曰日四	match_ref	match	1	B	1	0.9869	0.5092	keep/曰		
+45	45:87:3:19a	曰	日	日曰目	ref_lib	match	1	A	1	0.9906	0.0	keep/曰		
+45	45:89:4:7a	干	千	千干子	ref_lib	match	1	A	1	0.999	0.0	keep/None		
+45	45:92:3:6a	已	己	己巳已	split_ref	match	0	A	1	0.985	0.002	keep/已		
+45	45:92:7:21a	已	己	己已巳	split_ref	match	0	A	1	0.989	0.0017	keep/已		
+45	45:99:7:21a	曰	曰	曰日田	match_ref	match	1	B	1	0.9924	0.0342	keep/曰		
+45	45:101:7:15	千	千	千干子	match_ref	match	1	B	1	0.9992	0.0008	keep/None	當有者字而離婁燭	里之隅師古曰離婁
+45	45:102:1:4	已	己	己已巳	split_ref	match	0	A	1	0.9961	0.0017	keep/已		
+45	45:102:3:2	已	己	己巳已	split_ref	match	0	A	1	0.9849	0.0011	keep/已		
+45	45:106:1:17a	曰	曰	曰日口	match_ref	match	1	B	1	0.9882	0.2192	keep/曰		
+45	45:108:1:20b	干	千	千干子	witness3	witness3	0	A	0	0.999	0.6288	review/None	去之箕子為之奴比	諫而死孔子曰殷有
+45	45:110:7:20b	曰	日	日曰目	ref_lib	match	1	A	1	0.9872	0.0344	keep/曰		
+45	45:111:5:4a	曰	曰	曰日司	match_ref	match	1	B	1	0.983	0.9434	keep/曰		
+45	45:112:7:11a	曰	日	日曰口	ref_lib	match	1	A	1	0.9839	0.0001	keep/曰		
+45	45:113:8:2b	曰	曰	曰日田	match_ref	match	1	B	1	0.9899	0.0006	keep/曰		
+45	45:114:7:3	已	己	己已巳	split_ref	match	0	A	1	0.9979	0.0016	keep/已		
+45	45:114:7:7	已	己	己已巳	split_ref	match	0	A	1	0.9961	0.0019	keep/已		
+45	45:116:7:7b	曰	曰	曰日田	match_ref	match	1	B	1	0.9859	0.5026	keep/曰		
+45	45:116:7:18a	曰	曰	曰日目	match_ref	match	1	B	1	0.9866	0.014	keep/曰		
+45	45:117:3:20b	曰	曰	曰日田	match_ref	match	1	B	1	0.9869	0.0003	keep/曰		
+45	45:117:8:3	已	己	己已巳	split_ref	match	0	A	1	0.9913	0.0009	keep/已		
+45	45:118:3:12a	曰	日	日曰口	ref_lib	match	1	A	1	0.9875	0.1431	keep/曰		
+45	45:120:3:9a	曰	日	日曰田	ref_lib	match	1	A	1	0.9818	0.0	keep/曰		
+45	45:120:5:16a	曰	日	日曰目	ref_lib	match	1	A	1	0.9852	0.0006	keep/曰		
+45	45:120:7:13b	曰	日	日曰口	ref_lib	match	1	A	1	0.9837	0.0003	keep/曰		
+45	45:121:3:20a	曰	曰	曰日目	match_ref	match	1	B	1	0.9888	0.1735	keep/曰		
+45	45:121:6:14b	曰	日	日曰田	ref_lib	match	1	A	1	0.9901	0.3178	keep/曰		
+45	45:122:4:20b	曰	曰	曰日目	match_ref	match	1	B	1	0.9818	0.0005	keep/曰		
+45	45:123:2:20a	曰	日	日曰四	ref_lib	match	1	A	1	0.9863	0.0003	keep/曰		
+45	45:123:3:13	已	己	己巳已	split_ref	match	0	A	1	0.9945	0.001	keep/已		
+45	45:123:3:15b	已	己	己已巳	split_ref	match	0	A	1	0.9934	0.0009	keep/已		
+45	45:123:4:12a	曰	曰	曰日田	match_ref	match	1	B	1	0.987	0.0006	keep/曰		
+45	45:123:7:20	千	千	千干子	match_ref	match	1	B	1	0.9989	0.2708	keep/None	撠音㦸日月之經不	里則不能燭六合燿
+45	45:128:6:8b	曰	曰	曰日目	match_ref	match	1	B	1	0.9861	0.0002	keep/曰		
+45	45:132:5:9a	曰	曰	曰日口	match_ref	match	1	B	1	0.9833	0.0002	keep/曰		
+45	45:133:6:11a	曰	曰	曰日囘	match_ref	match	1	B	1	0.9895	0.1673	keep/曰		
+45	45:133:7:9b	已	己	己巳已	split_ref	match	1	A	1	0.9963	0.0852	keep/已		
+45	45:135:5:5a	曰	日	日曰目	ref_lib	match	1	A	1	0.9919	0.0001	keep/曰		
+45	45:135:5:6b	曰	日	日曰目	ref_lib	match	1	A	1	0.9868	0.0	keep/曰		
+45	45:136:1:12a	曰	曰	曰日囘	match_ref	match	1	B	1	0.9895	0.1432	keep/曰		
+45	45:136:5:16b	曰	日	日曰田	ref_lib	match	1	A	1	0.993	0.0844	keep/曰		
+45	45:137:1:13a	曰	日	日曰目	ref_lib	match	1	A	1	0.9897	0.1722	keep/曰		
+45	45:138:1:5a	曰	曰	曰日口	match_ref	match	1	B	1	0.9897	0.0006	keep/曰		
+45	45:141:1:7	千	干	干千子	ref_lib	match	1	A	1	0.9982	0.6753	keep/None	顧而作太元五	文○臣召南按顧字
