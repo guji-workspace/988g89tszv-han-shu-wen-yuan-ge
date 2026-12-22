@@ -5,8 +5,7 @@ V=$1; PK=$2; WHY=${3:-"批D页级重放 v0.11.29 开关表7b31763b"}
 cd /home/user/988g89tszv-han-shu-wen-yuan-ge
 G=/home/user/gj.sh
 rm -rf products/$V; $G products pack fetch $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge --label $PK | tail -1
-N_L2=$(grep -l '"l2_unavailable": true' products/$V/char_decide/p*.json 2>/dev/null | wc -l || true)
-[ "$N_L2" = "0" ] || { echo "✗ 落册前自检：$V 有 $N_L2 页 char_decide 记 l2_unavailable（查 GUJI_CTX_ENCODER_DIR／torch 版本修环境重跑，不落册）"; exit 3; }
+/root/.guji/runtimes/manager-0.8.29-cee10af0548b/bin/python tools/p1_l2chk.py $V || { echo "✗ 落册前自检：$V 文意 L2 未跑全（l2_unavailable>0 或 l2_ran=0），修环境重跑 char_decide，不落册"; exit 3; }
 $G products pack promote $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge --label $PK --main --why "$WHY" | tail -3
 rm -rf products/$V; $G products pack fetch $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge | tail -1
 $G source pull $V -w /home/user/988g89tszv-han-shu-wen-yuan-ge | tail -1
