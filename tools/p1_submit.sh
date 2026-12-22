@@ -7,7 +7,7 @@
 #      config lint L1/L3 零命中、本册 main 包标签记入账本（重放前数字，P1 后对照）；
 #   2. 册 yaml 的 cv_version 改成 ${CV_NUM:-0.12.1}，db sync --only 推这一个文件；
 #   3. job submit --kind rerun --pages all --no-base-check（整册，默认从最早过期步起；--from 可指定），
-#      带 --cv ${CV:-v0.12.1} --manager-min ${MGR_MIN:-0.8.47}，change 名 p1-<册>（试点 --pilot 记 p1pilot-<册>）；
+#      带 --cv ${CV:-v0.12.1} --manager-min ${MGR_MIN:-0.8.57}，change 名 p1-<册>（试点 --pilot 记 p1pilot-<册>）；
 #   4. 单号追加到 经验/批量单号.tsv（册 TAB submit-p1 TAB 单号 TAB 时间）。
 # 之后（人跑，脚本不替你过闸）：job work/等执行机 → roundcheck（--rc-pack <结果 pack 标签> --rc-main main --pages all）→
 #   三项闸（gate 过／放行→待审 0／人裁掉格 0）→ tools/hs_land.sh <册> <包标签> "P1 整册重放 v0.12.1@25"（land 一律 --no-publish）。
@@ -16,7 +16,7 @@ set -e
 V=$1; shift || { echo "用法: $0 <册两位> [--go] [--from 步] [--pilot]"; exit 2; }
 GO=0; FROM=""; TAG="p1"
 while [ $# -gt 0 ]; do case "$1" in --go) GO=1;; --from) FROM="--from $2"; shift;; --pilot) TAG="p1pilot";; esac; shift; done
-CV=${CV:-v0.12.3}; CV_NUM=${CV_NUM:-0.12.3}; MGR_MIN=${MGR_MIN:-0.8.47}
+CV=${CV:-v0.12.3}; CV_NUM=${CV_NUM:-0.12.3}; MGR_MIN=${MGR_MIN:-0.8.57}
 cd /home/user/988g89tszv-han-shu-wen-yuan-ge
 G=/home/user/gj.sh
 D=$HOME/.guji-data/main/988g89tszv
