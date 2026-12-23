@@ -971,3 +971,4 @@ roundcheck	35	30464	P1新包a6	12-22
 20	v01214-rerun	30581	2026-12-22T11:49:42Z	glyph_near起 force base pinfix-20-p85-a3（dev jobs CLI提交，runtime 0.8.29 无 --force 参数）
 20	roundcheck-v01214	30586	2026-12-22T12:20:47Z	
 2026-12-22 14:2xPST	三档重算试跑 #30779 汉书20（base cv0.12.3-c12-g-ba13b1-pinfix-20-p85-a3）、#30780 汉书41（base cv0.12.3-c11-g-ba13b1-p1-41）	cv v0.12.14 glyph_near 起 force，只算不落；书层 follow_ref 已删、wenyuange@26 已推	待核：退回数（20≈189、41≈288）、审→放0、字变0、人裁改动0
+2026-12-23 07:2xPST	v0.12.17两臂对照 汉书12：甲 #31185（v0.12.14＋corpus 11）、乙 #31187（v0.12.17 a484eba62＋b44 钉子账 n=12 override，CV0 代交）	同 base cv0.12.1-c11-g-ba13b1-p1-12-a2、seal_detect 起、pages all、force；7页vline覆盖在册yaml两臂同；只算不落	待核：出口1–6（人裁0改、审→放0、放→审≈193±10、漏列、销号）；数据见 ai-team domain/CV/WYG/两臂对照-v0.12.17-1223/
