@@ -974,3 +974,5 @@ roundcheck	35	30464	P1新包a6	12-22
 2026-12-23 07:2xPST	v0.12.17两臂对照 汉书12：甲 #31185（v0.12.14＋corpus 11）、乙 #31187（v0.12.17 a484eba62＋b44 钉子账 n=12 override，CV0 代交）	同 base cv0.12.1-c11-g-ba13b1-p1-12-a2、seal_detect 起、pages all、force；7页vline覆盖在册yaml两臂同；只算不落	待核：出口1–6（人裁0改、审→放0、放→审≈193±10、漏列、销号）；数据见 ai-team domain/CV/WYG/两臂对照-v0.12.17-1223/
 2026-12-23 08:0xPST	汉书12两臂：#31185 失败(p46 ManualPinOffWindow，seal_detect起不重算border_detect致覆盖未生效)；甲臂改交 #31198(border_detect起，change rc1217-A2-12)；乙臂 #31187 请CV0撤并按border_detect重交	同base cv0.12.1-c11-g-ba13b1-p1-12-a2、pages all	待核：出包后7页窗数、p46
 2026-12-23 08:0xPST	【收尾停在这里】汉书01线：汉书12两臂 甲#31198(v0.12.14,border_detect起,在跑)、乙#31204(v0.12.17+b44 n=12,CV0交,排队)；#31185/#31187/#31199 已失败或撤。出包后做：products pack fetch 两包→按 ai-team 全书整理/二十四史/rc-v0.12.17三册两臂对照令-1223.md 第五节出口1-6出数→写 domain/CV/WYG/两臂对照-v0.12.17-1223/汇总-汉书-12.md；失败不补跑。	本线未推：无（脚本 tools/miss_scan.py、ink_check.py 已入仓；切分钉草稿在 ai-team domain/CV/WYG/整理-1222/汉书切分钉-13p2-23p5-1223/，只备不推）	恢复后先做：1)看两臂是否出包 2)出对照数 3)07册第2页126格定字待GM2清单 4)汉书40两格已挂待审
+32	nopin-p228	31759	2026-12-24T13:15:04Z
+35	nopin-p177	31760	2026-12-24T13:15:04Z
