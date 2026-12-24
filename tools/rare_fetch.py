@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""汉书少见字备料：读线上 /api/pending 全册，存每格（册 格 pending_reason detail 整理本字 机器首选 near_form 标记）。
+"""汉书少见字备料：读线上 Worker pending-doc 全册，存每格（册 格 pending_reason detail 整理本字 机器首选 near_form 标记）。
 用法：rare_fetch.py OUT.tsv [册...]（缺省 01–35）；间隔 8 秒。"""
 import json, sys, time, urllib.request
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pending_doc import pending_doc
 out = sys.argv[1]
 vols = sys.argv[2:] or ['%02d' % i for i in range(1, 36)]
 with open(out, 'w') as f:
     f.write('vol\tcell\treason\tdetail\tcause\tref\ttop\tnear\tu\n')
     for v in vols:
         try:
-            d = json.load(urllib.request.urlopen('https://www.openguji.com/api/pending?book=988g89tszv&vol=%s' % v, timeout=60))
+            d = pending_doc('988g89tszv', v)
         except Exception as e:
             print(v, 'ERR', e, file=sys.stderr); time.sleep(8); continue
         cs = d.get('cells') or []

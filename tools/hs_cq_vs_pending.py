@@ -2,8 +2,10 @@
 """汉书01线：cellq_scan 的 ≥0.8 格 × 线上待审：列出「已放行（不在待审）」的高分格。
 用法：cellq_vs_pending.py <册> <cellq.tsv>  → stdout: 页:列:格 分数 [foreign/trunc/merge/split最大项]"""
 import csv, json, sys, urllib.request
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pending_doc import pending_doc
 v, f = sys.argv[1], sys.argv[2]
-pend = {x['cell'] for x in json.load(urllib.request.urlopen('https://www.openguji.com/api/pending?book=988g89tszv&vol=%s' % v))['cells']}
+pend = {x['cell'] for x in pending_doc('988g89tszv', v)['cells']}
 tot = 0; out = []
 for r in csv.DictReader(open(f), delimiter='\t'):
     tot += 1
