@@ -2,7 +2,7 @@
 # 用法：c5_land.sh <册> <页级包标签> "<why>"  落册三项闸已由 roundcheck 核；遇错即停（--no-publish）
 set -e
 V=$1; PK=$2; WHY=${3:-"C5 对位断裂钉修页级重放"}
-cd /home/user/988g89tszv-han-shu-wen-yuan-ge
+cd ${WSDIR:-/home/user/988g89tszv-han-shu-wen-yuan-ge}
 export GUJI_ACTOR=WYG-汉书02 GUJI_JOBS_WHO=WYG GUJI_WORKSPACE=$PWD GUJI_AUTO_ONLINE_LISTS=0
 eval "$(python3 /home/user/guji-dev-secret/gsecrets.py export)" >/dev/null 2>&1
 G=/root/bin/gj; G="$G guji"
