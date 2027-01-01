@@ -1,0 +1,24 @@
+# 《前漢書》文淵閣本第 6 册（前漢書卷十五上）：Commons 文淵閣四庫全書 0249冊.djvu 第 215–245 页，一页拆四个半叶，共 123 页。
+id: "06"
+title: 前漢書 第6册
+raw_dir: data_full/06
+raw_pattern: "{page}.png"
+cv_version: "0.12.61"          # 12-30 三史统一汉书重跑（v0.12.61，b55，@30；v0.12.60 标签漏修复作废）
+corpus: 12
+outer_gap: {top: 51, bottom: 49}   # CV1 实测（11-30）
+dev_set: [15, 40, 60, 80, 100, 115]   # 暂取等距页，试跑叠图后换成正文／小注／表页各类典型页
+notes: "先行册（用户 11-27 定）；首跑只跑 border_detect→cell_shrink（CV2 建议）。王子侯表等表页，要写 page_kinds: table 与 table_cols。"
+# 册 6 = 王子侯表（卷十五上），几乎全是表页；10 页有殆知阁正文行，其余为表。表页整页跳过（用户 11-27 定先不处理表内文字）。
+page_kinds:
+  cover: [1]               # p1 封面＋校官名双叶拼页（CV1 11-29，页型规则认不出）
+  table: ["4-119"]           # 表页（p7/13/17/119 的表外题字也在表页里）
+  table_cols:                # 半文半表页：p3 右 4 列是序文、左 4 列是表头
+    3: ["5-8"]
+params:
+  border_detect:
+    # 12-20 汉书01线 SCADA P0：p3 序文＋表头半文半表页，自动界行把右四列窗误成 [54,162][162,256][256,451][451,603]（实为四列各约 200 宽）；人核界行（右上原点 x，rules 实测 1735/1532/1336/1122/924）
+    vline_overrides: {3: [53, 256, 454, 666, 864, 1070, 1280, 1485, 1692]}
+  row_segment:
+    # 逐列格位约束：殆知阁源记录的逐字格位（cv scripts/shiji_dzg_layout.py 生成，汉书同为 8 列）
+    roster_seal_despeckle: 3
+    roster_title_dp: true

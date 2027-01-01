@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "global": 35,
+   "book": 1,
+   "vol": null,
+   "date": "2026-11-27",
+   "note": "迁移：原 corpus: 1",
+   "legacy_token": true
+  },
+  {
+   "n": 2,
+   "global": 34,
+   "book": 2,
+   "vol": null,
+   "date": "2026-11-27",
+   "note": "对齐 cv 0.7.114（底库 b34）"
+  },
+  {
+   "n": 3,
+   "global": 34,
+   "book": 3,
+   "vol": null,
+   "date": "2026-11-27",
+   "note": "加页钉位"
+  },
+  {
+   "n": 4,
+   "global": 34,
+   "book": 4,
+   "vol": null,
+   "date": "2026-11-27",
+   "note": "加 daizhige 源记录与 layout_slots"
+  },
+  {
+   "n": 5,
+   "global": 35,
+   "book": 4,
+   "vol": null,
+   "date": "2026-11-27",
+   "note": "改钉 cv 0.9.9＋b35"
+  },
+  {
+   "n": 6,
+   "global": 36,
+   "book": 4,
+   "vol": null,
+   "date": "2026-11-30",
+   "note": "换钉 cv0.10.7：底库 b36（variants/never_group/pairkind/wu rules 更新），书库 v4 不变；A20 11-30"
+  },
+  {
+   "n": 7,
+   "global": 37,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-03",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "global": 38,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-06",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "global": 39,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "global": 40,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "global": 42,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-15",
+   "note": "cv0.11.14 底库b42 汉书02线"
+  },
+  {
+   "n": 12,
+   "global": 51,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-28",
+   "note": "汉书 按页换（cv v0.12.48，语料总号51；用户12-28批只换问题页）"
+  },
+  {
+   "n": 13,
+   "global": 55,
+   "book": 4,
+   "vol": null,
+   "date": "2026-12-30",
+   "note": "三史统一汉书重跑：对版 b55（cv v0.12.59）"
+  }
+ ]
+}

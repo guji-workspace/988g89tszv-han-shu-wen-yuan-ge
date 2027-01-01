@@ -1,0 +1,12 @@
+# 《前漢書》文淵閣本第 23 册（12-10 批量铺开：按 02 册模板建，页型待 pagekinds 探测）
+id: "23"
+title: 前漢書 第23册
+raw_dir: data_full/23
+raw_pattern: "{page}.png"
+cv_version: "0.12.61"          # 12-30 三史统一汉书重跑（v0.12.61，b55，@30；v0.12.60 标签漏修复作废）
+corpus: 14
+notes: "12-10 汉书整批铺开（wyg_batch.sh，优先级10）"
+# p1 封面＋校官名双叶拼页（汉书每册首页同式，02/26 已声明；12-10 HS1）
+page_kinds:
+  roster_cols: {"2": [3, 4]}   # 12-17 原交单 --override 的值原样
+  cover: [1]

@@ -1,0 +1,23 @@
+# 《前漢書》文淵閣本第 5 册（12-10 批量铺开：按 02 册模板建，页型待 pagekinds 探测）
+id: "05"
+title: 前漢書 第5册
+raw_dir: data_full/05
+raw_pattern: "{page}.png"
+cv_version: "0.12.61"          # 12-30 三史统一汉书重跑（v0.12.61，b55，@30；v0.12.60 标签漏修复作废）
+corpus: 14
+notes: "12-10 汉书整批铺开（wyg_batch.sh，优先级10）"
+# p1 封面＋校官名双叶拼页（汉书每册首页同式，02/26 已声明；12-10 HS1）
+page_kinds:
+  cover: [1]
+  table_cols:                  # 12-22 41 页空表框加左列卷题：1-7 列是空表格，只切第 8 列卷题（汉书01线，同 10:199）
+    "41": ["1-7"]
+  table:
+    - "6-40"      # 12-22 加 13、15-18、40（看图都是表页，CV2 page_rejected_with_ink 旗扫出，汉书01线）
+    - "56-96"
+params:
+  border_detect:
+    # 12-22 汉书01线：41 页空表框＋左列卷题，界行只探出 4 条；人核第 8 列界行 1494/1692，其余 7 列按列距 202 补空列（右上原点 x）
+    vline_overrides: {41: [80, 282, 484, 686, 888, 1090, 1292, 1494, 1692]}
+  row_segment:
+    roster_seal_despeckle: 3
+    roster_title_dp: true

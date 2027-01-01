@@ -1,0 +1,20 @@
+{
+ "corpus_version": 3,
+ "created": "2026-11-27",
+ "built_with": {
+  "cv_version": "0.7.114",
+  "cv_commit": "3a8ba3c7"
+ },
+ "note": "加 page_pins.jsonl（7078 页一一钉位）",
+ "base": 34,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/hanshu_wyg_daizhige.txt",
+   "size": 4417255,
+   "sha256": "9a7f49ae8ee17638322f795842905930c3c320eb475fac21a9f3c58af96e9036",
+   "store": "r2"
+  }
+ ]
+}

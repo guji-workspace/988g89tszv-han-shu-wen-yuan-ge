@@ -1,0 +1,24 @@
+# 《前漢書》文淵閣四庫全書本：全部册共用。半叶八行、每行 21 字（殆知阁 geom：cap 21、ncol 8），大字正文夹双行小注（颜师古注，占列约 65%）。
+book_id: 988g89tszv
+book_title: 前漢書（欽定四庫全書文淵閣本）
+volume_width: 2          # 全书 53 册 → 2 位
+src_w: 1600               # 国内书影宽（文渊阁整套 1600，用户 11-26 定）；跑管线用全分辨率原图
+cos_iou_min: 0.87         # 书影墨迹 IoU 线（GM2 11-27：小注密，1600 宽实测最低 0.881，摆位分均 ≥0.986；PR #1147 起认此键）
+groups: {config: wenyuange@30, glyph: [wyg]}   # 12-30 三史统一：升 @30（文渊阁三书相同项上移到组层，用户令）；旧版本沿革见 git／备份 bk_yaml
+references:
+  - file: hanshu_wyg_daizhige.txt
+    quality: best
+    label: 殆知阁文渊阁光盘版（0249–0251，不含班馬異同）
+    line_is_column: true
+    form: column
+# 12-17 CV2 A/B（02/13/35 共 520 页，偏离>10% 仅 7 页，除 02 册 p2 外回拉 118 都对）；cv≥0.11.26；会让整册 column_geometry 起过期（CV0），随整册重跑推
+period_prior: 118
+page_switches: page_switches.jsonl   # 三书同名：页级开关表（原写在 53 个册 yaml 里，12-30 上移到书层）
+params:
+  column_geometry:
+    period_prior_tol_kinds: [body]
+  row_segment:
+    # 12-27 GM1 开关整理：各册同值，由册 yaml 上移（合并值逐册不变）
+    layout_prior: corpus/daizhige/layout_slots.jsonl
+    roster_em: 135   # 职名列每列字数（41 册原各自写同值 135，12-30 上移；三国志 118，各书不同）
+    roster_title_anchor: 前漢書
