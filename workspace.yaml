@@ -10,3 +10,4 @@ glyph_lib:
   # 原 A 组借法（史记 g30 human）已整条替换，不并存。
   borrow:
     - {from: glyphlib-wyg-v1}
+storage: git   # 书仓为真源（1-01 切换）；去掉这行回 D1 模式
